@@ -1,0 +1,672 @@
+{
+  "year": 2019,
+  "game": "DESTINATION: DEEP SPACE",
+  "tagline": "Robots closed hatches with round panels, filled two rockets and a cargo ship with orange balls, then climbed back onto a three-level platform.",
+  "pieces": [
+    {
+      "key": "hatch",
+      "label": "Hatch panel",
+      "plural": "Hatch panels"
+    },
+    {
+      "key": "cargo",
+      "label": "Cargo",
+      "plural": "Cargo"
+    }
+  ],
+  "timing": {
+    "autoSec": 15,
+    "teleopSec": 135,
+    "endgameSec": 20,
+    "totalSec": 150,
+    "note": "The first 15 s were the sandstorm: the drivers' windows were covered, but robots could still be driven by camera, so it was not a purely autonomous period. The end game is counted inside teleop. The manual's end game cue sounds with 20 s left; a warning sounds at 30 s, and extra protection for climbing robots covers those last 30 s, so many teams and Wikipedia call the last 30 s the endgame."
+  },
+  "scoring": [
+    {
+      "key": "sandstorm_level1",
+      "phase": "auto",
+      "action": "Leave from HAB Level 1",
+      "points": 3,
+      "unit": "per robot",
+      "note": "Bumpers must fully cross the HAB line during the sandstorm."
+    },
+    {
+      "key": "sandstorm_level2",
+      "phase": "auto",
+      "action": "Leave from HAB Level 2",
+      "points": 6,
+      "unit": "per robot",
+      "note": "There are two Level 2 decks, normally with one robot on each, so 15 points was the usual maximum for an alliance. Three robots leaving Level 2 (18 points) is very rare: it was scored 28 times in the whole 2019 season."
+    },
+    {
+      "key": "hatch_auto",
+      "phase": "auto",
+      "action": "Hatch panel in the sandstorm",
+      "points": 2,
+      "unit": "per piece",
+      "note": "Same value as later in the match and only counted once, from where the piece is when the match ends."
+    },
+    {
+      "key": "cargo_auto",
+      "phase": "auto",
+      "action": "Cargo in the sandstorm",
+      "points": 3,
+      "unit": "per piece",
+      "note": "Same value as later in the match and only counted once, from where the piece is when the match ends."
+    },
+    {
+      "key": "hatch",
+      "phase": "teleop",
+      "action": "Hatch panel on a rocket or cargo ship",
+      "points": 2,
+      "unit": "per piece",
+      "note": "One per hatch. The null panels placed before the match give no points. An alliance has 20 hatches: 6 on each of two rockets and 8 on the cargo ship."
+    },
+    {
+      "key": "cargo",
+      "phase": "teleop",
+      "action": "Cargo in a rocket or cargo ship bay",
+      "points": 3,
+      "unit": "per piece",
+      "note": "One per bay, and only if that bay is closed by a hatch panel. Cargo already in the ship before the match also scores once its bay is closed, so alliance totals can exceed what the robots placed."
+    },
+    {
+      "key": "climb_level1",
+      "phase": "endgame",
+      "action": "End on HAB Level 1",
+      "points": 3,
+      "unit": "per robot",
+      "note": "On every level, the robot only gets climb points if it fully left its own HAB zone at some point in the match."
+    },
+    {
+      "key": "climb_level2",
+      "phase": "endgame",
+      "action": "End on HAB Level 2",
+      "points": 6,
+      "unit": "per robot",
+      "note": "Bumpers fully above the deck and supported by nothing lower."
+    },
+    {
+      "key": "climb_level3",
+      "phase": "endgame",
+      "action": "End on HAB Level 3",
+      "points": 12,
+      "unit": "per robot",
+      "note": "A robot touched by an opponent in its own HAB zone during the last 30 s was also credited with Level 3."
+    }
+  ],
+  "rankingPoints": [
+    {
+      "key": "win",
+      "label": "Win",
+      "rp": 2,
+      "rule": "Finish a qualification match with more points than the opponent.",
+      "note": "No ranking points in playoffs."
+    },
+    {
+      "key": "tie",
+      "label": "Tie",
+      "rp": 1,
+      "rule": "Both alliances finish level.",
+      "note": ""
+    },
+    {
+      "key": "rocket",
+      "label": "Complete rocket",
+      "rp": 1,
+      "rule": "Fill one whole rocket: 6 hatch panels and 6 cargo (30 points of game pieces).",
+      "note": "Only one per match even with two full rockets. Also handed to an alliance as a penalty when the opponent removed its scored pieces or touched its rocket in the last 20 s, so some teams have it without a full rocket. The threshold never changed."
+    },
+    {
+      "key": "docking",
+      "label": "HAB docking",
+      "rp": 1,
+      "rule": "At least 15 climb points as an alliance, for example Level 3 plus Level 1.",
+      "note": "The threshold stayed at 15 all season, championships included."
+    }
+  ],
+  "fouls": [
+    {
+      "label": "Foul",
+      "points": 3
+    },
+    {
+      "label": "Tech foul",
+      "points": 10
+    }
+  ],
+  "field": {
+    "lengthM": 16.46,
+    "widthM": 8.23,
+    "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+    "accuracy": "Field size, HAB decks, cargo ship outline, rocket centre, depth and distance from the guardrail, depot size and loading station width come from dimensions printed in the 2019 manual (nominal). Approximate, measured to about 3 cm on the scaled field picture shipped with WPILib: rocket face widths, bay centres, loading station position along the wall and the cable protector. Loading stations are drawn 13 cm deep so they are visible. Rocket levels sit above each other and share one footprint. Left and right are as seen by that alliance's own drivers.",
+    "elements": [
+      {
+        "key": "blue_hab_ramp",
+        "label": "Blue HAB ramp (counts as Level 1)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 1.22,
+        "y": 2.21,
+        "w": 1.21,
+        "h": 3.82
+      },
+      {
+        "key": "blue_hab_level1",
+        "label": "Blue HAB Level 1 deck",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 1.22,
+        "y": 2.49,
+        "w": 0.91,
+        "h": 3.25
+      },
+      {
+        "key": "blue_hab_level2_right",
+        "label": "Blue HAB Level 2 deck, right",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 2.49,
+        "w": 1.22,
+        "h": 1.02
+      },
+      {
+        "key": "blue_hab_level2_left",
+        "label": "Blue HAB Level 2 deck, left",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 4.73,
+        "w": 1.22,
+        "h": 1.02
+      },
+      {
+        "key": "blue_hab_level3",
+        "label": "Blue HAB Level 3 deck",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 3.51,
+        "w": 1.22,
+        "h": 1.22
+      },
+      {
+        "key": "blue_depot_right",
+        "label": "Blue Cargo depot, right",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 1.94,
+        "w": 1.11,
+        "h": 0.55
+      },
+      {
+        "key": "blue_depot_left",
+        "label": "Blue Cargo depot, left",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 5.75,
+        "w": 1.11,
+        "h": 0.55
+      },
+      {
+        "key": "blue_hab_line",
+        "label": "Blue HAB line",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 2.41,
+        "y": 0,
+        "w": 0.05,
+        "h": 8.23
+      },
+      {
+        "key": "blue_loading_right",
+        "label": "Blue Loading station, right",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 0.09,
+        "w": 0.13,
+        "h": 1.16
+      },
+      {
+        "key": "blue_loading_left",
+        "label": "Blue Loading station, left",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 6.98,
+        "w": 0.13,
+        "h": 1.16
+      },
+      {
+        "key": "blue_rocket_right",
+        "label": "Blue Rocket, right side",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            5.32,
+            0.2
+          ],
+          [
+            6.27,
+            0.2
+          ],
+          [
+            5.99,
+            0.7
+          ],
+          [
+            5.59,
+            0.7
+          ]
+        ]
+      },
+      {
+        "key": "blue_rocket_left",
+        "label": "Blue Rocket, left side",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            5.32,
+            8.03
+          ],
+          [
+            6.27,
+            8.03
+          ],
+          [
+            5.99,
+            7.53
+          ],
+          [
+            5.59,
+            7.53
+          ]
+        ]
+      },
+      {
+        "key": "blue_cargo_ship",
+        "label": "Blue Cargo ship",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 5.57,
+        "y": 3.41,
+        "w": 2.43,
+        "h": 1.42
+      },
+      {
+        "key": "blue_cargo_ship_line",
+        "label": "Blue Cargo ship line",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 7.98,
+        "y": 0,
+        "w": 0.05,
+        "h": 8.23
+      },
+      {
+        "key": "blue_bay_front_right",
+        "label": "Blue Cargo ship front bay, right",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 5.86,
+        "y": 3.83,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_right_1",
+        "label": "Blue Cargo ship side bay 1 from the front, right",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 6.6,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_right_2",
+        "label": "Blue Cargo ship side bay 2 from the front, right",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 7.15,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_right_3",
+        "label": "Blue Cargo ship side bay 3 from the front, right",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 7.7,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_front_left",
+        "label": "Blue Cargo ship front bay, left",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 5.86,
+        "y": 4.4,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_left_1",
+        "label": "Blue Cargo ship side bay 1 from the front, left",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 6.6,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_left_2",
+        "label": "Blue Cargo ship side bay 2 from the front, left",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 7.15,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "blue_bay_side_left_3",
+        "label": "Blue Cargo ship side bay 3 from the front, left",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 7.7,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "red_hab_ramp",
+        "label": "Red HAB ramp (counts as Level 1)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 14.03,
+        "y": 2.21,
+        "w": 1.21,
+        "h": 3.82
+      },
+      {
+        "key": "red_hab_level1",
+        "label": "Red HAB Level 1 deck",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 14.33,
+        "y": 2.49,
+        "w": 0.91,
+        "h": 3.25
+      },
+      {
+        "key": "red_hab_level2_right",
+        "label": "Red HAB Level 2 deck, right",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.24,
+        "y": 4.72,
+        "w": 1.22,
+        "h": 1.02
+      },
+      {
+        "key": "red_hab_level2_left",
+        "label": "Red HAB Level 2 deck, left",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.24,
+        "y": 2.48,
+        "w": 1.22,
+        "h": 1.02
+      },
+      {
+        "key": "red_hab_level3",
+        "label": "Red HAB Level 3 deck",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.24,
+        "y": 3.5,
+        "w": 1.22,
+        "h": 1.22
+      },
+      {
+        "key": "red_depot_right",
+        "label": "Red Cargo depot, right",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.35,
+        "y": 5.75,
+        "w": 1.11,
+        "h": 0.55
+      },
+      {
+        "key": "red_depot_left",
+        "label": "Red Cargo depot, left",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.35,
+        "y": 1.94,
+        "w": 1.11,
+        "h": 0.55
+      },
+      {
+        "key": "red_hab_line",
+        "label": "Red HAB line",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 14.0,
+        "y": 0.0,
+        "w": 0.05,
+        "h": 8.23
+      },
+      {
+        "key": "red_loading_right",
+        "label": "Red Loading station, right",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 16.33,
+        "y": 6.98,
+        "w": 0.13,
+        "h": 1.16
+      },
+      {
+        "key": "red_loading_left",
+        "label": "Red Loading station, left",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 16.33,
+        "y": 0.09,
+        "w": 0.13,
+        "h": 1.16
+      },
+      {
+        "key": "red_rocket_right",
+        "label": "Red Rocket, right side",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            11.14,
+            8.03
+          ],
+          [
+            10.2,
+            8.03
+          ],
+          [
+            10.47,
+            7.53
+          ],
+          [
+            10.87,
+            7.53
+          ]
+        ]
+      },
+      {
+        "key": "red_rocket_left",
+        "label": "Red Rocket, left side",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            11.14,
+            0.2
+          ],
+          [
+            10.2,
+            0.2
+          ],
+          [
+            10.47,
+            0.7
+          ],
+          [
+            10.87,
+            0.7
+          ]
+        ]
+      },
+      {
+        "key": "red_cargo_ship",
+        "label": "Red Cargo ship",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 8.46,
+        "y": 3.41,
+        "w": 2.43,
+        "h": 1.42
+      },
+      {
+        "key": "red_cargo_ship_line",
+        "label": "Red Cargo ship line",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 8.43,
+        "y": 0.0,
+        "w": 0.05,
+        "h": 8.23
+      },
+      {
+        "key": "red_bay_front_right",
+        "label": "Red Cargo ship front bay, right",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 10.6,
+        "y": 4.4,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_right_1",
+        "label": "Red Cargo ship side bay 1 from the front, right",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 9.86,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_right_2",
+        "label": "Red Cargo ship side bay 2 from the front, right",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 9.31,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_right_3",
+        "label": "Red Cargo ship side bay 3 from the front, right",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 8.76,
+        "y": 4.63,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_front_left",
+        "label": "Red Cargo ship front bay, left",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 10.6,
+        "y": 3.83,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_left_1",
+        "label": "Red Cargo ship side bay 1 from the front, left",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 9.86,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_left_2",
+        "label": "Red Cargo ship side bay 2 from the front, left",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 9.31,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "red_bay_side_left_3",
+        "label": "Red Cargo ship side bay 3 from the front, left",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 8.76,
+        "y": 3.6,
+        "r": 0.13
+      },
+      {
+        "key": "cable_protector",
+        "label": "Cable protector (low bump on the floor)",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 8.13,
+        "y": 0,
+        "w": 0.2,
+        "h": 3.4
+      }
+    ]
+  },
+  "strategy": [
+    "Low or tall: a robot that only reached the lowest hatches could still use 24 scoring spots per alliance (the whole cargo ship and the bottom of both rockets), so teams asked whether a tall elevator was worth the weight, time and risk.",
+    "Rocket or cargo ship: the cargo ship was quicker and safer points, but only a full rocket earned the extra ranking point, and a rocket one piece short earned nothing extra.",
+    "Panels first or balls: a cargo is worth more than a panel, but it falls out and scores nothing unless its bay is closed, so alliances had to agree who sealed bays and who filled them.",
+    "One Level 3 climb or one more cycle: Level 3 was worth as much as four cargo, and with one partner on Level 1 it earned the docking point. But it took time to line up, used space on the platform and sometimes tipped a robot over.",
+    "Cargo or null panel in the side bays before the match: pre-loading cargo gave 3 points to whoever later closed the bay, while a null panel let robots drop in cargo straight away without sealing it first.",
+    "Leaving from Level 2: 3 extra points for little work, but the drop could damage the robot or spoil the first placement when driving by camera.",
+    "Send a defender or not: only one robot at a time could defend past the cargo ship line, and a good one also made the opponents' scouting numbers look worse than they were."
+  ],
+  "sources": [
+    {
+      "title": "2019 FIRST Robotics Competition Game and Season Manual",
+      "url": "https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf",
+      "usedFor": "All point values, ranking points, fouls, match timing and nominal field dimensions"
+    },
+    {
+      "title": "2019 Team Updates, combined",
+      "url": "https://firstfrc.blob.core.windows.net/frc2019/Manual/TeamUpdates/TeamUpdates-combined.pdf",
+      "usedFor": "Rule changes during the season. No point value or ranking point threshold changed"
+    },
+    {
+      "title": "Destination: Deep Space, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Destination:_Deep_Space",
+      "usedFor": "Point values, ranking points, timing and field size"
+    },
+    {
+      "title": "WPILib 2019 field image and size",
+      "url": "https://github.com/wpilibsuite/allwpilib/blob/v2024.3.2/fieldImages/src/main/native/resources/edu/wpi/first/fields/2019-deepspace.json",
+      "usedFor": "Field size, and positions of bays and loading stations"
+    },
+    {
+      "title": "Calling all scouting data, Chief Delphi",
+      "url": "https://www.chiefdelphi.com/t/calling-all-scouting-data/363859",
+      "usedFor": "What teams tracked and argued about, including robots that stayed low, null panels and defence"
+    }
+  ]
+}

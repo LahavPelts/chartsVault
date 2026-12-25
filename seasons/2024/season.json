@@ -1,0 +1,787 @@
+{
+ "year": 2024,
+ "game": "CRESCENDO",
+ "tagline": "Robots fed foam rings called notes into a high speaker and a low amp, then hung from chains on their stage.",
+ "pieces": [
+  {
+   "key": "note",
+   "label": "Note",
+   "plural": "Notes"
+  },
+  {
+   "key": "high_note",
+   "label": "High note",
+   "plural": "High notes"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 20,
+  "totalSec": 150,
+  "note": "The manual defines no separate endgame: 20 s is the closing window when the warning cue sounds and human players may throw high notes. It sits inside teleop. There is a 3 s scoring pause between auto and teleop. Speaker notes still count for 3 s after auto and 5 s after teleop, and the stage is judged 5 s after the end, or earlier once every robot is still."
+ },
+ "scoring": [
+  {
+   "key": "auto_leave",
+   "phase": "auto",
+   "action": "Leave the starting zone",
+   "points": 2,
+   "unit": "per robot",
+   "note": ""
+  },
+  {
+   "key": "auto_amp",
+   "phase": "auto",
+   "action": "Amp note",
+   "points": 2,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "auto_speaker",
+   "phase": "auto",
+   "action": "Speaker note",
+   "points": 5,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "teleop_amp",
+   "phase": "teleop",
+   "action": "Amp note",
+   "points": 1,
+   "unit": "per piece",
+   "note": "Two amp notes can be spent to amplify the speaker."
+  },
+  {
+   "key": "teleop_speaker",
+   "phase": "teleop",
+   "action": "Speaker note",
+   "points": 2,
+   "unit": "per piece",
+   "note": "Not amplified."
+  },
+  {
+   "key": "teleop_speaker_amplified",
+   "phase": "teleop",
+   "action": "Amplified speaker note",
+   "points": 5,
+   "unit": "per piece",
+   "note": "Amplification lasts 10 s or 4 speaker notes, whichever ends first, with 3 s of grace. At most 2 amp notes are banked."
+  },
+  {
+   "key": "trap",
+   "phase": "endgame",
+   "action": "Note in trap",
+   "points": 5,
+   "unit": "per piece",
+   "note": "One per trap, three traps per stage. Allowed at any point in teleop; usually done while climbing."
+  },
+  {
+   "key": "park",
+   "phase": "endgame",
+   "action": "Park in the stage zone",
+   "points": 1,
+   "unit": "per robot",
+   "note": "Not added to onstage points for the same robot."
+  },
+  {
+   "key": "onstage",
+   "phase": "endgame",
+   "action": "Onstage",
+   "points": 3,
+   "unit": "per robot",
+   "note": "Hanging from a chain."
+  },
+  {
+   "key": "onstage_spotlit",
+   "phase": "endgame",
+   "action": "Onstage, spotlit",
+   "points": 4,
+   "unit": "per robot",
+   "note": "Replaces the 3 points when a high note sits on the microphone above that chain."
+  },
+  {
+   "key": "harmony",
+   "phase": "endgame",
+   "action": "Harmony",
+   "points": 2,
+   "unit": "per extra robot on the same chain",
+   "note": "Two robots on one chain earn 2, three earn 4."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 2,
+   "rule": "Finish a qualification match with more points than the opponent.",
+   "note": ""
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level with the opponent.",
+   "note": ""
+  },
+  {
+   "key": "melody",
+   "label": "Melody",
+   "rp": 1,
+   "rule": "Score at least 18 notes in the amp and speaker combined, or 15 when both alliances completed the coopertition bonus.",
+   "note": "Coopertition: both alliances give up one amp note and press their button in the first 45 s of teleop; it earns a coopertition point (a ranking tiebreaker, not a ranking point) and is unused in playoffs. Raised to 21 (18 with coopertition) for district championships in Team Update 18 on 19 March 2024, and to 25 (21) for the FIRST Championship in Team Update 21 on 9 April 2024."
+  },
+  {
+   "key": "ensemble",
+   "label": "Ensemble",
+   "rp": 1,
+   "rule": "Earn at least 10 stage points with at least 2 robots onstage. Also awarded in qualifications when the opponent touches your robot while it is off the carpet at your stage, or touches it in the last 20 s while either robot is in your stage zone (rule G424).",
+   "note": "The threshold stayed the same all season."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Foul",
+   "points": 2
+  },
+  {
+   "label": "Tech foul",
+   "points": 5
+  }
+ ],
+ "field": {
+  "lengthM": 16.541,
+  "widthM": 8.211,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "Field size and trap (AprilTag) positions are the published WPILib values; the staged note positions are from the official layout drawing. Zones, wing line and subwoofer were read off that drawing, good to a few centimetres. Stage legs, core, podium panel, source corner and starting-zone corner near the source are approximate, about 5 cm. The amp is drawn as a 10 cm strip just outside the wall. The 2024 field is mirrored, not rotated: a red element is at (length - x, same y). Each alliance source sits in the corner beside the opposing wall. Stage left and right are named from that alliance's own driver station.",
+  "elements": [
+   {
+    "key": "blue_wing",
+    "label": "Blue wing",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 0,
+    "w": 5.872,
+    "h": 8.211
+   },
+   {
+    "key": "red_wing",
+    "label": "Red wing",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.669,
+    "y": 0,
+    "w": 5.872,
+    "h": 8.211
+   },
+   {
+    "key": "blue_starting_zone",
+    "label": "Blue starting zone",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      1.608
+     ],
+     [
+      1.864,
+      0.538
+     ],
+     [
+      1.933,
+      0.538
+     ],
+     [
+      1.933,
+      7.76
+     ],
+     [
+      0,
+      7.76
+     ]
+    ]
+   },
+   {
+    "key": "red_starting_zone",
+    "label": "Red starting zone",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.541,
+      1.608
+     ],
+     [
+      14.677,
+      0.538
+     ],
+     [
+      14.608,
+      0.538
+     ],
+     [
+      14.608,
+      7.76
+     ],
+     [
+      16.541,
+      7.76
+     ]
+    ]
+   },
+   {
+    "key": "blue_amp_zone",
+    "label": "Blue amp zone",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 7.76,
+    "w": 3.302,
+    "h": 0.452
+   },
+   {
+    "key": "red_amp_zone",
+    "label": "Red amp zone",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.239,
+    "y": 7.76,
+    "w": 3.302,
+    "h": 0.452
+   },
+   {
+    "key": "blue_source_zone",
+    "label": "Blue source zone",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      14.676,
+      0
+     ],
+     [
+      14.676,
+      0.538
+     ],
+     [
+      16.541,
+      1.608
+     ],
+     [
+      16.541,
+      1.054
+     ],
+     [
+      14.717,
+      0
+     ]
+    ]
+   },
+   {
+    "key": "red_source_zone",
+    "label": "Red source zone",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      1.865,
+      0
+     ],
+     [
+      1.865,
+      0.538
+     ],
+     [
+      0,
+      1.608
+     ],
+     [
+      0,
+      1.054
+     ],
+     [
+      1.824,
+      0
+     ]
+    ]
+   },
+   {
+    "key": "blue_stage_zone",
+    "label": "Blue stage zone",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      5.872,
+      2.725
+     ],
+     [
+      5.585,
+      2.56
+     ],
+     [
+      3.195,
+      3.94
+     ],
+     [
+      3.195,
+      4.27
+     ],
+     [
+      5.585,
+      5.651
+     ],
+     [
+      5.872,
+      5.486
+     ]
+    ]
+   },
+   {
+    "key": "red_stage_zone",
+    "label": "Red stage zone",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      10.669,
+      2.725
+     ],
+     [
+      10.956,
+      2.56
+     ],
+     [
+      13.346,
+      3.94
+     ],
+     [
+      13.346,
+      4.27
+     ],
+     [
+      10.956,
+      5.651
+     ],
+     [
+      10.669,
+      5.486
+     ]
+    ]
+   },
+   {
+    "key": "blue_subwoofer",
+    "label": "Blue subwoofer",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      4.511
+     ],
+     [
+      0.909,
+      5.016
+     ],
+     [
+      0.909,
+      6.081
+     ],
+     [
+      0,
+      6.586
+     ]
+    ]
+   },
+   {
+    "key": "red_subwoofer",
+    "label": "Red subwoofer",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.541,
+      4.511
+     ],
+     [
+      15.632,
+      5.016
+     ],
+     [
+      15.632,
+      6.081
+     ],
+     [
+      16.541,
+      6.586
+     ]
+    ]
+   },
+   {
+    "key": "blue_speaker",
+    "label": "Blue speaker",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 5.023,
+    "w": 0.459,
+    "h": 1.043
+   },
+   {
+    "key": "red_speaker",
+    "label": "Red speaker",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.082,
+    "y": 5.023,
+    "w": 0.459,
+    "h": 1.043
+   },
+   {
+    "key": "blue_amp",
+    "label": "Blue amp",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 1.537,
+    "y": 8.211,
+    "w": 0.61,
+    "h": 0.102
+   },
+   {
+    "key": "red_amp",
+    "label": "Red amp",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 14.395,
+    "y": 8.211,
+    "w": 0.61,
+    "h": 0.102
+   },
+   {
+    "key": "blue_stage_core",
+    "label": "Blue stage core",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.884,
+    "y": 4.106,
+    "r": 0.44
+   },
+   {
+    "key": "red_stage_core",
+    "label": "Red stage core",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.657,
+    "y": 4.106,
+    "r": 0.44
+   },
+   {
+    "key": "blue_podium",
+    "label": "Blue podium",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.264,
+    "y": 3.979,
+    "w": 0.127,
+    "h": 0.254
+   },
+   {
+    "key": "red_podium",
+    "label": "Red podium",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.15,
+    "y": 3.979,
+    "w": 0.127,
+    "h": 0.254
+   },
+   {
+    "key": "blue_stage_leg_podium",
+    "label": "Blue stage leg by the podium",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.391,
+    "y": 4.106,
+    "r": 0.127
+   },
+   {
+    "key": "red_stage_leg_podium",
+    "label": "Red stage leg by the podium",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.15,
+    "y": 4.106,
+    "r": 0.127
+   },
+   {
+    "key": "blue_stage_leg_amp_side",
+    "label": "Blue stage leg on the amp side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.631,
+    "y": 5.4,
+    "r": 0.127
+   },
+   {
+    "key": "red_stage_leg_amp_side",
+    "label": "Red stage leg on the amp side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 10.91,
+    "y": 5.4,
+    "r": 0.127
+   },
+   {
+    "key": "blue_stage_leg_table_side",
+    "label": "Blue stage leg on the scoring-table side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.631,
+    "y": 2.812,
+    "r": 0.127
+   },
+   {
+    "key": "red_stage_leg_table_side",
+    "label": "Red stage leg on the scoring-table side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 10.91,
+    "y": 2.812,
+    "r": 0.127
+   },
+   {
+    "key": "blue_trap_left",
+    "label": "Blue trap, stage left (tag 15)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.641,
+    "y": 4.498,
+    "r": 0.12
+   },
+   {
+    "key": "blue_trap_center",
+    "label": "Blue trap, stage center (tag 14)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.321,
+    "y": 4.105,
+    "r": 0.12
+   },
+   {
+    "key": "blue_trap_right",
+    "label": "Blue trap, stage right (tag 16)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.641,
+    "y": 3.713,
+    "r": 0.12
+   },
+   {
+    "key": "red_trap_left",
+    "label": "Red trap, stage left (tag 11)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.905,
+    "y": 3.713,
+    "r": 0.12
+   },
+   {
+    "key": "red_trap_center",
+    "label": "Red trap, stage center (tag 13)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.22,
+    "y": 4.105,
+    "r": 0.12
+   },
+   {
+    "key": "red_trap_right",
+    "label": "Red trap, stage right (tag 12)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.905,
+    "y": 4.498,
+    "r": 0.12
+   },
+   {
+    "key": "blue_note_amp_side",
+    "label": "Blue wing note, amp side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 2.896,
+    "y": 7.001,
+    "r": 0.178
+   },
+   {
+    "key": "red_note_amp_side",
+    "label": "Red wing note, amp side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.645,
+    "y": 7.001,
+    "r": 0.178
+   },
+   {
+    "key": "blue_note_middle",
+    "label": "Blue wing note, in front of the speaker",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 2.896,
+    "y": 5.553,
+    "r": 0.178
+   },
+   {
+    "key": "red_note_middle",
+    "label": "Red wing note, in front of the speaker",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.645,
+    "y": 5.553,
+    "r": 0.178
+   },
+   {
+    "key": "blue_note_podium",
+    "label": "Blue wing note, by the podium",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 2.896,
+    "y": 4.106,
+    "r": 0.178
+   },
+   {
+    "key": "red_note_podium",
+    "label": "Red wing note, by the podium",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.645,
+    "y": 4.106,
+    "r": 0.178
+   },
+   {
+    "key": "centerline",
+    "label": "Centre line",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      8.245,
+      0
+     ],
+     [
+      8.296,
+      0
+     ],
+     [
+      8.296,
+      8.211
+     ],
+     [
+      8.245,
+      8.211
+     ]
+    ]
+   },
+   {
+    "key": "center_note_1",
+    "label": "Centre note 1 (amp side)",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.271,
+    "y": 7.458,
+    "r": 0.178
+   },
+   {
+    "key": "center_note_2",
+    "label": "Centre note 2",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.271,
+    "y": 5.782,
+    "r": 0.178
+   },
+   {
+    "key": "center_note_3",
+    "label": "Centre note 3",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.271,
+    "y": 4.106,
+    "r": 0.178
+   },
+   {
+    "key": "center_note_4",
+    "label": "Centre note 4",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.271,
+    "y": 2.429,
+    "r": 0.178
+   },
+   {
+    "key": "center_note_5",
+    "label": "Centre note 5 (source side)",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.271,
+    "y": 0.753,
+    "r": 0.178
+   }
+  ]
+ },
+ "strategy": [
+  "Amp or speaker: two amp notes earn little themselves but turn up to four speaker notes in the next 10 seconds from 2 points into 5, so alliances needed the right mix instead of three speaker shooters.",
+  "When to press the amplify button: at once to keep the cycle moving, or held until notes were staged close to the speaker so the full four-note limit was used.",
+  "Passing or full-field cycling: lobbing notes from midfield removed long drives, but only paid off when the scoring robot could clear the pile as fast as it arrived.",
+  "One feeder or two: double feeding produced some very high scores, yet one good defender or note thief could disrupt most of the alliance at once.",
+  "Climb time or one more cycle: a climb was worth 3 points, more than a normal speaker note (2) but less than an amplified one (5), so its main draw was the ensemble ranking point and it mattered less in playoffs.",
+  "Building a trap mechanism: 5 points and a shortcut to the ensemble threshold, against weight, complexity and time spent under the stage.",
+  "Low robot or tall robot: fitting under the stage gave shorter routes, while a taller robot could shoot over defenders and reach the amp and trap more easily.",
+  "Autos close to the speaker or out to the centre line: near notes were safer, while centre notes were contested and denied the opponent pieces."
+ ],
+ "sources": [
+  {
+   "title": "2024 FRC Game Manual, V10",
+   "url": "https://firstfrc.blob.core.windows.net/frc2024/Manual/2024GameManual.pdf"
+  },
+  {
+   "title": "2024 FRC Team Updates (combined)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2024/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+  },
+  {
+   "title": "Wikipedia: Crescendo (FIRST)",
+   "url": "https://en.wikipedia.org/wiki/Crescendo_(FIRST)"
+  },
+  {
+   "title": "Official score breakdowns in the data of Team 111 WildStang",
+   "url": "https://github.com/wildstang/2024_scouting_data"
+  },
+  {
+   "title": "2024 field layout and marking diagram",
+   "url": "https://firstfrc.blob.core.windows.net/frc2024/FieldAssets/2024LayoutMarkingDiagram.pdf"
+  },
+  {
+   "title": "WPILib 2024 AprilTag layout (v2024.3.2)",
+   "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2024.3.2/apriltag/src/main/native/resources/edu/wpi/first/apriltag/2024-crescendo.json"
+  },
+  {
+   "title": "Team 6328 public 2024 robot code, FieldConstants",
+   "url": "https://github.com/Mechanical-Advantage/RobotCode2024Public"
+  },
+  {
+   "title": "Chief Delphi: two passing robots strategy",
+   "url": "https://www.chiefdelphi.com/t/461687"
+  },
+  {
+   "title": "Chief Delphi: thoughts on Crescendo a few weeks in",
+   "url": "https://www.chiefdelphi.com/t/460982"
+  },
+  {
+   "title": "Chief Delphi: pre-week-zero strategy analysis",
+   "url": "https://www.chiefdelphi.com/t/455069"
+  }
+ ]
+}

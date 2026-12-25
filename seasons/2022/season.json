@@ -1,0 +1,844 @@
+{
+ "year": 2022,
+ "game": "RAPID REACT",
+ "tagline": "Robots shot oversized tennis balls of their own colour into a two-level hub in the middle of the field, then climbed a set of four rungs.",
+ "pieces": [
+  {
+   "key": "cargo",
+   "label": "Cargo",
+   "plural": "Cargo"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 30,
+  "totalSec": 150,
+  "note": "The manual defines only auto and teleop. The 30 s endgame is the end of teleop, when a sound marks that robots in their own hangar zone are protected from contact; climbing earlier is allowed and counts the same. Cargo still falling through the hub counts for up to 5 s after auto and 10 s after the match. Rungs are judged 5 s after the end, or earlier once every robot is still."
+ },
+ "scoring": [
+  {
+   "key": "auto_taxi",
+   "phase": "auto",
+   "action": "Taxi: leave the starting tarmac",
+   "points": 2,
+   "unit": "per robot",
+   "note": "The bumpers have to be completely out of the tarmac the robot started in at some point in auto."
+  },
+  {
+   "key": "auto_cargo_lower",
+   "phase": "auto",
+   "action": "Cargo in the lower hub",
+   "points": 2,
+   "unit": "per piece",
+   "note": "Own colour only. Cargo thrown in by the human players in auto counts too."
+  },
+  {
+   "key": "auto_cargo_upper",
+   "phase": "auto",
+   "action": "Cargo in the upper hub",
+   "points": 4,
+   "unit": "per piece",
+   "note": "Own colour only. Cargo thrown in by the human players in auto counts too."
+  },
+  {
+   "key": "tele_cargo_lower",
+   "phase": "teleop",
+   "action": "Cargo in the lower hub",
+   "points": 1,
+   "unit": "per piece",
+   "note": "Own colour only. Scored cargo rolls back onto the field after a few seconds, so there is no limit."
+  },
+  {
+   "key": "tele_cargo_upper",
+   "phase": "teleop",
+   "action": "Cargo in the upper hub",
+   "points": 2,
+   "unit": "per piece",
+   "note": "Own colour only. Scored cargo rolls back onto the field after a few seconds, so there is no limit."
+  },
+  {
+   "key": "climb_low",
+   "phase": "endgame",
+   "action": "Hang on the low rung",
+   "points": 4,
+   "unit": "per robot",
+   "note": "One rung per robot; the lowest rung touched decides the level."
+  },
+  {
+   "key": "climb_mid",
+   "phase": "endgame",
+   "action": "Hang on the mid rung",
+   "points": 6,
+   "unit": "per robot",
+   "note": "One rung per robot; the lowest rung touched decides the level."
+  },
+  {
+   "key": "climb_high",
+   "phase": "endgame",
+   "action": "Hang on the high rung",
+   "points": 10,
+   "unit": "per robot",
+   "note": "Cannot be reached straight from the floor within the height limit, so robots climb rung by rung."
+  },
+  {
+   "key": "climb_traversal",
+   "phase": "endgame",
+   "action": "Hang on the traversal rung",
+   "points": 15,
+   "unit": "per robot",
+   "note": "Also given to a robot that an opponent touches while it is on its own mid, high or traversal rung, or while it is in its own hangar zone in the last 30 s (rule G208)."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 2,
+   "rule": "Finish the qualification match with more points than the opponent.",
+   "note": "No ranking points in playoffs. Most a team can earn in one match is 4."
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level on points.",
+   "note": ""
+  },
+  {
+   "key": "cargo_bonus",
+   "label": "Cargo bonus",
+   "rp": 1,
+   "rule": "Score at least 20 own-colour cargo in the hub over the whole match, either level. Scoring 5 or more of them in auto (a quintet) lowers the target to 18.",
+   "note": "Unchanged all season, including the Championship. Column rp1 in the match files."
+  },
+  {
+   "key": "hangar_bonus",
+   "label": "Hangar bonus",
+   "rp": 1,
+   "rule": "Earn at least 16 hangar points as an alliance. One traversal is one point short: it needs a second robot on any rung.",
+   "note": "Unchanged all season, including the Championship. Column rp2 in the match files."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Foul (points go to the opponent)",
+   "points": 4
+  },
+  {
+   "label": "Tech foul (points go to the opponent)",
+   "points": 8
+  }
+ ],
+ "field": {
+  "lengthM": 16.4592,
+  "widthM": 8.2296,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "Overall size is the published WPILib value (54 ft by 27 ft). Tarmacs, centre line, hangar zones, launch pad faces, terminal faces, cargo lines and the 12 cargo marks around the hub are calculated from dimensions on the official layout drawing (its tolerance is about 1 cm for lengths and 3 degrees for the centre line). Rung distances from the wall and hub openings are manual values. Approximate, within roughly 5 to 10 cm: how far rungs reach sideways, driver station edges, the cargo in front of each terminal, and the drawn thickness of rungs, launch pads and fenders. The terminal itself stands outside the rectangle; the triangle is the part of the corner it cuts off, so nothing on the field is inside it. The field is rotated by 180 degrees, not mirrored: red is blue with (x, y) replaced by (length - x, width - y). The blue hangar is therefore at high y and the red hangar at low y. The scoring table is along y=0.",
+  "elements": [
+   {
+    "key": "hub_upper",
+    "label": "Upper hub opening",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.23,
+    "y": 4.115,
+    "r": 0.61
+   },
+   {
+    "key": "hub_lower",
+    "label": "Lower hub opening",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.23,
+    "y": 4.115,
+    "r": 0.767
+   },
+   {
+    "key": "fender_1",
+    "label": "Hub fender facing a blue tarmac",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      7.216,
+      3.878
+     ],
+     [
+      7.635,
+      4.969
+     ],
+     [
+      7.683,
+      4.951
+     ],
+     [
+      7.264,
+      3.86
+     ]
+    ]
+   },
+   {
+    "key": "fender_2",
+    "label": "Hub fender facing a blue tarmac",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      8.466,
+      3.102
+     ],
+     [
+      7.376,
+      3.52
+     ],
+     [
+      7.394,
+      3.568
+     ],
+     [
+      8.485,
+      3.149
+     ]
+    ]
+   },
+   {
+    "key": "fender_3",
+    "label": "Hub fender facing a red tarmac",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      9.243,
+      4.352
+     ],
+     [
+      8.824,
+      3.261
+     ],
+     [
+      8.777,
+      3.279
+     ],
+     [
+      9.195,
+      4.37
+     ]
+    ]
+   },
+   {
+    "key": "fender_4",
+    "label": "Hub fender facing a red tarmac",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      7.993,
+      5.128
+     ],
+     [
+      9.084,
+      4.709
+     ],
+     [
+      9.065,
+      4.662
+     ],
+     [
+      7.975,
+      5.081
+     ]
+    ]
+   },
+   {
+    "key": "center_line",
+    "label": "Centre line (splits the blue and red halves)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      6.37,
+      8.23
+     ],
+     [
+      6.425,
+      8.23
+     ],
+     [
+      10.089,
+      0.0
+     ],
+     [
+      10.034,
+      0.0
+     ]
+    ]
+   },
+   {
+    "key": "cable_protector",
+    "label": "Cable protector (bump)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      8.779,
+      3.099
+     ],
+     [
+      10.122,
+      0.083
+     ],
+     [
+      9.96,
+      0.01
+     ],
+     [
+      8.617,
+      3.027
+     ]
+    ]
+   },
+   {
+    "key": "blue_tarmac_hangar_side",
+    "label": "Blue tarmac nearest its own hangar",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      5.416,
+      5.195
+     ],
+     [
+      5.471,
+      3.092
+     ],
+     [
+      7.212,
+      3.867
+     ],
+     [
+      7.639,
+      4.98
+     ],
+     [
+      6.864,
+      6.721
+     ]
+    ]
+   },
+   {
+    "key": "red_tarmac_hangar_side",
+    "label": "Red tarmac nearest its own hangar",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      11.043,
+      3.035
+     ],
+     [
+      10.988,
+      5.138
+     ],
+     [
+      9.247,
+      4.363
+     ],
+     [
+      8.82,
+      3.249
+     ],
+     [
+      9.595,
+      1.509
+     ]
+    ]
+   },
+   {
+    "key": "blue_tarmac_terminal_side",
+    "label": "Blue tarmac nearest its own terminal",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      7.15,
+      1.301
+     ],
+     [
+      9.253,
+      1.356
+     ],
+     [
+      8.478,
+      3.097
+     ],
+     [
+      7.364,
+      3.524
+     ],
+     [
+      5.623,
+      2.749
+     ]
+    ]
+   },
+   {
+    "key": "red_tarmac_terminal_side",
+    "label": "Red tarmac nearest its own terminal",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      9.31,
+      6.929
+     ],
+     [
+      7.207,
+      6.873
+     ],
+     [
+      7.982,
+      5.133
+     ],
+     [
+      9.095,
+      4.705
+     ],
+     [
+      10.836,
+      5.48
+     ]
+    ]
+   },
+   {
+    "key": "blue_hangar_zone",
+    "label": "Blue hangar zone",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 5.283,
+    "w": 3.27,
+    "h": 2.946
+   },
+   {
+    "key": "red_hangar_zone",
+    "label": "Red hangar zone",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.189,
+    "y": 0.0,
+    "w": 3.27,
+    "h": 2.946
+   },
+   {
+    "key": "blue_rung_traversal",
+    "label": "Blue traversal rung (15)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.97,
+    "y": 5.613,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "red_rung_traversal",
+    "label": "Red traversal rung (15)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.448,
+    "y": 0.483,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "blue_rung_high",
+    "label": "Blue high rung (10)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 1.579,
+    "y": 5.613,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "red_rung_high",
+    "label": "Red high rung (10)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 14.838,
+    "y": 0.483,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "blue_rung_mid",
+    "label": "Blue mid rung (6)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 2.189,
+    "y": 5.613,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "red_rung_mid",
+    "label": "Red mid rung (6)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 14.228,
+    "y": 0.483,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "blue_rung_low",
+    "label": "Blue low rung (4)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.256,
+    "y": 5.613,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "red_rung_low",
+    "label": "Red low rung (4)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.162,
+    "y": 0.483,
+    "w": 0.042,
+    "h": 2.134
+   },
+   {
+    "key": "blue_launch_pad_1",
+    "label": "Blue launch pad (at the guardrail)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.175,
+    "y": 7.804,
+    "w": 0.051,
+    "h": 0.254
+   },
+   {
+    "key": "red_launch_pad_1",
+    "label": "Red launch pad (at the guardrail)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.234,
+    "y": 0.171,
+    "w": 0.051,
+    "h": 0.254
+   },
+   {
+    "key": "blue_launch_pad_2",
+    "label": "Blue launch pad (towards mid-field)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.175,
+    "y": 5.353,
+    "w": 0.051,
+    "h": 0.254
+   },
+   {
+    "key": "red_launch_pad_2",
+    "label": "Red launch pad (towards mid-field)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.234,
+    "y": 2.623,
+    "w": 0.051,
+    "h": 0.254
+   },
+   {
+    "key": "blue_terminal",
+    "label": "Blue terminal (corner cut off by its front face)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      1.717,
+      0.0
+     ],
+     [
+      0.0,
+      1.793
+     ]
+    ]
+   },
+   {
+    "key": "red_terminal",
+    "label": "Red terminal (corner cut off by its front face)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.459,
+      8.23
+     ],
+     [
+      14.743,
+      8.23
+     ],
+     [
+      16.459,
+      6.436
+     ]
+    ]
+   },
+   {
+    "key": "blue_driver_station_1",
+    "label": "Blue driver station 1",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 5.519,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "red_driver_station_1",
+    "label": "Red driver station 1",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.358,
+    "y": 0.848,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "blue_driver_station_2",
+    "label": "Blue driver station 2",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 3.656,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "red_driver_station_2",
+    "label": "Red driver station 2",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.358,
+    "y": 2.711,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "blue_driver_station_3",
+    "label": "Blue driver station 3",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 1.793,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "red_driver_station_3",
+    "label": "Red driver station 3",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.358,
+    "y": 4.574,
+    "w": 0.102,
+    "h": 1.863
+   },
+   {
+    "key": "blue_cargo_line",
+    "label": "Blue cargo line (spare opponent cargo starts behind it)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.305,
+    "y": 2.098,
+    "w": 0.051,
+    "h": 0.914
+   },
+   {
+    "key": "red_cargo_line",
+    "label": "Red cargo line (spare opponent cargo starts behind it)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.104,
+    "y": 5.217,
+    "w": 0.051,
+    "h": 0.914
+   },
+   {
+    "key": "blue_cargo_a",
+    "label": "Blue cargo staged next to its own tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.943,
+    "y": 6.189,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_a",
+    "label": "Red cargo staged next to its own tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.516,
+    "y": 2.041,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_b",
+    "label": "Blue cargo staged next to its own tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.056,
+    "y": 1.872,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_b",
+    "label": "Red cargo staged next to its own tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.403,
+    "y": 6.358,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_c",
+    "label": "Blue cargo staged next to its own tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.571,
+    "y": 0.285,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_c",
+    "label": "Red cargo staged next to its own tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 8.888,
+    "y": 7.945,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_d",
+    "label": "Red cargo staged next to the opposing tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 5.987,
+    "y": 7.288,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_d",
+    "label": "Blue cargo staged next to the opposing tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 10.473,
+    "y": 0.941,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_e",
+    "label": "Red cargo staged next to the opposing tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 4.439,
+    "y": 3.257,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_e",
+    "label": "Blue cargo staged next to the opposing tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 12.02,
+    "y": 4.972,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_f",
+    "label": "Red cargo staged next to the opposing tarmacs",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.087,
+    "y": 0.324,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_f",
+    "label": "Blue cargo staged next to the opposing tarmacs",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.372,
+    "y": 7.905,
+    "r": 0.121
+   },
+   {
+    "key": "blue_cargo_terminal",
+    "label": "Blue cargo staged in front of its own terminal",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.067,
+    "y": 1.097,
+    "r": 0.121
+   },
+   {
+    "key": "red_cargo_terminal",
+    "label": "Red cargo staged in front of its own terminal",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.392,
+    "y": 7.133,
+    "r": 0.121
+   }
+  ]
+ },
+ "strategy": [
+  "Traversal or another cycle: 15 points for the top rung equals seven or eight upper-hub balls, but every second of a long climb was scoring time, and a slip near the end could drop a robot to 6 or to nothing.",
+  "Upper or lower hub: the upper hub paid double, the lower hub was easier to hit. Both count the same towards the 20-cargo bonus, so a weak shooter could still help its alliance to the ranking point from the lower hub.",
+  "Shooting from the fender, the tarmac or anywhere: a shot against the hub was simple to line up but crowded by the hub traffic, launch pads gave protection from contact at a long distance, and a turret or a fast swerve let robots shoot from wherever they picked up.",
+  "Chasing your own colour or hiding theirs: only 11 balls of each colour exist and only two can be carried, so some robots spent cycles moving opponent cargo to the far end of the field. It lowers the other score but adds nothing to yours.",
+  "Auto greed: a five-ball auto gives the quintet and cuts the cargo target to 18, but needs one tarmac, a trip to the terminal and a partner that stays out of the way; two two-ball autos plus a third preload reach the same five with less risk, if all three robots deliver.",
+  "Three climbs on one hangar: 16 points can come from a traversal plus any other rung, a high plus a mid, or three mids, so alliances had to agree who climbs first and who takes which rung before the last 30 seconds.",
+  "Defence: driving in the open between terminal and hub was legal to disrupt, but contact with a robot on its launch pad was a foul and contact with a climbing robot handed it a full traversal climb."
+ ],
+ "sources": [
+  {
+   "title": "2022 FIRST Robotics Competition Game Manual (final version)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2022/Manual/2022FRCGameManual.pdf"
+  },
+  {
+   "title": "2022 Team Updates 01 to 21, combined",
+   "url": "https://firstfrc.blob.core.windows.net/frc2022/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+  },
+  {
+   "title": "2022 Field Layout and Marking drawing FE-2022",
+   "url": "https://firstfrc.blob.core.windows.net/frc2022/FieldAssets/2022LayoutMarkingDiagram.pdf"
+  },
+  {
+   "title": "WPILib 2022 AprilTag layout",
+   "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2023.4.3/apriltag/src/main/native/resources/edu/wpi/first/apriltag/2022-rapidreact.json"
+  },
+  {
+   "title": "FRC 6328 RobotCode2022, FieldConstants.java",
+   "url": "https://raw.githubusercontent.com/Mechanical-Advantage/RobotCode2022/main/src/main/java/frc/robot/FieldConstants.java"
+  },
+  {
+   "title": "Rapid React, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rapid_React"
+  },
+  {
+   "title": "Best scouting metrics for Rapid React (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/400874"
+  },
+  {
+   "title": "Rapid React strategy slides hosted by FRC 3847 Spectrum",
+   "url": "https://docs.google.com/presentation/d/1ds0-b_hzbc6l7c-GeNb7hqMawF7ZjPcb2eSuLVgDkA0/htmlpresent"
+  }
+ ]
+}

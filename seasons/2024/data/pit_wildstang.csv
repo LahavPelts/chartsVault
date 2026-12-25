@@ -1,0 +1,149 @@
+event,team,scouter,scout_unsure,form_untouched,drivetrain,drive_motor,wheel_type,weight_lb,scores_speaker,scores_amp,scores_trap,intake_floor,intake_source,autos_listed,most_notes_in_auto,auto_plans
+2024ilpe,144,S18,0,0,swerve,vortex,colson,100,1,1,1,1,1,4,4,subwoofer_center: preload > leave > wb > wc > wa | subwoofer_center: preload > leave > wb > wc | subwoofer_source_side: preload > leave > ce > cd | amp_side: preload > leave > wa > ca
+2024ilpe,171,S17,0,0,swerve,neo,rev,100,1,1,0,1,1,1,2,subwoofer_source_side: preload > ce
+2024ilpe,325,S18,0,0,swerve,vortex,rev,102,1,1,1,1,0,3,4,subwoofer_center: preload > leave > wb > wa > wc | amp_side: preload > leave > wa > wb | source_side: leave > preload > wc > wb
+2024ilpe,1736,S18,0,0,swerve,neo,treaded,99,1,0,0,1,0,5,2,subwoofer_center: preload > leave | start_not_given: leave | subwoofer_center: preload > leave > wb | subwoofer_amp_side: preload > leave | subwoofer_source_side: preload > leave
+2024ilpe,1756,S18,0,0,swerve,falcon,kop,120,1,1,1,1,0,2,6,subwoofer_center: preload > leave > wc > wb > wa > ca > cb | subwoofer_source_side: preload > leave > ce > cd
+2024ilpe,2022,S17,0,0,swerve,falcon,treaded,119,1,1,0,1,1,1,1,subwoofer_amp_side: preload > leave
+2024ilpe,2039,S17,0,0,swerve,falcon,tpu,122,1,1,0,1,1,4,5,subwoofer_center: preload > wa > wb > wc | subwoofer_center: preload > wa > wb > wc > ce | subwoofer_amp_side: preload > wa > ca > cb | subwoofer_source_side: preload > ce > cd
+2024ilpe,2040,S17,0,0,swerve,neo,treaded,116,1,1,1,1,0,2,6,subwoofer_center: preload > wc > wb > cb > ca > wa | subwoofer_source_side: preload > wc > wb > cb > ca > wa
+2024ilpe,2338,S33,1,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilpe,2481,S33,1,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilpe,2704,S33,1,0,swerve,neo,treaded,94,1,1,0,0,0,0,,
+2024ilpe,2826,S33,1,0,swerve,vortex,kop,110,1,1,0,1,1,0,,
+2024ilpe,3067,S14,0,0,swerve,falcon,treaded,98,1,1,0,1,1,0,,
+2024ilpe,3352,S14,0,0,tank,other,other,112,1,1,0,1,0,1,0,amp_side: leave
+2024ilpe,3488,S18,0,0,other,falcon,other,96,1,1,0,1,0,1,1,subwoofer_center: preload > leave
+2024ilpe,3695,S14,0,0,tank,neo,kop,87,1,0,0,1,0,0,,
+2024ilpe,4028,S14,0,0,swerve,kraken,treaded,115,1,1,1,1,0,0,,
+2024ilpe,4096,S14,0,0,swerve,kraken,treaded,123,1,1,0,1,0,2,5,source_side: leave > preload > cd > ce | subwoofer_center: leave > preload > wa > wb > wc > ca
+2024ilpe,4143,S14,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilpe,4213,S14,0,0,swerve,other,treaded,91,1,1,0,1,0,1,2,subwoofer_center: preload > leave > wb
+2024ilpe,4314,S14,0,0,tank,other,other,90,1,0,0,0,1,0,,
+2024ilpe,5041,S14,0,0,swerve,neo,treaded,95,1,1,0,1,0,1,3,subwoofer_center: preload > leave > wb > wa
+2024ilpe,5125,S14,0,0,swerve,neo,rev,69,1,1,0,1,1,0,,
+2024ilpe,5442,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilpe,5822,S33,1,0,swerve,falcon,treaded,95,1,1,0,1,1,0,,
+2024ilpe,5847,S33,1,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilpe,5934,S18,0,0,swerve,neo,rev,120,1,1,0,1,1,3,2,subwoofer_amp_side: preload > leave | subwoofer_source_side: preload > leave | subwoofer_center: preload > leave > wb
+2024ilpe,6237,S17,1,0,swerve,neo,colson,85,1,1,0,1,1,3,2,subwoofer_center: preload > wb | subwoofer_amp_side: preload > leave | subwoofer_source_side: preload > leave
+2024ilpe,6317,S17,0,0,swerve,neo,colson,101,1,1,0,1,1,11,4,subwoofer_center: preload > wa > wb > wc | subwoofer_center: preload > wb > wc > cc | subwoofer_amp_side: preload > wa > ca | subwoofer_source_side: preload > ce > cd | subwoofer_source_side: preload > cd > ce | subwoofer_amp_side: preload > wa | subwoofer_center: preload > wc | subwoofer_center: preload > wb | subwoofer_center: preload > wa > wc | subwoofer_center: preload > wa > wb | subwoofer_center: preload > wb > wc
+2024ilpe,6651,S17,0,0,swerve,kraken,treaded,,1,0,0,1,1,1,1,source_side: preload
+2024ilpe,7417,S18,0,0,tank,other,kop,96,1,0,0,1,0,0,,
+2024ilpe,7848,S18,0,0,swerve,neo,rev,100,1,1,0,1,0,3,2,subwoofer_center: preload > leave > wb | subwoofer_amp_side: preload > leave > wa | subwoofer_source_side: preload > leave > wc
+2024ilpe,8024,S18,0,0,swerve,neo,rev,86,1,1,0,1,1,0,,
+2024ilpe,8122,S08,1,0,swerve,vortex,rev,103,1,1,0,1,0,3,4,subwoofer_center: preload > wa > wb > wc | subwoofer_amp_side: preload > wa > ca | subwoofer_source_side: preload > wc > ce
+2024ilpe,8880,S18,1,0,swerve,neo,rev,96,1,1,0,1,1,3,1,subwoofer_center: preload > leave | subwoofer_amp_side: preload > leave | subwoofer_source_side: preload > leave
+2024ilpe,9082,S18,0,0,other,neo,other,97,1,1,0,1,0,1,2,subwoofer_center: preload > leave > wb
+2024ilch,16,S33,0,0,swerve,kraken,kop,124,1,1,0,1,0,0,,
+2024ilch,191,S33,0,0,swerve,neo,treaded,125,1,1,0,1,0,0,,
+2024ilch,359,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,648,S33,0,0,swerve,other,kop,112,0,0,0,0,0,0,,
+2024ilch,930,S33,0,0,swerve,kraken,kop,113,0,0,0,0,0,0,,
+2024ilch,1622,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,1736,S33,0,0,swerve,neo,treaded,111,0,0,0,0,0,0,,
+2024ilch,1739,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,1781,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,1986,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,2022,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,2040,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,2077,S33,0,0,swerve,neo,rev,88,0,0,0,0,0,0,,
+2024ilch,2151,S08,1,0,tank,other,other,70,1,0,0,1,0,0,,
+2024ilch,2338,S33,0,1,tank,other,kop,,0,0,0,0,0,0,,
+2024ilch,2383,S11,0,0,swerve,other,treaded,97,1,1,0,1,0,3,5,subwoofer_center: preload > leave > wc > wb > wa > cb | amp_side: leave > preload > wa > ca > cb | subwoofer_source_side: preload > leave > ce > cd
+2024ilch,2725,S33,0,0,tank,other,kop,54,1,0,0,0,1,2,1,subwoofer_amp_side: leave > preload | subwoofer_center: leave > preload
+2024ilch,3023,S11,0,0,swerve,falcon,treaded,116,1,1,0,1,0,3,3,amp_side: preload > leave > wa > ca | subwoofer_center: preload > leave > wb > cb | subwoofer_center: preload > leave > wb > wa
+2024ilch,3061,S11,0,0,swerve,kraken,treaded,,1,1,0,1,0,2,5,subwoofer_amp_side: leave > preload > ca > wc > wb > wa | subwoofer_source_side: leave > preload > ce > cd > cc
+2024ilch,3067,S11,0,0,swerve,falcon,treaded,93,1,1,0,1,1,3,2,subwoofer_center: preload > leave > wb | subwoofer_amp_side: preload > leave > wa | start_not_given: preload > leave
+2024ilch,3110,S11,0,0,tank,other,kop,,1,1,0,0,1,2,1,subwoofer_center: preload > leave | subwoofer_source_side: preload > leave
+2024ilch,3792,S11,0,0,swerve,falcon,treaded,110,1,0,0,1,0,3,4,subwoofer_center: preload > leave > wc > wb > wa | subwoofer_source_side: preload > leave > ce | subwoofer_amp_side: preload > leave > wa > ca
+2024ilch,4096,S11,0,0,swerve,kraken,treaded,124,1,0,0,1,0,4,4,subwoofer_amp_side: preload > leave > wa > ca > cb | source_side: leave > ca | subwoofer_center: leave > wc > wb > wa > ca | source_side: leave > preload > ce > cd
+2024ilch,4645,S11,0,0,swerve,neo,treaded,108,1,1,0,1,1,3,2,subwoofer_amp_side: preload > leave > wa | subwoofer_center: preload > leave > wb | subwoofer_source_side: preload > leave > wc
+2024ilch,4655,S11,1,0,swerve,neo,colson,102,1,1,1,1,0,4,3,subwoofer_amp_side: leave > preload > wa > ca | subwoofer_source_side: leave > preload > wc > ce | subwoofer_amp_side: leave > preload > ca | subwoofer_source_side: leave > preload > ce
+2024ilch,4702,S27,0,0,tank,neo,other,87,1,1,0,1,0,0,,
+2024ilch,4731,S27,0,0,swerve,neo,colson,99,1,1,0,0,1,5,1,amp_side: preload | subwoofer_amp_side: preload | subwoofer_center: preload | subwoofer_source_side: preload | source_side: preload
+2024ilch,4787,S27,0,0,swerve,vortex,treaded,80,1,0,0,1,1,1,2,subwoofer_center: preload > leave > wb
+2024ilch,5125,S27,0,0,swerve,neo,rev,71,1,1,0,1,0,0,,
+2024ilch,5822,S27,0,0,swerve,falcon,treaded,97,1,1,0,1,0,1,4,subwoofer_center: preload > wa > wb > wc
+2024ilch,5847,S27,0,0,swerve,other,treaded,121,1,1,0,1,0,3,2,subwoofer_amp_side: preload > leave | subwoofer_center: preload > leave > wb | subwoofer_source_side: preload > leave > ce
+2024ilch,5934,S27,0,0,swerve,neo,colson,123,1,1,0,1,1,1,4,subwoofer_center: preload > wa > wb > wc
+2024ilch,6402,S27,0,0,tank,other,kop,,1,1,0,1,0,1,1,subwoofer_center: preload
+2024ilch,6421,S27,0,0,swerve,kraken,treaded,122,1,1,0,1,0,2,6,subwoofer_center: preload > wa > wb > wc > preload > cc | source_side: preload > cc > cb
+2024ilch,6574,S43,0,0,swerve,neo,treaded,109,1,1,0,1,0,1,2,subwoofer_center: preload > leave > wb
+2024ilch,6823,S43,0,0,swerve,kraken,kop,119,1,1,0,1,0,3,2,subwoofer_center: preload > leave > wb | subwoofer_source_side: preload > leave | source_side: preload > leave
+2024ilch,7237,S43,0,0,swerve,neo,rev,119,1,1,0,1,1,2,3,subwoofer_center: preload > leave > wa > wb | subwoofer_center: preload > leave > wc > wb
+2024ilch,7560,S43,0,0,swerve,other,treaded,73,0,1,0,0,1,2,0,source_side: leave | amp_side: none
+2024ilch,8029,S43,0,0,swerve,neo,treaded,102,1,1,0,1,0,4,3,subwoofer_center: preload > leave > wb > wc | subwoofer_center: preload > leave > wb > wa | subwoofer_center: preload > leave > wc | source_side: preload > leave > wa
+2024ilch,8096,S43,0,0,tank,other,kop,,1,1,1,1,0,1,6,subwoofer_center: preload > leave > wb > wc > wa > cb > ca
+2024ilch,8122,S43,0,0,swerve,kraken,tpu,102,1,1,0,1,0,4,4,subwoofer_center: preload > leave > wb > wc > wa | amp_side: preload > leave > wa > ca | source_side: preload > leave > wc > ce | source_side: preload > leave > ce > cd
+2024ilch,8581,S43,0,0,tank,neo,kop,96,1,1,0,1,0,1,3,subwoofer_center: preload > leave > wb > wa
+2024ilch,8880,S43,0,0,swerve,neo,rev,102,1,1,0,1,0,1,1,source_side: preload > leave
+2024ilch,9082,S43,0,0,other,neo,other,115,1,1,0,1,0,0,,
+2024ilch,9406,S43,1,0,swerve,kraken,kop,124,1,1,0,1,1,2,3,subwoofer_center: preload > leave > wb > wc | subwoofer_center: preload > leave > wb > wa
+2024ilch,9585,S27,0,0,other,neo,other,93,1,1,0,1,0,1,2,subwoofer_source_side: preload > leave > wc
+2024ilch,9654,S27,0,0,tank,other,kop,75,1,1,0,0,1,0,,
+2024ilch,9669,S27,0,0,tank,other,kop,68,1,0,0,0,1,0,,
+2024new,58,S22,0,0,swerve,falcon,treaded,112,1,1,0,1,1,3,5,subwoofer_center: preload > leave > wa > wb > wc > cc | subwoofer_amp_side: preload > leave > ca > cb | subwoofer_source_side: preload > leave > ce > cd
+2024new,59,S22,0,0,swerve,kraken,treaded,120,1,1,1,1,1,0,,
+2024new,85,S22,0,0,swerve,neo,treaded,99,1,1,0,1,0,5,5,subwoofer_center: preload > leave > wb > cc > wc > wa | subwoofer_source_side: preload > leave > cd > cc | subwoofer_amp_side: preload > leave > ca | subwoofer_amp_side: preload > leave > wa > ca | subwoofer_source_side: preload > leave > ce
+2024new,294,S08,0,0,swerve,kraken,colson,119,1,1,0,1,0,4,5,subwoofer_center: preload > leave > wa > wb > wc > ca | subwoofer_center: preload > leave > wa > wb > cb | amp_side: preload > ca > cb > cc | subwoofer_source_side: preload > cd > cc
+2024new,316,S22,0,0,swerve,kraken,treaded,125,1,1,0,1,1,3,4,subwoofer_center: preload > leave > wa > wb > wc | subwoofer_amp_side: preload > leave > ca > cb | subwoofer_source_side: preload > leave > ce > cd
+2024new,359,S22,0,0,swerve,kraken,treaded,120,1,1,1,1,1,6,5,subwoofer_center: preload > leave > wb > wc > wa > ca | start_not_given: preload > leave > wb > wc > wa > cb | subwoofer_center: preload > leave > wb > wc > wa > cc | subwoofer_center: preload > leave > wb > wc > wa > cd | subwoofer_center: preload > leave > wb > wc > wa > ce | source_side: preload > leave > ce > cd
+2024new,369,S27,0,0,swerve,kraken,treaded,121,1,1,0,1,1,3,4,subwoofer_center: preload > wa > wb > wc | subwoofer_amp_side: preload > wa | subwoofer_source_side: preload > wc
+2024new,610,S22,0,0,swerve,vortex,colson,98,1,1,0,1,1,2,4,subwoofer_center: preload > leave > wa > wb > wc | subwoofer_center: preload > leave > wc > wb > wa
+2024new,836,S22,1,0,swerve,kraken,rev,125,1,1,1,1,1,0,,
+2024new,888,S22,0,0,swerve,vortex,rev,111,1,1,0,1,1,5,4,subwoofer_center: preload > leave > wa > wb > wc | subwoofer_center: preload > leave > wc > wb > wa | subwoofer_amp_side: preload > wa > ca | subwoofer_amp_side: preload > leave > wb > wa > ca | subwoofer_source_side: preload > leave > ce > cd
+2024new,1189,S22,0,0,swerve,vortex,tpu,117,1,1,0,1,1,8,5,subwoofer_amp_side: preload > leave > wa > ca > cb | subwoofer_amp_side: preload > leave > ca > cb | subwoofer_center: preload > wb > wa > ca > cb | subwoofer_center: preload > leave > wb > cc > cd | subwoofer_center: preload > leave > wb > cc > cb | source_side: preload > leave > ce > cd | source_side: leave > ce > cd | source_side: leave > cd > ce
+2024new,1629,S33,0,0,swerve,neo,treaded,100,1,1,0,1,0,3,4,subwoofer_amp_side: preload > leave > wa > wb > wc | amp_side: preload > leave > ca > cb | subwoofer_center: preload > leave > wb > wa > wa
+2024new,1778,S33,0,0,swerve,kraken,treaded,117,1,1,0,1,1,2,3,subwoofer_amp_side: leave > ca > cb > cc | source_side: leave > ce > cd > cc
+2024new,1792,S33,0,0,swerve,neo,treaded,121,1,1,0,1,0,1,3,subwoofer_center: preload > leave > wa > wb
+2024new,1797,S33,0,0,swerve,neo,treaded,109,1,1,0,1,1,3,4,subwoofer_amp_side: preload > leave > ca > cb | subwoofer_source_side: preload > ce > cd | subwoofer_center: preload > leave > wa > wb > wc
+2024new,1880,S33,0,0,swerve,other,treaded,90,1,1,0,0,1,2,1,subwoofer_center: preload > leave | start_not_given: none
+2024new,1891,S33,0,0,swerve,falcon,other,115,1,1,0,1,1,1,1,subwoofer_center: preload > leave
+2024new,2341,S33,0,0,swerve,neo,rev,81,1,1,1,1,1,1,1,subwoofer_center: preload > leave
+2024new,2767,S33,0,0,swerve,kraken,treaded,22,1,1,1,1,0,2,4,subwoofer_source_side: preload > leave > ce > cd > cc | subwoofer_source_side: preload > leave > wc > ce > cd
+2024new,2910,S33,0,0,swerve,kraken,treaded,118,1,1,0,1,0,0,,
+2024new,2974,S33,0,0,swerve,kraken,treaded,112,1,1,0,1,0,3,5,subwoofer_center: preload > leave > wa > wb > ca > cb | subwoofer_amp_side: preload > leave > ca > cb > cc | subwoofer_source_side: preload > leave > ce > cd > cc
+2024new,3008,S33,0,0,tank,neo,kop,70,1,0,0,1,0,1,1,subwoofer_center: preload > leave
+2024new,3015,S33,0,0,swerve,kraken,other,119,1,1,1,1,1,2,6,subwoofer_center: preload > cc > cd > wa > wb > wc | source_side: preload > leave > ce > cd > cc > cb
+2024new,3196,S33,0,0,swerve,neo,treaded,111,1,1,0,1,0,1,3,subwoofer_amp_side: preload > leave > wa > wb
+2024new,3339,S33,0,0,swerve,kraken,treaded,97,1,1,0,1,1,2,7,subwoofer_amp_side: preload > leave > wa > ca > cb > cc > cd | subwoofer_center: preload > leave > wa > wb > wc > cb > cc > cd
+2024new,3354,S33,0,0,swerve,neo,treaded,150,1,1,0,1,0,1,1,subwoofer_center: preload > leave
+2024new,3414,S33,0,0,swerve,kraken,colson,125,1,1,0,1,0,3,4,subwoofer_amp_side: preload > leave > wa > ca > cb | subwoofer_center: preload > cb > cc > cd | source_side: leave > ce > cd
+2024new,3472,S33,0,0,other,neo,other,101,1,1,0,1,1,3,2,subwoofer_center: preload > leave > wb | start_not_given: none | start_not_given: none
+2024new,3473,S33,0,0,swerve,kraken,treaded,118,1,1,0,1,0,1,1,subwoofer_center: preload > leave
+2024new,3476,S33,0,0,swerve,kraken,treaded,125,1,1,1,1,1,3,5,subwoofer_center: preload > leave > wa > wb > wc > cc | source_side: preload > leave > ce > cd > cc | subwoofer_amp_side: preload > leave > wa > ca > cb
+2024new,3478,S33,0,0,swerve,kraken,tpu,125,1,1,1,1,1,2,4,subwoofer_center: preload > leave > wa > wb > wc | source_side: preload > ce > cd
+2024new,3504,S14,0,0,swerve,vortex,rev,120,1,1,0,1,0,3,3,subwoofer_center: cc > wc | subwoofer_center: wb > wc > wa | subwoofer_center: ce > cd
+2024new,3506,S14,0,0,swerve,kraken,treaded,,1,1,0,1,0,4,3,subwoofer_center: wb > wc > wa | subwoofer_center: wb > cc | subwoofer_source_side: wc > ce | subwoofer_source_side: ce > cd
+2024new,3620,S14,0,0,swerve,neo,treaded,121,1,1,0,1,1,3,4,subwoofer_center: wc > wb > wa > cb | subwoofer_source_side: wc > cd > cc | subwoofer_amp_side: wa > cb > cc
+2024new,3663,S14,0,0,swerve,kraken,tpu,124,1,1,0,1,0,2,3,subwoofer_center: wa > wb > wc | subwoofer_amp_side: ca > cc
+2024new,3937,S14,0,0,swerve,kraken,treaded,124,1,1,1,1,1,4,4,subwoofer_center: wa > wb > wc > ca | subwoofer_amp_side: wa > wb > wc | subwoofer_amp_side: ca > cb | subwoofer_source_side: cd > ce
+2024new,4039,S14,0,0,swerve,falcon,tpu,99,1,1,1,1,1,2,3,subwoofer_source_side: cd > ce | subwoofer_center: wa > wb > wc
+2024new,4130,S14,1,0,swerve,kraken,colson,105,1,1,0,1,0,0,,
+2024new,4329,S14,0,0,swerve,neo,treaded,,1,1,0,1,1,3,3,subwoofer_center: wa > wb > wc | subwoofer_source_side: cd > ce | subwoofer_amp_side: wa > wb > ca
+2024new,4392,S14,0,0,swerve,kraken,tpu,117,1,1,0,1,1,2,4,subwoofer_center: wb > wc > wa > ca | subwoofer_amp_side: wa > ca > cb
+2024new,4607,S14,0,0,swerve,kraken,treaded,125,1,1,1,1,1,2,3,subwoofer_center: wb > wa > wc | amp_side: ca > cb
+2024new,4779,S14,0,0,swerve,kraken,treaded,112,1,1,0,1,0,3,3,subwoofer_center: wa > wb > wc | subwoofer_amp_side: ca > cb > cc | subwoofer_source_side: cd > ce
+2024new,5024,S14,0,0,swerve,falcon,treaded,101,1,1,0,1,0,1,3,subwoofer_center: wa > wb > wc
+2024new,5614,S14,0,0,swerve,falcon,treaded,110,1,0,1,1,1,3,5,subwoofer_source_side: wa > wb > wc > ca > cb | subwoofer_source_side: cd > ce | subwoofer_amp_side: ca > cb > cc
+2024new,5804,S14,0,0,swerve,kraken,treaded,112,1,1,0,1,0,2,4,subwoofer_center: wb > cc > wa > wc | subwoofer_source_side: cc > cd
+2024new,5914,S14,0,0,swerve,falcon,treaded,117,1,1,0,1,0,2,3,subwoofer_center: wa > wb > wc | subwoofer_source_side: cd > ce
+2024new,5933,S14,0,0,swerve,neo,rev,86,1,1,0,1,0,0,,
+2024new,5985,S14,0,0,swerve,kraken,treaded,118,1,0,0,1,0,2,3,subwoofer_center: wa > wb > wc | subwoofer_source_side: cd > ce
+2024new,6014,S14,0,0,swerve,falcon,colson,103,1,1,0,1,1,3,3,subwoofer_center: wa > wb > wc | subwoofer_source_side: wc > cd > ce | subwoofer_amp_side: wa > ca > cb
+2024new,6191,S27,0,0,swerve,falcon,colson,90,1,1,0,1,0,1,2,subwoofer_source_side: preload > wc
+2024new,6366,S27,0,0,swerve,kraken,treaded,115,1,1,0,1,0,3,4,subwoofer_amp_side: preload > wa > ca | subwoofer_center: preload > wa > wb > wc | subwoofer_source_side: preload > ce
+2024new,6429,S27,0,0,swerve,falcon,treaded,95,1,1,0,1,1,2,4,subwoofer_source_side: preload > wa > wb > wc | subwoofer_source_side: preload > wc > ce
+2024new,6443,S27,0,0,swerve,kraken,kop,119,1,1,0,1,0,1,4,subwoofer_amp_side: preload > ca > cb > cc
+2024new,6919,S27,0,0,swerve,falcon,treaded,115,1,1,0,1,0,4,4,subwoofer_amp_side: preload > wa > wb > wc | subwoofer_source_side: preload > wa > wb > wc | amp_side: preload > ca > cb | source_side: preload > ce > cd
+2024new,7111,S27,0,0,swerve,neo,tpu,98,1,1,0,1,1,4,4,subwoofer_amp_side: preload > wb > wa > wc | subwoofer_center: preload > wb > wa > wc | subwoofer_source_side: preload > wb > wa > wc | subwoofer_source_side: preload > ce
+2024new,7605,S08,1,0,swerve,neo,treaded,,1,1,1,1,0,3,5,subwoofer_center: preload > wb > cb > wa > ca | subwoofer_amp_side: preload > wa > ca > cb | subwoofer_source_side: preload > cd > ce
+2024new,7748,S14,0,0,tank,other,kop,,1,0,0,1,1,0,,
+2024new,8048,S14,0,0,swerve,neo,treaded,85,1,1,0,1,0,3,2,subwoofer_center: cc > wb | subwoofer_source_side: wc > ce | subwoofer_amp_side: wa > ca
+2024new,8393,S14,0,0,swerve,falcon,treaded,121,1,1,0,1,1,2,3,subwoofer_center: wa > wb > wc | subwoofer_source_side: wc > ce
+2024new,8780,S14,0,0,swerve,neo,treaded,81,1,0,0,1,1,0,,
+2024new,9098,S14,0,0,tank,neo,kop,90,1,1,0,1,0,3,3,subwoofer_source_side: ca > cb | subwoofer_center: wb > wa > wc | subwoofer_amp_side: wa > ca > cb
+2024new,9475,S27,0,0,tank,other,kop,,1,1,0,0,1,5,0,amp_side: leave | subwoofer_amp_side: leave | subwoofer_center: leave | subwoofer_source_side: leave | source_side: leave
+2024new,9495,S27,0,0,swerve,falcon,treaded,115,1,1,0,1,0,3,3,subwoofer_center: preload > wb > wc | subwoofer_amp_side: preload > leave | subwoofer_source_side: preload > leave
+2024new,9613,S27,0,0,tank,neo,kop,85,1,0,0,0,1,3,1,subwoofer_amp_side: preload | subwoofer_source_side: preload | amp_side: leave

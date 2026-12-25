@@ -1,0 +1,184 @@
+event,name,country,state,district,type,week,start,teams,matches,score_mean,score_median,score_max,epa_max,epa_top8,epa_top24,epa_mean,epa_sd
+2022bcvi,Canadian Pacific Regional,Canada,BC,,regional,1,2022-03-03,25,59,28.2,30,60,19.02,10.15,3.11,8.51,4.76
+2022caph,Hueneme Port Regional,USA,CA,,regional,1,2022-03-03,35,85,53.6,47,140,58.97,21.55,8.4,15.78,12.29
+2022dc305,CHS District Greater DC Event #1 Day 1,USA,DC,chs,district,1,2022-03-05,18,39,33.1,30,76,24.83,9.13,,9.73,6.85
+2022dc306,CHS District Greater DC Event #1 Day 2,USA,DC,chs,district,1,2022-03-06,19,39,34.5,30,77,23.35,9.3,,10.64,6.85
+2022flwp,South Florida Regional,USA,FL,,regional,1,2022-03-02,33,81,39.3,36,109,45.84,16.74,6.35,12.31,9.85
+2022inkok,FIN District Kokomo Event presented by AndyMark,USA,IN,fin,district,1,2022-03-04,32,80,45,44,100,32.34,18.56,9.07,14.19,7
+2022isde1,ISR District Event #1,Israel,,isr,district,1,2022-03-06,28,71,49.5,47,146,51.92,18.5,8.13,14.84,9.64
+2022midet,FIM District Detroit Event,USA,MI,fim,district,1,2022-03-03,37,90,24.3,22,98,28.68,10.62,4.25,7.54,6.29
+2022mifor,FIM District Calvin University Event,USA,MI,fim,district,1,2022-03-03,34,84,46.2,44,109,37.66,20.82,8.43,14.59,8.57
+2022miket,FIM District Kettering University Event #1,USA,MI,fim,district,1,2022-03-03,35,85,45.4,41,118,39.78,19.63,8.15,14.14,9.84
+2022mndu,Lake Superior Regional,USA,MN,,regional,1,2022-03-02,58,104,50.1,49,125,35.34,21.92,16.08,15.51,6.54
+2022mndu2,Northern Lights Regional,USA,MN,,regional,1,2022-03-02,53,96,45,43,105,39.16,19.56,12.86,13.7,6.97
+2022nhgrs,NE District Granite State Event,USA,NH,ne,district,1,2022-03-03,39,92,44,42,109,37.57,20.93,9.64,13.78,9.22
+2022njbri,FMA District Bridgewater-Raritan Event,USA,NJ,fma,district,1,2022-03-04,36,87,35.4,36,80,24.14,16.84,7.56,11.07,6.68
+2022on305,ONT District Humber College Event Day 1,Canada,ON,ont,district,1,2022-03-05,15,30,33.1,32,82,33.87,7.31,,9.62,7.85
+2022on306,ONT District Humber College Event Day 2,Canada,ON,ont,district,1,2022-03-06,17,32,44.5,42,110,39.33,11.87,,13.14,9.37
+2022orore,PNW District Clackamas Academy Event,USA,OR,pnw,district,1,2022-03-03,27,70,40.2,40,87,28.33,17.09,6.68,13,7.61
+2022pahat,FMA District Hatboro-Horsham Event,USA,PA,fma,district,1,2022-03-04,35,85,48.1,45,109,38.32,19.9,11.58,15.24,7.22
+2022tant,New Taipei City x Hon Hai Regional,Chinese Taipei,,,regional,1,2022-03-03,35,76,37.9,36,77,25.93,13.97,9.24,11.35,4.87
+2022tuis3,Izmir Regional,Turkey,,,regional,1,2022-03-03,31,73,36.6,33,95,31.84,12.69,6.11,10.71,7.48
+2022txdri,FIT District Dripping Springs Event,USA,TX,fit,district,1,2022-03-04,30,74,39.3,37,119,36.46,15.66,6.9,12.39,8.33
+2022txwac,FIT District Waco Event,USA,TX,fit,district,1,2022-03-03,40,94,40.9,36,128,48.02,17.64,7.5,12.09,10.19
+2022va305,CHS District Greater Richmond Event #1 Day 1,USA,VA,chs,district,1,2022-03-05,18,36,44.1,39,116,36.95,14.96,,14.5,7.97
+2022va306,CHS District Greater Richmond Event #1 Day 2,USA,VA,chs,district,1,2022-03-06,16,34,32.9,30,65,16.94,9.06,,9.42,4.67
+2022wasno,PNW District Glacier Peak Event,USA,WA,pnw,district,1,2022-03-04,33,81,43.4,40,113,49.24,17.43,7.35,13.68,9.45
+2022ausc,Southern Cross Regional,Australia,,,regional,2,2022-03-11,27,74,44.5,45,114,35.53,19.12,4.8,13.67,9.72
+2022azfl,Arizona North Regional,USA,AZ,,regional,2,2022-03-09,36,83,42.7,43,92,29.16,20.14,9.58,13.32,6.75
+2022caoc,Orange County Regional,USA,CA,,regional,2,2022-03-09,42,92,49.5,44,121,46.32,22.42,10.01,14.42,10.39
+2022cave,Ventura County Regional,USA,CA,,regional,2,2022-03-09,40,91,48.9,47,128,47.32,19.86,11.97,15.08,8.99
+2022ctwat,NE District Waterbury Event,USA,CT,ne,district,2,2022-03-11,40,95,40.4,36,122,46.58,16.48,9.49,12.39,7.78
+2022dc312,CHS District Greater DC Event #2 Day 1,USA,DC,chs,district,2,2022-03-12,18,38,34.4,34,80,19.97,12.2,,10.67,5.22
+2022dc313,CHS District Greater DC Event #2 Day 2,USA,DC,chs,district,2,2022-03-13,17,35,29.5,28,67,22.14,10.25,,9.62,5.23
+2022flor,Orlando Regional,USA,FL,,regional,2,2022-03-09,56,99,44.3,38,117,46.89,19.55,11.59,13.19,9.45
+2022gadal,PCH District Dalton Event,USA,GA,pch,district,2,2022-03-10,33,79,33.5,31,89,37.79,12.4,6.14,9.98,7.18
+2022isde2,ISR District Event #2,Israel,,isr,district,2,2022-03-08,28,74,45,44,98,33.31,15.96,6.85,13.56,7.36
+2022melew,NE District Pine Tree Event,USA,ME,ne,district,2,2022-03-11,26,66,55.4,53,96,35.98,23.07,4.01,17.61,10.41
+2022migul,FIM District Gull Lake Event presented by Parker Hannifin,USA,MI,fim,district,2,2022-03-10,31,78,41,40,110,29.47,15.69,7.82,13.06,5.8
+2022mike2,FIM District Kettering University Event #2 presented by Ford,USA,MI,fim,district,2,2022-03-10,33,82,41.8,41,86,37.25,18,7.24,13.18,7.53
+2022mimil,FIM District Milford Event presented by GM Proving Grounds,USA,MI,fim,district,2,2022-03-10,36,90,57.2,56,114,40.4,25.07,13.88,18.6,7.9
+2022miroc,FIM District Rochester Event presented by Aptiv,USA,MI,fim,district,2,2022-03-10,36,88,48.3,45,113,40.92,21.74,10.34,15.19,8.56
+2022misjo,FIM District St. Joseph Event presented by Whirlpool,USA,MI,fim,district,2,2022-03-10,31,78,43.7,42,89,37.4,17.35,9.6,13.83,7.09
+2022mxmo,Regional Monterrey,Mexico,,,regional,2,2022-03-09,40,81,28.3,24,101,40.77,10.96,5.13,8.09,7.54
+2022ncgre,FNC District ECU Event,USA,NC,fnc,district,2,2022-03-11,33,84,23.3,21,69,21.14,9.61,3.36,6.82,5.33
+2022njfla,FMA District Mount Olive Event,USA,NJ,fma,district,2,2022-03-11,37,91,37.9,36,93,28.23,17.04,7.8,12,6.85
+2022nyro,Finger Lakes Regional,USA,NY,,regional,2,2022-03-09,37,89,55,53,106,35.26,21.48,14.08,17.23,6.94
+2022nytr,New York Tech Valley Regional,USA,NY,,regional,2,2022-03-13,41,84,48.6,48,96,33.83,20.69,13.13,14.93,7.74
+2022okok,Oklahoma Regional,USA,OK,,regional,2,2022-03-09,43,87,48.5,47,104,41.2,21.04,11.12,14.84,8.02
+2022orwil,PNW District Wilsonville Event,USA,OR,pnw,district,2,2022-03-10,28,72,43.4,39,104,36.83,15.33,5.37,12.92,9.02
+2022scan,Electric City Regional,USA,SC,,regional,2,2022-03-09,38,87,44.3,41,110,42.56,21.98,7.52,13.58,9.75
+2022txcha,FIT District Channelview Event,USA,TX,fit,district,2,2022-03-11,32,78,37.3,36,113,45.97,15.82,5.44,11.44,8.9
+2022azva,Arizona Valley Regional,USA,AZ,,regional,3,2022-03-16,35,85,42.4,40,124,39.28,18.1,7.36,12.62,8.42
+2022casd,San Diego Regional presented by Qualcomm,USA,CA,,regional,3,2022-03-17,53,96,42.4,39,107,28.82,21.27,12.56,12.64,6.85
+2022casf,San Francisco Regional,USA,CA,,regional,3,2022-03-17,41,99,45.2,43,101,39.07,20.4,9.78,13.52,9.18
+2022dc319,CHS District Greater DC Event #4 Day 1,USA,DC,chs,district,3,2022-03-19,18,36,45.2,46,81,23.14,16.24,,13.43,6.89
+2022dc320,CHS District Greater DC Event #4 Day 2,USA,DC,chs,district,3,2022-03-20,16,33,51,53,92,28.42,15.87,,16.11,6.59
+2022flta,Tallahassee Regional,USA,FL,,regional,3,2022-03-16,36,87,45.4,44,89,27.86,19.55,10.62,14.4,6.41
+2022gacol,PCH District Columbus Event,USA,GA,pch,district,3,2022-03-17,25,77,27.4,24,80,31.97,7.12,2.98,9.13,7.96
+2022ilpe,Central Illinois Regional,USA,IL,,regional,3,2022-03-16,38,85,60.8,58,129,46.39,25.46,13.59,18.64,10.29
+2022incol,FIN District Columbus Event presented by Toyota,USA,IN,fin,district,3,2022-03-18,30,75,47.7,46,108,37.99,18.05,9.67,15.48,7.31
+2022isde3,ISR District Event #3,Israel,,isr,district,3,2022-03-20,27,70,73.2,67,163,71,26.01,7.68,22.37,13.57
+2022ksla,Heartland Regional,USA,KS,,regional,3,2022-03-16,28,72,54.9,55,114,38.82,21.37,6.73,16.7,10.55
+2022marea,NE District North Shore Event,USA,MA,ne,district,3,2022-03-18,39,93,53.3,49,129,44.95,24,11.19,16.19,10.04
+2022mawne,NE District Western NE Event,USA,MA,ne,district,3,2022-03-18,36,87,52.3,49,122,53.18,20.52,10.98,15.99,9.43
+2022miesc,FIM District Escanaba Event,USA,MI,fim,district,3,2022-03-17,38,93,38.6,39,92,26.3,18.07,9.52,12.05,6.63
+2022miliv,FIM District Livonia Event presented by Aisin,USA,MI,fim,district,3,2022-03-17,37,88,38.9,38,86,29.28,17.57,8.45,12.18,7.07
+2022mimus,FIM District Muskegon Event presented by Renk,USA,MI,fim,district,3,2022-03-17,38,92,46.8,43,124,45.1,22.27,10,14.52,9.75
+2022ncash,FNC District UNC Asheville Event,USA,NC,fnc,district,3,2022-03-18,29,75,41.1,40,87,24.49,16.63,7.8,13.17,5.95
+2022nyli,SBPLI Long Island Regional #1,USA,NY,,regional,3,2022-03-20,39,93,49.1,46,112,42.7,21.63,10.87,15.03,7.78
+2022paca,Greater Pittsburgh Regional,USA,PA,,regional,3,2022-03-16,47,102,57.1,54,122,50.8,23.11,16.16,18.5,7.57
+2022paphi,FMA District Springside Chestnut Hill Academy Event,USA,PA,fma,district,3,2022-03-18,28,71,52.4,53,116,35.03,23,5.92,16.04,8.71
+2022tuis,Istanbul Regional,Turkey,,,regional,3,2022-03-14,48,80,24.4,22,66,18.69,10.34,6.47,7.05,3.91
+2022tuis2,Bosphorus Regional,Turkey,,,regional,3,2022-03-18,43,72,39.2,37,108,36.75,15.07,9.66,11.33,7.73
+2022txaus,FIT District Austin Event,USA,TX,fit,district,3,2022-03-17,36,91,45.3,45,118,48.02,21.2,7.53,13.49,9.52
+2022txfor,FIT District Fort Worth Event,USA,TX,fit,district,3,2022-03-17,31,76,44.6,43,108,41.98,16.59,7.62,14.1,9.01
+2022va319,CHS District Greater Richmond Event #2 Day 1,USA,VA,chs,district,3,2022-03-19,17,36,57.1,56,109,50.03,15.5,,17.59,10.1
+2022va320,CHS District Greater Richmond Event #2 Day 2,USA,VA,chs,district,3,2022-03-20,19,38,60.5,59,122,52.14,20.67,,17.97,11.36
+2022wasam,PNW District Sammamish Event,USA,WA,pnw,district,3,2022-03-18,31,77,54.1,53,121,39.89,21.35,11.42,16.85,7.97
+2022wayak,PNW District SunDome Event,USA,WA,pnw,district,3,2022-03-17,25,58,50.9,48,142,59.67,21.22,2.88,15.5,12.93
+2022cada,Sacramento Regional,USA,CA,,regional,4,2022-03-23,43,93,64.3,54,180,68.87,23.38,13.57,18.03,14.35
+2022camb,Monterey Bay Regional,USA,CA,,regional,4,2022-03-23,36,90,60.6,61,156,63.47,25.28,11.74,18.11,13.01
+2022code,Colorado Regional,USA,CO,,regional,4,2022-03-23,41,104,55.6,54,124,52.05,24.46,14.07,16.82,10.43
+2022dc326,CHS District Greater DC Event #3 Day 1,USA,DC,chs,district,4,2022-03-26,19,39,49.6,50,99,32.24,15.38,,14.8,8.25
+2022dc327,CHS District Greater DC Event #3 Day 2,USA,DC,chs,district,4,2022-03-27,18,37,45.9,46,85,22.9,16.17,,14.19,5.57
+2022gacar,PCH District Carrollton Event,USA,GA,pch,district,4,2022-03-24,38,91,45.5,44,119,54.47,19.4,7.82,13.71,11.31
+2022iacf,Iowa Regional,USA,IA,,regional,4,2022-03-23,45,98,47,46,93,32.42,20.27,15.31,14.73,6.76
+2022inwla,FIN District Tippecanoe Event,USA,IN,fin,district,4,2022-03-24,39,94,60.6,60,128,48.44,26.31,14.21,18.45,9.13
+2022iscmp,FIRST Israel District Championship,Israel,,isr,district_cmp,4,2022-03-27,40,95,84.3,80,191,70.02,30.13,22.76,25.68,11.77
+2022isde4,ISR District Event #4,Israel,,isr,district,4,2022-03-22,29,77,45.6,45,87,23.54,17.45,9.16,13.99,5.5
+2022mabos,NE District Greater Boston Event,USA,MA,ne,district,4,2022-03-25,37,89,57,54,134,52.22,22.66,12.34,17.49,10.47
+2022macma,NE District Central Mass Event,USA,MA,ne,district,4,2022-03-25,37,89,62.1,60,123,43.2,23.81,14.69,18.92,9.04
+2022mibel,FIM District Belleville Event,USA,MI,fim,district,4,2022-03-24,39,93,61,60,118,42.22,29.29,15.93,18.62,8.99
+2022milan,FIM District Lansing Event,USA,MI,fim,district,4,2022-03-24,36,87,52.9,51,116,40,24,11.15,16.06,8.7
+2022mimid,FIM District Midland Event presented by Dow,USA,MI,fim,district,4,2022-03-24,40,96,42.2,44,93,33.41,19.4,10.03,13.22,6.59
+2022misal,FIM District Saline Event presented by DTE,USA,MI,fim,district,4,2022-03-25,40,94,47.9,47,115,49.27,20.57,11.92,14.94,10.17
+2022miwmi,FIM District West Michigan Event,USA,MI,fim,district,4,2022-03-24,36,87,52.5,51,116,36.64,21.18,10.67,16.13,8.76
+2022mokc,Greater Kansas City Regional,USA,MO,,regional,4,2022-03-23,30,76,48.3,47,107,35.38,20.34,8.24,14.89,7.88
+2022mxto,Regional Laguna,Mexico,,,regional,4,2022-03-23,40,82,32.1,26,103,44.5,13.03,5.83,9.23,8.13
+2022ncgui,FNC District Guilford County Event,USA,NC,fnc,district,4,2022-03-25,31,78,50.4,48,110,36.39,24.26,6.56,15.43,9.77
+2022ndgf,Great Northern Regional,USA,ND,,regional,4,2022-03-23,49,99,58,56,139,51.21,26.53,17.06,18.08,9.67
+2022njtab,FMA District Seneca Event,USA,NJ,fma,district,4,2022-03-25,34,83,61.5,59,117,44.08,24.94,11.45,18.58,9.72
+2022nyli2,SBPLI Long Island Regional #2,USA,NY,,regional,4,2022-03-24,41,85,58.4,56,140,49.57,24.51,12.3,16.82,10.09
+2022ohcl,Buckeye Regional,USA,OH,,regional,4,2022-03-23,59,104,52.9,51,108,37.99,24.2,16.91,16,7.5
+2022on263,ONT District York University Event Day 1,Canada,ON,ont,district,4,2022-03-26,18,34,38.1,37,91,30.33,10.64,,11.62,6.66
+2022on273,ONT District York University Event Day 2,Canada,ON,ont,district,4,2022-03-27,19,35,44.9,46,105,31.28,10.58,,12.29,8.14
+2022on325,ONT District University of Waterloo Event Day 1,Canada,ON,ont,district,4,2022-03-25,18,34,53.7,53,116,38.87,15.87,,16,10.26
+2022on326,ONT District University of Waterloo Event Day 2,Canada,ON,ont,district,4,2022-03-26,17,34,86.2,95,144,49.04,27.57,,25.66,13.98
+2022orsal,PNW District Oregon State Fairgrounds Event,USA,OR,pnw,district,4,2022-03-24,28,73,67.2,69,131,39.27,29.16,9.14,21.09,10.39
+2022txirv,FIT District Irving Event,USA,TX,fit,district,4,2022-03-24,42,99,52.3,46,158,58.14,20.13,11.43,15.43,11.85
+2022txpas,FIT District Pasadena Event #1,USA,TX,fit,district,4,2022-03-24,32,79,45.2,41,134,43.86,15.94,8.69,13.91,9.69
+2022waahs,PNW District Auburn Event,USA,WA,pnw,district,4,2022-03-25,30,75,41.9,38,106,43.53,16.1,7.5,12.9,8.89
+2022wimi,Wisconsin Regional,USA,WI,,regional,4,2022-03-23,42,99,56.7,55,118,43.4,24.08,15.1,17.26,8.05
+2022arli,Arkansas Regional presented by Harding University and Searcy A & P,USA,AR,,regional,5,2022-03-31,25,52,54,54,130,48.36,18.9,2.88,14.65,14.5
+2022cafr,Central Valley Regional,USA,CA,,regional,5,2022-03-30,32,89,71,63,181,72.19,22.39,12.32,20.71,15.42
+2022cala,Los Angeles Regional,USA,CA,,regional,5,2022-03-31,42,92,67.8,66,168,52.71,28.69,16.63,19.56,11.53
+2022gaalb,PCH District Albany Event,USA,GA,pch,district,5,2022-03-31,26,68,43.9,44,92,32.08,16.85,5.68,13.71,8.11
+2022hiho,Hawaii Regional,USA,HI,,regional,5,2022-03-30,27,64,54,52,111,47.61,22.14,5.01,16.19,11.27
+2022idbo,Idaho Regional,USA,ID,,regional,5,2022-03-30,28,71,50.2,48,127,41.77,18.39,8.54,15.44,9.72
+2022lake,Bayou Regional presented by Entergy,USA,LA,,regional,5,2022-03-30,41,91,62,59,148,54.26,24.74,13.42,17.62,12.51
+2022miken,FIM District Kentwood Event presented by Dematic,USA,MI,fim,district,5,2022-03-31,33,81,62.1,64,118,46.28,27.43,11.1,19.15,11.09
+2022milak,FIM District Lakeview Event,USA,MI,fim,district,5,2022-03-31,33,83,54.8,55,114,46.71,23.43,10.29,16.8,9.31
+2022mimcc,FIM District Macomb Community College Event presented by DTE Foundation,USA,MI,fim,district,5,2022-03-31,41,98,59.9,58,124,38.79,29.9,13.61,18.67,10.28
+2022mitry,FIM District Troy Event presented by Magna,USA,MI,fim,district,5,2022-03-31,40,95,65.8,62,150,57.73,30.82,12.64,19.5,12.91
+2022mokc3,Central Missouri Regional,USA,MO,,regional,5,2022-03-31,27,72,69.6,66,134,47.89,26.17,8.9,20.74,11.71
+2022mosl,St. Louis Regional,USA,MO,,regional,5,2022-03-30,37,89,54.3,52,141,50.31,26.65,8.95,16.13,12.64
+2022ncpem,FNC District UNC Pembroke Event,USA,NC,fnc,district,5,2022-04-01,34,83,44.4,44,105,29.29,21.55,7.61,12.99,7.82
+2022nhsea,NE District Pease ANG Event,USA,NH,ne,district,5,2022-03-31,40,95,62.3,61,130,46.57,27.49,15.78,19.04,10.73
+2022njski,FMA District Montgomery Event,USA,NJ,fma,district,5,2022-04-01,39,93,57.7,56,100,33.55,26.31,15.64,17.51,7.75
+2022nvlv,Las Vegas Regional,USA,NV,,regional,5,2022-03-30,44,91,59.5,59,122,51.21,28.22,14.38,17.84,10.5
+2022on034,ONT District North Bay Event Day 2,Canada,ON,ont,district,5,2022-04-03,14,27,45.1,46,79,29.99,10.85,,14.12,6.92
+2022on204,ONT District Windsor Essex Great Lakes Event Day 2,Canada,ON,ont,district,5,2022-04-02,16,30,67.3,67,125,43.84,23.03,,21.09,12.54
+2022paben,FMA District Bensalem Event,USA,PA,fma,district,5,2022-04-01,29,74,54,52,111,35.7,19.14,9.85,16.81,8.47
+2022tnkn,Smoky Mountains Regional,USA,TN,,regional,5,2022-03-30,43,94,67.1,65,139,47.86,33.38,16.63,20.98,11.65
+2022txama,FIT District Amarillo Event,USA,TX,fit,district,5,2022-03-31,28,70,39.6,37,99,45.02,12.57,4.88,11.66,9.22
+2022txpa2,FIT District Pasadena Event #2,USA,TX,fit,district,5,2022-03-31,32,78,32.9,29,102,32.37,10.85,5.46,9.55,7.32
+2022wabon,PNW District Bonney Lake Event,USA,WA,pnw,district,5,2022-04-01,31,77,52.9,48,142,63.15,22.11,6.62,16.06,14.09
+2022waspo,PNW District West Valley Event,USA,WA,pnw,district,5,2022-03-31,25,54,56.3,52,199,37.97,17.68,2.88,13.8,10.64
+2022wila,Seven Rivers Regional,USA,WI,,regional,5,2022-03-30,46,101,60.2,60,124,40.91,25.45,16.48,17.86,8.18
+2022alhu,Rocket City Regional,USA,AL,,regional,6,2022-04-06,49,97,59.2,59,139,50.84,27.35,16.7,17.37,10.25
+2022caav,Aerospace Valley Regional,USA,CA,,regional,6,2022-04-06,35,84,60.6,56,157,53.93,25.84,10.27,18.01,12.13
+2022casj,Silicon Valley Regional,USA,CA,,regional,6,2022-04-07,59,105,66.1,60,179,70.32,31.07,17.2,19.12,13.2
+2022chcmp,FIRST Chesapeake District Championship sponsored by Newport News Shipbuilding,USA,VA,chs,district_cmp,6,2022-04-06,60,138,72.6,72,131,46.53,31.02,23.23,22.46,7.64
+2022cthar,NE District Hartford Event,USA,CT,ne,district,6,2022-04-08,40,96,59.2,56,138,47.06,24.51,13.38,17.46,10.58
+2022gacmp,Peachtree District State Championship,USA,GA,pch,district_cmp,6,2022-04-07,32,80,71.8,71,134,59,30.91,15.35,22.93,11.71
+2022ilch,Midwest Regional,USA,IL,,regional,6,2022-04-06,47,94,62.9,60,150,50.62,30.07,15.68,18.84,11.05
+2022mawor,NE District WPI Event,USA,MA,ne,district,6,2022-04-08,39,93,60.6,61,115,35.08,25.65,15.35,18.55,7.49
+2022mijac,FIM District Jackson Event presented by Spring Arbor and Consumers,USA,MI,fim,district,6,2022-04-07,40,96,58,58,121,36.44,27.4,12.73,17.49,9.31
+2022mikng,FIM District Kingsford Event,USA,MI,fim,district,6,2022-04-07,34,83,52.2,47,132,49.89,23.82,9.83,16.46,9.95
+2022mitvc,FIM District Traverse City Event,USA,MI,fim,district,6,2022-04-07,36,88,41.3,39,94,31.02,17,8.93,12.76,6.28
+2022miwal,FIM District Walled Lake Event presented by Magna,USA,MI,fim,district,6,2022-04-08,41,98,51.4,49,115,42.13,23.48,10.98,15.35,8.96
+2022miwoo,FIM District Woodhaven Event presented by Ford,USA,MI,fim,district,6,2022-04-08,41,97,37.9,34,90,36.88,19.24,7.14,11.14,8.22
+2022mnmi,"Minnesota 10,000 Lakes Regional presented by Medtronic",USA,MN,,regional,6,2022-04-06,55,108,60.3,58,130,45.48,28.79,18.49,18.18,10.24
+2022mnmi2,Minnesota North Star Regional,USA,MN,,regional,6,2022-04-06,53,108,56.7,57,107,31.77,23.31,18.17,17.26,6.14
+2022mrcmp,FIRST Mid-Atlantic District Championship,USA,PA,fma,district_cmp,6,2022-04-07,60,136,83.5,84,143,51.53,35.72,28.98,26.04,8.37
+2022nccmp,FIRST North Carolina District State Championship,USA,NC,fnc,district_cmp,6,2022-04-08,32,78,74.5,74,140,43.99,30.78,18.31,23.35,9.68
+2022nyny,New York City Regional,USA,NY,,regional,6,2022-04-07,48,96,45.3,40,119,49.54,24.84,9.59,12.97,10.33
+2022oktu,Green Country Regional,USA,OK,,regional,6,2022-04-06,36,87,61,58,126,51.33,24.47,13.96,18.15,9.5
+2022on409,ONT District St. Mary C.S.S. Event Day 1,Canada,ON,ont,district,6,2022-04-09,16,30,71.4,70,152,57.21,16.93,,21.25,14.65
+2022on410,ONT District St. Mary C.S.S. Event Day 2,Canada,ON,ont,district,6,2022-04-10,18,33,62.5,62,125,40.36,14.74,,18.43,12.08
+2022pncmp,Pacific Northwest FIRST District Championship,USA,WA,pnw,district_cmp,6,2022-04-06,50,116,91.6,92,164,60.34,37.94,28.94,28.96,10.14
+2022qcmo1,Festival de Robotique Regional Day 1,Canada,QC,,regional,6,2022-04-07,15,32,40,40,76,27.27,11.29,,13.19,6.69
+2022qcmo2,Festival de Robotique Regional Day 2,Canada,QC,,regional,6,2022-04-08,16,30,42.3,41,85,30.59,12.28,,12.65,6.39
+2022qcmo3,Festival de Robotique Regional Day 3,Canada,QC,,regional,6,2022-04-09,16,30,45.9,44,93,33.54,13.58,,13.89,8.34
+2022txcmp,FIRST In Texas District Championship,USA,TX,fit,district_cmp,6,2022-04-09,6,2,121.3,121,148,56.83,,,39.16,18.58
+2022txcmp1,FIRST In Texas District Championship - Apollo Division,USA,TX,fit,district_cmp,6,2022-04-06,40,97,77.5,76,172,59.24,32.29,18.89,22.99,12.85
+2022txcmp2,FIRST In Texas District Championship - Mercury Division,USA,TX,fit,district_cmp,6,2022-04-06,40,96,81.8,79,160,59.34,31.98,20.14,24.95,11.24
+2022utwv,Utah Regional,USA,UT,,regional,6,2022-04-06,40,90,59.7,58,162,47.83,21.68,13.64,18.04,11.11
+2022incmp,FIRST Indiana State Championship,USA,IN,fin,district_cmp,7,2022-04-14,32,81,84.1,84,130,49.05,33.21,20.67,26.56,8.24
+2022micmp,FIRST in Michigan State Championship,USA,MI,fim,district_cmp,7,2022-04-16,13,8,130.4,135,156,62.1,40.37,,38.9,12.8
+2022micmp1,FIRST in Michigan State Championship - DTE Energy Foundation Division,USA,MI,fim,district_cmp,7,2022-04-13,40,98,95.8,96,162,55.59,41.73,26.16,29.3,11.67
+2022micmp2,FIRST in Michigan State Championship - Ford Division,USA,MI,fim,district_cmp,7,2022-04-13,40,95,88.2,86,146,46.96,34.84,24.48,27.79,8.16
+2022micmp3,FIRST in Michigan State Championship - APTIV Division,USA,MI,fim,district_cmp,7,2022-04-13,40,97,90.3,91,177,49.44,38.09,25.3,28.58,9.72
+2022micmp4,FIRST in Michigan State Championship - Consumers Energy Division,USA,MI,fim,district_cmp,7,2022-04-13,40,96,94.5,93,170,64.76,36.99,26.47,29.62,9.88
+2022necmp,New England FIRST District Championship,USA,MA,ne,district_cmp,7,2022-04-16,6,2,109.5,114,143,54.54,,,36.4,15.52
+2022necmp1,New England FIRST District Championship - Calcium Division,USA,MA,ne,district_cmp,7,2022-04-13,39,95,86.1,87,151,47.49,34.8,23.23,26.9,8.99
+2022necmp2,New England FIRST District Championship - Titanium Division,USA,MA,ne,district_cmp,7,2022-04-13,39,93,83.7,83,150,56.66,31.42,20.9,25.63,10.46
+2022oncmp,FIRST Ontario Provincial Championship,Canada,ON,ont,district_cmp,7,2022-04-13,67,150,72.1,69,156,62.74,41.02,23.87,21.41,12.74
+2022carv,Carver Division,USA,TX,,champs_div,8,2022-04-20,75,140,95.8,97,172,66.02,44,35.41,29.61,12.4
+2022cmptx,Einstein Field,USA,TX,,einstein,8,2022-04-23,23,18,133.6,136,166,69.09,51.79,,44.4,13.11
+2022gal,Galileo Division,USA,TX,,champs_div,8,2022-04-20,76,143,102.5,101,174,67.62,48.33,38.1,31.72,12.18
+2022hop,Hopper Division,USA,TX,,champs_div,8,2022-04-20,75,141,106.8,106,189,72.26,49.67,37.64,32.5,13.33
+2022new,Newton Division,USA,TX,,champs_div,8,2022-04-20,76,142,106.4,108,167,62.1,47.31,38.57,33.71,11.2
+2022roe,Roebling Division,USA,TX,,champs_div,8,2022-04-20,76,144,106.2,109,173,59.2,47.95,40.37,32.62,12.68
+2022tur,Turing Division,USA,TX,,champs_div,8,2022-04-20,75,141,94.2,95,173,60.4,45.1,33.1,28.15,12.98

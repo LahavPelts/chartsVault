@@ -1,0 +1,1104 @@
+{
+ "year": 2025,
+ "game": "REEFSCAPE",
+ "tagline": "Robots hung PVC pipes (coral) on the branches of a hexagonal reef, cleared rubber balls (algae) out of the way, and climbed hanging cages at the end.",
+ "pieces": [
+  {
+   "key": "coral",
+   "label": "Coral",
+   "plural": "Coral"
+  },
+  {
+   "key": "algae",
+   "label": "Algae",
+   "plural": "Algae"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 20,
+  "totalSec": 150,
+  "note": "The manual defines no separate endgame period. 20 s is used here because at 0:20 the barge lights flash, a buzzer sounds, and touching an opponent who is on a cage becomes a major foul (G428). Climbing and parking can be done at any time in teleop. There is a 3 s pause between auto and teleop. Pieces still settling count for up to 3 s after each period, and cages are judged 3 s after the end or when every robot has stopped."
+ },
+ "scoring": [
+  {
+   "key": "auto_leave",
+   "phase": "auto",
+   "action": "Leave the starting line",
+   "points": 3,
+   "unit": "per robot",
+   "note": "Bumpers must be clear of the robot's own starting line when auto ends."
+  },
+  {
+   "key": "auto_coral_l1",
+   "phase": "auto",
+   "action": "Coral in the trough (L1)",
+   "points": 3,
+   "unit": "per piece",
+   "note": "No limit on how many fit."
+  },
+  {
+   "key": "auto_coral_l2",
+   "phase": "auto",
+   "action": "Coral on an L2 branch",
+   "points": 4,
+   "unit": "per piece",
+   "note": "12 branches, one coral each."
+  },
+  {
+   "key": "auto_coral_l3",
+   "phase": "auto",
+   "action": "Coral on an L3 branch",
+   "points": 6,
+   "unit": "per piece",
+   "note": "12 branches, one coral each."
+  },
+  {
+   "key": "auto_coral_l4",
+   "phase": "auto",
+   "action": "Coral on an L4 branch",
+   "points": 7,
+   "unit": "per piece",
+   "note": "12 branches, one coral each. An auto coral that is knocked off in teleop loses its auto points until that branch is filled again."
+  },
+  {
+   "key": "auto_algae_processor",
+   "phase": "auto",
+   "action": "Algae in the processor",
+   "points": 6,
+   "unit": "per piece",
+   "note": "Same value in auto and teleop. The official data does not split algae by period."
+  },
+  {
+   "key": "auto_algae_net",
+   "phase": "auto",
+   "action": "Algae in the net",
+   "points": 4,
+   "unit": "per piece",
+   "note": "Robots only: human players may not throw during auto."
+  },
+  {
+   "key": "tele_coral_l1",
+   "phase": "teleop",
+   "action": "Coral in the trough (L1)",
+   "points": 2,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_coral_l2",
+   "phase": "teleop",
+   "action": "Coral on an L2 branch",
+   "points": 3,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_coral_l3",
+   "phase": "teleop",
+   "action": "Coral on an L3 branch",
+   "points": 4,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_coral_l4",
+   "phase": "teleop",
+   "action": "Coral on an L4 branch",
+   "points": 5,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_algae_processor",
+   "phase": "teleop",
+   "action": "Algae in the processor",
+   "points": 6,
+   "unit": "per piece",
+   "note": "The ball rolls to the opposing human player, who may throw it into their own net for 4. The gain over the opponent is then only 2."
+  },
+  {
+   "key": "tele_algae_net",
+   "phase": "teleop",
+   "action": "Algae in the net",
+   "points": 4,
+   "unit": "per piece",
+   "note": "Scored by a robot, or by the human player with a ball that came through the other alliance's processor."
+  },
+  {
+   "key": "endgame_park",
+   "phase": "endgame",
+   "action": "Park in the barge zone",
+   "points": 2,
+   "unit": "per robot",
+   "note": "Bumpers at least partly in the own barge zone at the end. Not added to climb points."
+  },
+  {
+   "key": "endgame_shallow",
+   "phase": "endgame",
+   "action": "Climb a shallow cage",
+   "points": 6,
+   "unit": "per robot",
+   "note": "Cage bottom about 77 cm above the carpet. The robot must be off the floor."
+  },
+  {
+   "key": "endgame_deep",
+   "phase": "endgame",
+   "action": "Climb a deep cage",
+   "points": 12,
+   "unit": "per robot",
+   "note": "Cage bottom about 8 cm above the carpet. Each team chooses shallow or deep for its own cage before the match."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 3,
+   "rule": "Finish the qualification match with more points than the opponent.",
+   "note": "Worth 3 for the first time; earlier seasons gave 2. The most a team can earn in one match is 6. No ranking points in playoffs."
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level on points.",
+   "note": ""
+  },
+  {
+   "key": "auto",
+   "label": "Auto bonus",
+   "rp": 1,
+   "rule": "Every robot that is not bypassed leaves its starting line, and the alliance scores at least 1 coral in auto.",
+   "note": "Unchanged all season. It counts even if that auto coral is knocked off later. An alliance playing short-handed can still earn it. This is rp1 in matches.csv."
+  },
+  {
+   "key": "coral",
+   "label": "Coral bonus",
+   "rp": 1,
+   "rule": "At least 5 coral on each of the four levels. If both alliances put 2 or more algae in their processors (co-op), three of the four levels are enough.",
+   "note": "Raised to 7 per level for the FIRST Championship only. District Championships stayed at 5. Also handed over when an opponent knocks off scored coral (G410). Until late March 2025 the scoring system still counted some auto coral that had been knocked off, so a few early results were wrong. This is rp2 in matches.csv."
+  },
+  {
+   "key": "barge",
+   "label": "Barge bonus",
+   "rp": 1,
+   "rule": "At least 14 barge points from parking and climbing together, for example one deep climb and one park.",
+   "note": "Raised to 16 for the FIRST Championship only, so there a deep climb needs two parks or another climb. Also handed over when an opponent touches the cages (G418) or touches a robot that is on a cage in the last 20 s (G428), which is why some alliances have it with very few barge points. This is rp3 in matches.csv."
+  },
+  {
+   "key": "coopertition",
+   "label": "Co-op point",
+   "rp": 0,
+   "rule": "Each alliance puts at least 2 algae in its processor.",
+   "note": "Not a ranking point: every team in the match gets 1 co-op point, which is the first tie-breaker in the ranking, and the coral bonus needs one level fewer. Only in qualification matches."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Minor foul (points go to the opponent)",
+   "points": 2
+  },
+  {
+   "label": "Major foul (points go to the opponent)",
+   "points": 6
+  }
+ ],
+ "field": {
+  "lengthM": 17.548,
+  "widthM": 8.052,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "Overall size and AprilTags are the published WPILib values for the welded field; the AndyMark field used at some events is 1 cm narrower. Reef centres, branches, cages, coral marks and starting lines are the measured positions published by FRC 6328, good to about 2 cm. Barge zones, reef zones, nets and processor openings use the sizes in the game manual. Approximate: where the human player areas behind the processors begin, the position of the nets along y, and all circle sizes. Coral stations are drawn as the full cut-off corner. The field is rotated, not mirrored: red is blue turned by 180 degrees, so each alliance has its processor on the drivers' right and its cages on the drivers' left. Branch letters run counter-clockwise seen from above, starting with A and B on the face nearest the own drivers, A on their left.",
+  "elements": [
+   {
+    "key": "blue_reef_zone",
+    "label": "Blue reef zone (opponents may not touch robots here)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      5.674,
+      4.71
+     ],
+     [
+      4.489,
+      5.394
+     ],
+     [
+      3.304,
+      4.71
+     ],
+     [
+      3.304,
+      3.342
+     ],
+     [
+      4.489,
+      2.658
+     ],
+     [
+      5.674,
+      3.342
+     ]
+    ]
+   },
+   {
+    "key": "red_reef_zone",
+    "label": "Red reef zone (opponents may not touch robots here)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      11.874,
+      3.342
+     ],
+     [
+      13.059,
+      2.658
+     ],
+     [
+      14.244,
+      3.342
+     ],
+     [
+      14.244,
+      4.71
+     ],
+     [
+      13.059,
+      5.394
+     ],
+     [
+      11.874,
+      4.71
+     ]
+    ]
+   },
+   {
+    "key": "blue_reef",
+    "label": "Blue reef base, trough (L1) around the edge",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      5.321,
+      4.506
+     ],
+     [
+      4.489,
+      4.987
+     ],
+     [
+      3.657,
+      4.506
+     ],
+     [
+      3.657,
+      3.546
+     ],
+     [
+      4.489,
+      3.065
+     ],
+     [
+      5.321,
+      3.546
+     ]
+    ]
+   },
+   {
+    "key": "red_reef",
+    "label": "Red reef base, trough (L1) around the edge",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      12.227,
+      3.546
+     ],
+     [
+      13.059,
+      3.065
+     ],
+     [
+      13.891,
+      3.546
+     ],
+     [
+      13.891,
+      4.506
+     ],
+     [
+      13.059,
+      4.987
+     ],
+     [
+      12.227,
+      4.506
+     ]
+    ]
+   },
+   {
+    "key": "blue_branch_a",
+    "label": "Blue reef branch A (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.709,
+    "y": 4.19,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_a",
+    "label": "Red reef branch A (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.839,
+    "y": 3.862,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_b",
+    "label": "Blue reef branch B (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.709,
+    "y": 3.862,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_b",
+    "label": "Red reef branch B (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.839,
+    "y": 4.19,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_c",
+    "label": "Blue reef branch C (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.957,
+    "y": 3.432,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_c",
+    "label": "Red reef branch C (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.591,
+    "y": 4.62,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_d",
+    "label": "Blue reef branch D (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.241,
+    "y": 3.268,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_d",
+    "label": "Red reef branch D (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.307,
+    "y": 4.784,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_e",
+    "label": "Blue reef branch E (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.737,
+    "y": 3.268,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_e",
+    "label": "Red reef branch E (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.811,
+    "y": 4.784,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_f",
+    "label": "Blue reef branch F (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.022,
+    "y": 3.432,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_f",
+    "label": "Red reef branch F (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.526,
+    "y": 4.62,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_g",
+    "label": "Blue reef branch G (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.27,
+    "y": 3.862,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_g",
+    "label": "Red reef branch G (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.278,
+    "y": 4.19,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_h",
+    "label": "Blue reef branch H (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.27,
+    "y": 4.19,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_h",
+    "label": "Red reef branch H (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.278,
+    "y": 3.862,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_i",
+    "label": "Blue reef branch I (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.022,
+    "y": 4.62,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_i",
+    "label": "Red reef branch I (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.526,
+    "y": 3.432,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_j",
+    "label": "Blue reef branch J (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.737,
+    "y": 4.784,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_j",
+    "label": "Red reef branch J (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.811,
+    "y": 3.268,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_k",
+    "label": "Blue reef branch K (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.241,
+    "y": 4.784,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_k",
+    "label": "Red reef branch K (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.307,
+    "y": 3.268,
+    "r": 0.05
+   },
+   {
+    "key": "blue_branch_l",
+    "label": "Blue reef branch L (L2, L3 and L4 stacked)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.957,
+    "y": 4.62,
+    "r": 0.05
+   },
+   {
+    "key": "red_branch_l",
+    "label": "Red reef branch L (L2, L3 and L4 stacked)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.591,
+    "y": 3.432,
+    "r": 0.05
+   },
+   {
+    "key": "barge",
+    "label": "Barge truss",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 8.215,
+    "y": 0,
+    "w": 1.118,
+    "h": 8.052
+   },
+   {
+    "key": "blue_barge_zone",
+    "label": "Blue barge zone (parking counts here)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 8.19,
+    "y": 4.332,
+    "w": 1.168,
+    "h": 3.72
+   },
+   {
+    "key": "red_barge_zone",
+    "label": "Red barge zone (parking counts here)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 8.19,
+    "y": 0,
+    "w": 1.168,
+    "h": 3.72
+   },
+   {
+    "key": "blue_net",
+    "label": "Blue net",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 8.164,
+    "y": 4.309,
+    "w": 1.219,
+    "h": 3.658
+   },
+   {
+    "key": "red_net",
+    "label": "Red net",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 8.165,
+    "y": 0.085,
+    "w": 1.219,
+    "h": 3.658
+   },
+   {
+    "key": "blue_cage_1",
+    "label": "Blue cage, driver station 1",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 7.284,
+    "r": 0.095
+   },
+   {
+    "key": "red_cage_1",
+    "label": "Red cage, driver station 1",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 0.768,
+    "r": 0.095
+   },
+   {
+    "key": "blue_cage_2",
+    "label": "Blue cage, driver station 2",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 6.169,
+    "r": 0.095
+   },
+   {
+    "key": "red_cage_2",
+    "label": "Red cage, driver station 2",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 1.883,
+    "r": 0.095
+   },
+   {
+    "key": "blue_cage_3",
+    "label": "Blue cage, driver station 3",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 5.079,
+    "r": 0.095
+   },
+   {
+    "key": "red_cage_3",
+    "label": "Red cage, driver station 3",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 8.774,
+    "y": 2.973,
+    "r": 0.095
+   },
+   {
+    "key": "blue_starting_line",
+    "label": "Blue starting line",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 7.555,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.052
+   },
+   {
+    "key": "red_starting_line",
+    "label": "Red starting line",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 9.942,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.052
+   },
+   {
+    "key": "blue_coral_station_right",
+    "label": "Blue coral station, drivers' right",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      1.753,
+      0
+     ],
+     [
+      0,
+      1.274
+     ]
+    ]
+   },
+   {
+    "key": "red_coral_station_right",
+    "label": "Red coral station, drivers' right",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      17.548,
+      8.052
+     ],
+     [
+      15.795,
+      8.052
+     ],
+     [
+      17.548,
+      6.778
+     ]
+    ]
+   },
+   {
+    "key": "blue_coral_station_left",
+    "label": "Blue coral station, drivers' left",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      8.052
+     ],
+     [
+      1.753,
+      8.052
+     ],
+     [
+      0,
+      6.778
+     ]
+    ]
+   },
+   {
+    "key": "red_coral_station_left",
+    "label": "Red coral station, drivers' left",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      17.548,
+      0
+     ],
+     [
+      15.795,
+      0
+     ],
+     [
+      17.548,
+      1.274
+     ]
+    ]
+   },
+   {
+    "key": "blue_processor",
+    "label": "Blue processor opening",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 5.632,
+    "y": 0,
+    "w": 0.711,
+    "h": 0.08
+   },
+   {
+    "key": "red_processor",
+    "label": "Red processor opening",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.205,
+    "y": 7.972,
+    "w": 0.711,
+    "h": 0.08
+   },
+   {
+    "key": "red_processor_area",
+    "label": "Red human player area behind the blue processor",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 5.61,
+    "y": -1.09,
+    "w": 2.29,
+    "h": 1.09
+   },
+   {
+    "key": "blue_processor_area",
+    "label": "Blue human player area behind the red processor",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 9.648,
+    "y": 8.052,
+    "w": 2.29,
+    "h": 1.09
+   },
+   {
+    "key": "blue_coral_mark_1",
+    "label": "Blue coral mark 1 (one coral with an algae on top at the start)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.219,
+    "y": 5.855,
+    "r": 0.2
+   },
+   {
+    "key": "red_coral_mark_1",
+    "label": "Red coral mark 1 (one coral with an algae on top at the start)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.329,
+    "y": 2.197,
+    "r": 0.2
+   },
+   {
+    "key": "blue_coral_mark_2",
+    "label": "Blue coral mark 2 (one coral with an algae on top at the start)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.219,
+    "y": 4.026,
+    "r": 0.2
+   },
+   {
+    "key": "red_coral_mark_2",
+    "label": "Red coral mark 2 (one coral with an algae on top at the start)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.329,
+    "y": 4.026,
+    "r": 0.2
+   },
+   {
+    "key": "blue_coral_mark_3",
+    "label": "Blue coral mark 3 (one coral with an algae on top at the start)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.219,
+    "y": 2.197,
+    "r": 0.2
+   },
+   {
+    "key": "red_coral_mark_3",
+    "label": "Red coral mark 3 (one coral with an algae on top at the start)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.329,
+    "y": 5.855,
+    "r": 0.2
+   },
+   {
+    "key": "tag_1",
+    "label": "AprilTag 1",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.697,
+    "y": 0.655,
+    "r": 0.08
+   },
+   {
+    "key": "tag_2",
+    "label": "AprilTag 2",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.697,
+    "y": 7.396,
+    "r": 0.08
+   },
+   {
+    "key": "tag_3",
+    "label": "AprilTag 3",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.561,
+    "y": 8.056,
+    "r": 0.08
+   },
+   {
+    "key": "tag_4",
+    "label": "AprilTag 4",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 9.276,
+    "y": 6.138,
+    "r": 0.08
+   },
+   {
+    "key": "tag_5",
+    "label": "AprilTag 5",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.276,
+    "y": 1.915,
+    "r": 0.08
+   },
+   {
+    "key": "tag_6",
+    "label": "AprilTag 6",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.474,
+    "y": 3.306,
+    "r": 0.08
+   },
+   {
+    "key": "tag_7",
+    "label": "AprilTag 7",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.89,
+    "y": 4.026,
+    "r": 0.08
+   },
+   {
+    "key": "tag_8",
+    "label": "AprilTag 8",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 13.474,
+    "y": 4.745,
+    "r": 0.08
+   },
+   {
+    "key": "tag_9",
+    "label": "AprilTag 9",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.643,
+    "y": 4.745,
+    "r": 0.08
+   },
+   {
+    "key": "tag_10",
+    "label": "AprilTag 10",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.227,
+    "y": 4.026,
+    "r": 0.08
+   },
+   {
+    "key": "tag_11",
+    "label": "AprilTag 11",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 12.643,
+    "y": 3.306,
+    "r": 0.08
+   },
+   {
+    "key": "tag_12",
+    "label": "AprilTag 12",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.851,
+    "y": 0.655,
+    "r": 0.08
+   },
+   {
+    "key": "tag_13",
+    "label": "AprilTag 13",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.851,
+    "y": 7.396,
+    "r": 0.08
+   },
+   {
+    "key": "tag_14",
+    "label": "AprilTag 14",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 8.272,
+    "y": 6.138,
+    "r": 0.08
+   },
+   {
+    "key": "tag_15",
+    "label": "AprilTag 15",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 8.272,
+    "y": 1.915,
+    "r": 0.08
+   },
+   {
+    "key": "tag_16",
+    "label": "AprilTag 16",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.988,
+    "y": -0.004,
+    "r": 0.08
+   },
+   {
+    "key": "tag_17",
+    "label": "AprilTag 17",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.074,
+    "y": 3.306,
+    "r": 0.08
+   },
+   {
+    "key": "tag_18",
+    "label": "AprilTag 18",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 3.658,
+    "y": 4.026,
+    "r": 0.08
+   },
+   {
+    "key": "tag_19",
+    "label": "AprilTag 19",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.074,
+    "y": 4.745,
+    "r": 0.08
+   },
+   {
+    "key": "tag_20",
+    "label": "AprilTag 20",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.905,
+    "y": 4.745,
+    "r": 0.08
+   },
+   {
+    "key": "tag_21",
+    "label": "AprilTag 21",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 5.321,
+    "y": 4.026,
+    "r": 0.08
+   },
+   {
+    "key": "tag_22",
+    "label": "AprilTag 22",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.905,
+    "y": 3.306,
+    "r": 0.08
+   }
+  ]
+ },
+ "strategy": [
+  "L4 or fill every level: L4 is worth the most per coral (5 in teleop), but it has only 12 branches, and the coral bonus asks for 5 on every level (7 at the Championship). Teams near the end of a match chose between more points and a ranking point.",
+  "Processor or net: 6 against 4 points looks clear, but a processor ball goes to the opposing human player, who can turn it into 4 points for the other side. The processor became attractive for co-op, the net for elimination matches.",
+  "Co-op or not: two processor balls from each side give everyone a tie-breaker point and make the coral bonus easier, for both alliances. A strong alliance helped its opponent by agreeing.",
+  "Clearing algae: balls sit in front of branches on L2 and L3, so somebody has to spend time removing them before the reef can be filled. Alliances argued about who does it and whether to score the ball or just drop it.",
+  "When to stop scoring and climb: a deep climb is worth 12 points, as much as two or three L4 coral, but needs many seconds and can fail. A failed climb usually still parks for 2.",
+  "Station or floor pickup: human players at two far corners set the length of a cycle. A floor intake shortened it and allowed longer autos, but cost weight and design time.",
+  "Defence: robots in their own reef zone or barge zone may not be touched and only one robot may defend at a time, so defenders worked on the lanes between coral station and reef.",
+  "Low scorers and L1: the trough gives only 2 points but has no limit and is needed for the coral bonus, so a simple robot that delivers L1 all match could be a useful third partner."
+ ],
+ "sources": [
+  {
+   "title": "2025 REEFSCAPE Game Manual (final version)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2025/Manual/2025GameManual.pdf"
+  },
+  {
+   "title": "Team Update 18: thresholds at District Championships",
+   "url": "https://firstfrc.blob.core.windows.net/frc2025/Manual/TeamUpdates/TeamUpdate18.pdf"
+  },
+  {
+   "title": "Team Update 20: auto coral that is knocked off",
+   "url": "https://firstfrc.blob.core.windows.net/frc2025/Manual/TeamUpdates/TeamUpdate20.pdf"
+  },
+  {
+   "title": "Team Update 21: thresholds at the FIRST Championship",
+   "url": "https://firstfrc.blob.core.windows.net/frc2025/Manual/TeamUpdates/TeamUpdate21.pdf"
+  },
+  {
+   "title": "FIRST: Coral Scoring Adjustments",
+   "url": "https://www.firstinspires.org/community-blog/coral-scoring-adjustments"
+  },
+  {
+   "title": "REEFSCAPE one-page summary of points and field",
+   "url": "https://www.firstinspires.org/hubfs/web/volunteer/frc/2025-reefscape-cheat-sheet.pdf"
+  },
+  {
+   "title": "WPILib AprilTag layout 2025 (welded field)",
+   "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2025.3.2/apriltag/src/main/native/resources/edu/wpi/first/apriltag/2025-reefscape-welded.json"
+  },
+  {
+   "title": "FRC 6328 RobotCode2025Public: field positions",
+   "url": "https://github.com/Mechanical-Advantage/RobotCode2025Public"
+  },
+  {
+   "title": "Reefscape, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reefscape"
+  }
+ ]
+}

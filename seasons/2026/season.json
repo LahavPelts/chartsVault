@@ -1,0 +1,456 @@
+{
+ "year": 2026,
+ "game": "REBUILT",
+ "tagline": "Robots gathered hundreds of foam balls and shot them into a hub that switched on and off during the match, and a few climbed a three-rung tower.",
+ "pieces": [
+  {
+   "key": "fuel",
+   "label": "Fuel",
+   "plural": "Fuel"
+  }
+ ],
+ "timing": {
+  "autoSec": 20,
+  "teleopSec": 140,
+  "endgameSec": 30,
+  "totalSec": 160,
+  "note": "Teleop is split into a 10 s transition shift, four 25 s alliance shifts and a 30 s end game (the end game is part of the 140 s). Both hubs are on in auto, the transition shift and the end game. The alliance that scored more fuel in auto has its hub off in shifts 1 and 3 and on in shifts 2 and 4; the other alliance has the reverse. If auto fuel is level, the field picks one at random. There is a 3 s pause between auto and teleop, and fuel is still counted for up to 3 s after a hub switches off or the clock hits zero. On the timer: transition 2:20-2:10, shift 1 to 1:45, shift 2 to 1:20, shift 3 to 0:55, shift 4 to 0:30. A software fault made some matches run long: about 1 in 20 over the whole season ran more than 3 s over, and the Newton division at the Championship was hit hardest."
+ },
+ "scoring": [
+  {
+   "key": "auto_fuel",
+   "phase": "auto",
+   "action": "Fuel in the hub",
+   "points": 1,
+   "unit": "per piece",
+   "note": "Both hubs are on for the whole of auto. Scoring more than the opponent also decides the order of the shifts."
+  },
+  {
+   "key": "auto_tower_l1",
+   "phase": "auto",
+   "action": "Climb: off the floor (level 1)",
+   "points": 15,
+   "unit": "per robot",
+   "note": "At most two robots per alliance, and level 1 is the only level that counts in auto. A robot that climbs in auto can climb again later for more points."
+  },
+  {
+   "key": "tele_fuel_active",
+   "phase": "teleop",
+   "action": "Fuel in your hub while it is on",
+   "points": 1,
+   "unit": "per piece",
+   "note": "The robot must be at least partly inside its own alliance zone when it shoots, otherwise it is a major foul. Fuel thrown in by a human player counts too, so an alliance total is not only robot work."
+  },
+  {
+   "key": "tele_fuel_inactive",
+   "phase": "teleop",
+   "action": "Fuel in your hub while it is off",
+   "points": 0,
+   "unit": "per piece",
+   "note": "No points and no progress towards ranking points."
+  },
+  {
+   "key": "endgame_fuel",
+   "phase": "endgame",
+   "action": "Fuel in the hub during the last 30 s",
+   "points": 1,
+   "unit": "per piece",
+   "note": "Both hubs are on. Same value as the rest of teleop; listed apart because the official data reports it apart."
+  },
+  {
+   "key": "tower_l1",
+   "phase": "endgame",
+   "action": "Climb level 1: off the floor",
+   "points": 10,
+   "unit": "per robot",
+   "note": "One level per robot, all three robots may climb. The climb is allowed at any time in teleop and is judged when the match ends."
+  },
+  {
+   "key": "tower_l2",
+   "phase": "endgame",
+   "action": "Climb level 2: bumpers above the low rung",
+   "points": 20,
+   "unit": "per robot",
+   "note": "The low rung is 0.69 m from the floor."
+  },
+  {
+   "key": "tower_l3",
+   "phase": "endgame",
+   "action": "Climb level 3: bumpers above the middle rung",
+   "points": 30,
+   "unit": "per robot",
+   "note": "The middle rung is 1.14 m and the top one 1.60 m from the floor. If an opponent touches a robot that is climbing off the ground in the last 30 s, the referees give that robot level 3."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 3,
+   "rule": "Finish a qualification match with more points than the opponent.",
+   "note": "No ranking points in playoffs. Six is the most a team can earn in one match."
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level on points.",
+   "note": ""
+  },
+  {
+   "key": "energized",
+   "label": "Energized (fuel, first step)",
+   "rp": 1,
+   "rule": "Score at least 100 fuel in an active hub over the whole match, auto included.",
+   "note": "100 at regionals and district events, 240 at district championships (Team Update 19, 31 March 2026), 360 at the FIRST Championship (Team Update 22, 21 April 2026). Column rp1 in the official files."
+  },
+  {
+   "key": "supercharged",
+   "label": "Supercharged (fuel, second step)",
+   "rp": 1,
+   "rule": "Score at least 360 fuel in an active hub over the whole match, on top of the Energized point.",
+   "note": "360 at regionals, district events and district championships, 500 at the FIRST Championship (Team Update 22). Column rp2 in the official files."
+  },
+  {
+   "key": "traversal",
+   "label": "Traversal (tower)",
+   "rp": 1,
+   "rule": "Earn at least 50 tower points, auto and end game together.",
+   "note": "50 at every level of play, all season. One robot alone can reach at most 45, so it always takes two. It was very rare: 3 of about 2,000 alliance scores in the qualification matches of the eight Championship divisions. Column rp3 in the official files."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Minor foul (points go to the opponent)",
+   "points": 5
+  },
+  {
+   "label": "Major foul (points go to the opponent)",
+   "points": 15
+  }
+ ],
+ "field": {
+  "lengthM": 16.541,
+  "widthM": 8.069,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "Size and tag positions are the published WPILib values for the welded field, used at the Championship; the AndyMark field used by some districts is about 2 cm smaller each way (16.518 by 8.043 m). Hubs, bumps, trenches, tower and depot use the dimensions in the game manual placed around those tags, good to a few centimetres. Approximate: the hub opening is drawn as a circle although it is six-sided; the outpost is drawn as a 10 cm strip because it is a slot in the wall; the starting fuel is only a rough box, since the balls are loose and spread differently every match. The neutral zone is drawn as the open floor between the hubs; the manual measures it a little deeper (7.19 m). The trench rectangles show the 1.28 m wide opening a robot drives through; the arm base fills the 0.30 m between it and the bump. The field is rotated, not mirrored: turn blue by 180 degrees around the centre to get red, so the depot is on the left and the outpost on the right for both drive teams.",
+  "elements": [
+   {
+    "key": "neutral_zone",
+    "label": "Neutral zone (open floor between the hubs)",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 5.223,
+    "y": 0,
+    "w": 6.096,
+    "h": 8.069
+   },
+   {
+    "key": "blue_alliance_zone",
+    "label": "Blue alliance zone",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 0,
+    "w": 4.028,
+    "h": 8.069
+   },
+   {
+    "key": "red_alliance_zone",
+    "label": "Red alliance zone",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 12.513,
+    "y": 0,
+    "w": 4.028,
+    "h": 8.069
+   },
+   {
+    "key": "fuel_pool",
+    "label": "Fuel at the start of the match",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 7.356,
+    "y": 1.418,
+    "w": 1.829,
+    "h": 5.232
+   },
+   {
+    "key": "center_line",
+    "label": "Centre line",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 8.245,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.069
+   },
+   {
+    "key": "blue_starting_line",
+    "label": "Blue robot starting line",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.978,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.069
+   },
+   {
+    "key": "red_starting_line",
+    "label": "Red robot starting line",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 12.513,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.069
+   },
+   {
+    "key": "blue_hub",
+    "label": "Blue hub",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.029,
+    "y": 3.438,
+    "w": 1.194,
+    "h": 1.194
+   },
+   {
+    "key": "red_hub",
+    "label": "Red hub",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.319,
+    "y": 3.438,
+    "w": 1.194,
+    "h": 1.194
+   },
+   {
+    "key": "blue_hub_opening",
+    "label": "Blue hub opening (six-sided, 1.06 m across)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 4.626,
+    "y": 4.035,
+    "r": 0.53
+   },
+   {
+    "key": "red_hub_opening",
+    "label": "Red hub opening (six-sided, 1.06 m across)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 11.915,
+    "y": 4.035,
+    "r": 0.53
+   },
+   {
+    "key": "blue_bump_outpost_side",
+    "label": "Blue bump, outpost side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.062,
+    "y": 1.583,
+    "w": 1.128,
+    "h": 1.854
+   },
+   {
+    "key": "red_bump_outpost_side",
+    "label": "Red bump, outpost side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.352,
+    "y": 4.631,
+    "w": 1.128,
+    "h": 1.854
+   },
+   {
+    "key": "blue_bump_depot_side",
+    "label": "Blue bump, depot side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.062,
+    "y": 4.631,
+    "w": 1.128,
+    "h": 1.854
+   },
+   {
+    "key": "red_bump_depot_side",
+    "label": "Red bump, depot side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.352,
+    "y": 1.583,
+    "w": 1.128,
+    "h": 1.854
+   },
+   {
+    "key": "blue_trench_outpost_side",
+    "label": "Blue trench, outpost side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.029,
+    "y": 0,
+    "w": 1.194,
+    "h": 1.279
+   },
+   {
+    "key": "red_trench_outpost_side",
+    "label": "Red trench, outpost side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.319,
+    "y": 6.79,
+    "w": 1.194,
+    "h": 1.279
+   },
+   {
+    "key": "blue_trench_depot_side",
+    "label": "Blue trench, depot side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.029,
+    "y": 6.79,
+    "w": 1.194,
+    "h": 1.279
+   },
+   {
+    "key": "red_trench_depot_side",
+    "label": "Red trench, depot side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.319,
+    "y": 0,
+    "w": 1.194,
+    "h": 1.279
+   },
+   {
+    "key": "blue_tower",
+    "label": "Blue tower",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 3.12,
+    "w": 1.143,
+    "h": 1.251
+   },
+   {
+    "key": "red_tower",
+    "label": "Red tower",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.398,
+    "y": 3.698,
+    "w": 1.143,
+    "h": 1.251
+   },
+   {
+    "key": "blue_depot",
+    "label": "Blue depot",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 5.43,
+    "w": 0.686,
+    "h": 1.067
+   },
+   {
+    "key": "red_depot",
+    "label": "Red depot",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.855,
+    "y": 1.572,
+    "w": 0.686,
+    "h": 1.067
+   },
+   {
+    "key": "blue_outpost",
+    "label": "Blue outpost opening",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 0.262,
+    "w": 0.1,
+    "h": 0.808
+   },
+   {
+    "key": "red_outpost",
+    "label": "Red outpost opening",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 16.441,
+    "y": 6.999,
+    "w": 0.1,
+    "h": 0.808
+   }
+  ]
+ },
+ "strategy": [
+  "Big hopper or low robot: only robots under 56.5 cm fit through the trench, which is the quick way to the middle. A taller robot carries far more fuel but has to drive over the bump. Folding hoppers that shrink for the trench were the common compromise.",
+  "Climb or keep shooting: a level 3 climb is worth 30 fuel, and a good shooter could score that in a few seconds. Most teams dropped the climber, saved the weight and gave up the Traversal point.",
+  "Do you want to win auto? More auto fuel is points in hand, but it switches your hub off for shift 1. At the 13 events in this vault, the alliance with more auto fuel won about three matches in four, and stronger alliances usually win auto anyway. When auto was level and the order was random, being off first gave no measurable advantage (151 wins in 317 matches).",
+  "What to do while your hub is off: stockpile fuel in your own zone, pass it back from the middle, steal from the opponent, or defend. The best alliances split those jobs between partners.",
+  "Three shooters or two shooters and a feeder: a robot that only passes shows almost nothing on the scoreboard, but it lets its partners shoot without leaving their zone.",
+  "Defence or production: the bump and the trench are narrow, so blocking them hurts. But a pin longer than 3 seconds costs 5 points and then 15 more for every further 3 seconds, touching a robot on its own tower in the last 30 seconds costs 15, and damaging a robot by reaching inside its frame costs 15 and a yellow card. Teams reported that shooters who fire on the move were hard to slow down later in the season.",
+  "Turret or wide fixed shooter: a turret can aim while driving and shrugs off a defender; a fixed drum three or four balls wide empties a full hopper much faster but has to face the hub.",
+  "How far to push the auto: two sweeps through the middle bring in the most fuel, and the depot route is safer but scores less. Before the Championship a robot could cross the centre line in auto as long as it did not touch an opponent. At the Championship crossing it completely was a major foul."
+ ],
+ "sources": [
+  {
+   "title": "2026 FIRST Robotics Competition Game Manual (final version)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2026/Manual/2026GameManual.pdf"
+  },
+  {
+   "title": "2026 Team Updates, combined (01 to 22)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2026/Manual/TeamUpdates/REBUILT_TeamUpdate-Combined.pdf"
+  },
+  {
+   "title": "2026 REBUILT cheat sheet (one page, FIRST)",
+   "url": "https://www.firstinspires.org/hubfs/web/volunteer/frc/2026-rebuilt-cheat-sheet.pdf"
+  },
+  {
+   "title": "2026 Field Dimension Drawings",
+   "url": "https://firstfrc.blob.core.windows.net/frc2026/FieldAssets/2026-field-dimension-dwgs.pdf"
+  },
+  {
+   "title": "WPILib 2026 AprilTag layout, welded (release v2026.2.1)",
+   "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2026.2.1/apriltag/src/main/native/resources/edu/wpi/first/apriltag/2026-rebuilt-welded.json"
+  },
+  {
+   "title": "FRC 6328 RobotCode2026Public, FieldConstants.java",
+   "url": "https://raw.githubusercontent.com/Mechanical-Advantage/RobotCode2026Public/main/src/main/java/org/littletonrobotics/frc2026/FieldConstants.java"
+  },
+  {
+   "title": "Statbotics and The Blue Alliance official results (matches.csv, season_matches.csv)",
+   "url": "https://www.statbotics.io"
+  },
+  {
+   "title": "2026 scoreboard and live stream graphics (FIRST blog)",
+   "url": "https://www.firstinspires.org/community-blog/2026-scoreboard-and-live-stream-graphics"
+  },
+  {
+   "title": "2026 Newton match timing (FIRST blog)",
+   "url": "https://www.firstinspires.org/community-blog/2026-newton-match-timing-what-happened-and-whats-next"
+  },
+  {
+   "title": "The Cost of a Climb (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/512774"
+  },
+  {
+   "title": "Was being inactive first in Rebuilt actually good? (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/520797"
+  },
+  {
+   "title": "What are the most common fouls in 2026 Rebuilt so far? (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/515998"
+  },
+  {
+   "title": "FRC 5572 Scouting System, Data, and Strategy Overview 2026 (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/519045"
+  },
+  {
+   "title": "1678 Citrus Circuits 2026 Scouting and Strategy Release (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/521537"
+  }
+ ]
+}

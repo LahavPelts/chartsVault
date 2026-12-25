@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chart · chartsVault</title>
+<meta name="description" content="One chart from the vault, with its data and code.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lib/vault.css">
+<link rel="stylesheet" href="site/site.css">
+<script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="chartsVault home">charts<span>Vault</span></a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Charts</a>
+    <a href="season.html">Seasons and rules</a>
+    <a href="data.html">Work with data</a>
+    <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/MAKE-A-CHART.md">Make a chart</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</div></header>
+<main class="wrap" id="page">
+  <div class="sheet-head">
+    <div class="crumbs" id="crumbs"></div>
+    <h1 id="title">Loading</h1>
+    <p id="takeaway"></p>
+  </div>
+  <div class="sheet">
+    <div class="stage"><div id="chart"></div></div>
+    <dl class="block" id="block"></dl>
+  </div>
+  <div class="tools">
+    <button class="btn main" id="copy" type="button">Copy the code</button>
+    <button class="btn" id="table" type="button" aria-pressed="false">Show the data</button>
+    <a class="btn" id="alone">Open on its own</a>
+    <span class="right"><a class="btn" id="prev">Previous</a><a class="btn" id="next">Next</a></span>
+  </div>
+  <div id="rows" hidden></div>
+  <div class="notes" id="notes"></div>
+  <section class="stack">
+    <h2>The code</h2>
+    <p class="quiet"><code id="file"></code></p>
+    <div class="code"><pre tabindex="0"><code id="code"></code></pre></div>
+  </section>
+  <section class="part-of"><h2 id="more-title"></h2><div class="parts" id="more"></div></section>
+</main>
+<footer><div class="wrap">
+  <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+  <p>Not affiliated with FIRST.</p>
+</div></footer>
+<script type="module" src="site/chart-page.js"></script>
+</body>
+</html>

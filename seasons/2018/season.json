@@ -1,0 +1,663 @@
+{
+  "year": 2018,
+  "game": "FIRST POWER UP",
+  "tagline": "Robots stacked yellow cubes to tip a shared scale and two switches, earned points for every second they kept them tipped, and climbed the scale tower at the end.",
+  "pieces": [
+    {
+      "key": "cube",
+      "label": "Power cube",
+      "plural": "Power cubes"
+    }
+  ],
+  "timing": {
+    "autoSec": 15,
+    "teleopSec": 135,
+    "endgameSec": 30,
+    "totalSec": 150,
+    "note": "The endgame is the last 30 seconds of teleop, not extra time."
+  },
+  "scoring": [
+    {
+      "key": "auto_run",
+      "phase": "auto",
+      "action": "Auto-run: cross the auto line",
+      "points": 5,
+      "unit": "per robot",
+      "note": "The bumpers must break the plane of the auto line at any time in auto."
+    },
+    {
+      "key": "auto_switch_gain",
+      "phase": "auto",
+      "action": "Take own switch in auto",
+      "points": 2,
+      "unit": "per ownership gain",
+      "note": "Paid once each time ownership is won."
+    },
+    {
+      "key": "auto_switch_hold",
+      "phase": "auto",
+      "action": "Hold own switch in auto",
+      "points": 2,
+      "unit": "per second",
+      "note": ""
+    },
+    {
+      "key": "auto_scale_gain",
+      "phase": "auto",
+      "action": "Take the scale in auto",
+      "points": 2,
+      "unit": "per ownership gain",
+      "note": ""
+    },
+    {
+      "key": "auto_scale_hold",
+      "phase": "auto",
+      "action": "Hold the scale in auto",
+      "points": 2,
+      "unit": "per second",
+      "note": ""
+    },
+    {
+      "key": "teleop_switch_gain",
+      "phase": "teleop",
+      "action": "Take own switch",
+      "points": 1,
+      "unit": "per ownership gain",
+      "note": "2 while an active Boost covers the switch."
+    },
+    {
+      "key": "teleop_switch_hold",
+      "phase": "teleop",
+      "action": "Hold own switch",
+      "points": 1,
+      "unit": "per second",
+      "note": "2 while an active Boost covers the switch. Tipping the opponent switch pays nothing; it only stops their points."
+    },
+    {
+      "key": "teleop_scale_gain",
+      "phase": "teleop",
+      "action": "Take the scale",
+      "points": 1,
+      "unit": "per ownership gain",
+      "note": "2 while an active Boost covers the scale."
+    },
+    {
+      "key": "teleop_scale_hold",
+      "phase": "teleop",
+      "action": "Hold the scale",
+      "points": 1,
+      "unit": "per second",
+      "note": "2 while an active Boost covers the scale."
+    },
+    {
+      "key": "vault_cube",
+      "phase": "teleop",
+      "action": "Cube placed in the vault",
+      "points": 5,
+      "unit": "per piece",
+      "note": "Three columns of three, so nine cubes (45 points) at most. Cubes keep their points after a power-up is played. One, two or three cubes also buy Force (get the ownership points whatever the plates show) or Boost (double points) for 10 seconds: one for the switch, two for the scale, three for both."
+    },
+    {
+      "key": "park",
+      "phase": "endgame",
+      "action": "Parked on own platform at the end",
+      "points": 5,
+      "unit": "per robot",
+      "note": "Held up by the platform at the end, outside the opponent platform zone. Not added on top of a climb."
+    },
+    {
+      "key": "climb",
+      "phase": "endgame",
+      "action": "Climb",
+      "points": 30,
+      "unit": "per robot",
+      "note": "Held up by the scale when the match ends, with bumpers fully above the brick pattern (about 30 cm above the platform) and not touching the platform."
+    },
+    {
+      "key": "levitate_climb",
+      "phase": "endgame",
+      "action": "Levitate climb credit",
+      "points": 30,
+      "unit": "per match",
+      "note": "Costs three vault cubes and credits one more robot with a climb, never more than three climbs in total. If every robot is already parked or climbing, a parked robot is upgraded, so the gain is 25."
+    }
+  ],
+  "rankingPoints": [
+    {
+      "key": "win",
+      "label": "Win",
+      "rp": 2,
+      "rule": "Outscore the other alliance in a qualification match.",
+      "note": ""
+    },
+    {
+      "key": "tie",
+      "label": "Tie",
+      "rp": 1,
+      "rule": "Finish level on points.",
+      "note": ""
+    },
+    {
+      "key": "auto_quest",
+      "label": "Auto Quest",
+      "rp": 1,
+      "rule": "All three robots complete an auto-run and the alliance owns its switch when auto ends.",
+      "note": ""
+    },
+    {
+      "key": "face_the_boss",
+      "label": "Face the Boss",
+      "rp": 1,
+      "rule": "All three robots are credited with a climb; one of the three may come from Levitate.",
+      "note": "No ranking points in playoffs."
+    }
+  ],
+  "fouls": [
+    {
+      "label": "Foul (credited to opponent)",
+      "points": 5
+    },
+    {
+      "label": "Tech foul (credited to opponent)",
+      "points": 25
+    },
+    {
+      "label": "Tech foul: launching a cube from outside the allowed areas, per cube",
+      "points": 25
+    },
+    {
+      "label": "Tech foul: touching an opponent in its own null territory",
+      "points": 25
+    },
+    {
+      "label": "Tech foul: removing cubes from a plate, per cube",
+      "points": 25
+    },
+    {
+      "label": "Foul: controlling more than one cube, per extra cube",
+      "points": 5
+    },
+    {
+      "label": "Foul: taking cubes from the opponent power cube zone, per cube",
+      "points": 5
+    },
+    {
+      "label": "Foul: pinning a robot for more than 5 seconds, and again every 5 seconds",
+      "points": 5
+    },
+    {
+      "label": "Foul: blocking the opponent exchange zone for more than 5 seconds, and again every 5 seconds",
+      "points": 5
+    },
+    {
+      "label": "Touching an opponent in its platform zone in the endgame: that robot, and any partner it holds up, is credited with a climb",
+      "points": 30
+    }
+  ],
+  "field": {
+    "lengthM": 16.459,
+    "widthM": 8.23,
+    "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+    "accuracy": "Rectangles give their lowest-x, lowest-y corner plus width (along x) and height (along y). Field size, zones, auto lines, switch and scale plates and portals come from dimensions on the official layout and marking drawing. Platform with ramps, scale beam and the six cubes beside each switch are approximate, worked out from nominal sizes. The field is the same when rotated 180 degrees. Plate colours and null territories were assigned at random each match, so scale plates and null territories are listed as neutral. Each vault sits behind its alliance wall, outside the carpet, and is not drawn.",
+    "elements": [
+      {
+        "key": "blue_exchange_zone",
+        "label": "Blue exchange zone",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0,
+        "y": 4.42,
+        "w": 0.914,
+        "h": 1.219
+      },
+      {
+        "key": "red_exchange_zone",
+        "label": "Red exchange zone",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 15.545,
+        "y": 2.591,
+        "w": 0.914,
+        "h": 1.219
+      },
+      {
+        "key": "blue_auto_line",
+        "label": "Blue auto line",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 3.048,
+        "y": 0,
+        "w": 0.051,
+        "h": 8.23
+      },
+      {
+        "key": "red_auto_line",
+        "label": "Red auto line",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 13.36,
+        "y": 0.0,
+        "w": 0.051,
+        "h": 8.23
+      },
+      {
+        "key": "blue_power_cube_zone",
+        "label": "Blue power cube zone (10-cube pile)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 2.489,
+        "y": 3.543,
+        "w": 1.067,
+        "h": 1.143
+      },
+      {
+        "key": "red_power_cube_zone",
+        "label": "Red power cube zone (10-cube pile)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 12.903,
+        "y": 3.544,
+        "w": 1.067,
+        "h": 1.143
+      },
+      {
+        "key": "blue_switch",
+        "label": "Blue switch structure",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 3.556,
+        "y": 2.165,
+        "w": 1.422,
+        "h": 3.899
+      },
+      {
+        "key": "red_switch",
+        "label": "Red switch structure",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.481,
+        "y": 2.166,
+        "w": 1.422,
+        "h": 3.899
+      },
+      {
+        "key": "blue_switch_plate_right",
+        "label": "Blue switch plate, right side seen from own wall",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 3.658,
+        "y": 2.286,
+        "w": 1.219,
+        "h": 0.914
+      },
+      {
+        "key": "red_switch_plate_right",
+        "label": "Red switch plate, right side seen from own wall",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.582,
+        "y": 5.03,
+        "w": 1.219,
+        "h": 0.914
+      },
+      {
+        "key": "blue_switch_plate_left",
+        "label": "Blue switch plate, left side seen from own wall",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 3.658,
+        "y": 5.029,
+        "w": 1.219,
+        "h": 0.915
+      },
+      {
+        "key": "red_switch_plate_left",
+        "label": "Red switch plate, left side seen from own wall",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.582,
+        "y": 2.286,
+        "w": 1.219,
+        "h": 0.915
+      },
+      {
+        "key": "blue_platform_zone",
+        "label": "Blue platform zone",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 2.419,
+        "w": 3.042,
+        "h": 3.391
+      },
+      {
+        "key": "red_platform_zone",
+        "label": "Red platform zone",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 8.439,
+        "y": 2.42,
+        "w": 3.042,
+        "h": 3.391
+      },
+      {
+        "key": "blue_platform",
+        "label": "Blue platform with ramps (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 6.641,
+        "y": 2.47,
+        "w": 1.375,
+        "h": 3.289
+      },
+      {
+        "key": "red_platform",
+        "label": "Red platform with ramps (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 8.443,
+        "y": 2.471,
+        "w": 1.375,
+        "h": 3.289
+      },
+      {
+        "key": "blue_cube_1",
+        "label": "Blue side starting cube 1 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 2.165,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_1",
+        "label": "Red side starting cube 1 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 5.735,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "blue_cube_2",
+        "label": "Blue side starting cube 2 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 2.879,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_2",
+        "label": "Red side starting cube 2 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 5.021,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "blue_cube_3",
+        "label": "Blue side starting cube 3 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 3.593,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_3",
+        "label": "Red side starting cube 3 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 4.307,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "blue_cube_4",
+        "label": "Blue side starting cube 4 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 4.307,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_4",
+        "label": "Red side starting cube 4 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 3.593,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "blue_cube_5",
+        "label": "Blue side starting cube 5 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 5.02,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_5",
+        "label": "Red side starting cube 5 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 2.88,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "blue_cube_6",
+        "label": "Blue side starting cube 6 (approximate)",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.978,
+        "y": 5.734,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "red_cube_6",
+        "label": "Red side starting cube 6 (approximate)",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.15,
+        "y": 2.166,
+        "w": 0.331,
+        "h": 0.33
+      },
+      {
+        "key": "scale_plate_low_y",
+        "label": "Scale plate, y=0 side",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 7.62,
+        "y": 1.829,
+        "w": 1.219,
+        "h": 0.914
+      },
+      {
+        "key": "scale_plate_high_y",
+        "label": "Scale plate, far side",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 7.62,
+        "y": 5.486,
+        "w": 1.219,
+        "h": 0.915
+      },
+      {
+        "key": "scale_arm",
+        "label": "Scale beam and tower (approximate)",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 8.02,
+        "y": 2.743,
+        "w": 0.419,
+        "h": 2.743
+      },
+      {
+        "key": "null_territory_low_y",
+        "label": "Null territory, y=0 side",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 7.315,
+        "y": 0,
+        "w": 1.829,
+        "h": 2.419
+      },
+      {
+        "key": "null_territory_high_y",
+        "label": "Null territory, far side",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 7.315,
+        "y": 5.81,
+        "w": 1.829,
+        "h": 2.42
+      },
+      {
+        "key": "blue_portal_low_y",
+        "label": "Blue portal (red end, y=0 corner)",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            16.459,
+            0
+          ],
+          [
+            15.57,
+            0
+          ],
+          [
+            16.459,
+            0.754
+          ]
+        ]
+      },
+      {
+        "key": "blue_portal_high_y",
+        "label": "Blue portal (red end, far corner)",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            16.459,
+            8.23
+          ],
+          [
+            15.57,
+            8.23
+          ],
+          [
+            16.459,
+            7.476
+          ]
+        ]
+      },
+      {
+        "key": "red_portal_low_y",
+        "label": "Red portal (blue end, y=0 corner)",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.889,
+            0
+          ],
+          [
+            0,
+            0.754
+          ]
+        ]
+      },
+      {
+        "key": "red_portal_high_y",
+        "label": "Red portal (blue end, far corner)",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            0,
+            8.23
+          ],
+          [
+            0.889,
+            8.23
+          ],
+          [
+            0,
+            7.476
+          ]
+        ]
+      }
+    ]
+  },
+  "strategy": [
+    "Scale or switch: both alliances fight over the one scale, so taking it starts your points and stops theirs. But it needs a taller robot that can reach high. A low robot could keep its own switch and never worry about the scale.",
+    "Attack or hold: a cube on the opponent switch earns nothing by itself, yet it stops their points every second. Teams disagreed on how early to send a robot across the field for it.",
+    "Vault now or later: nine cubes are a safe 45 points and unlock power-ups, but every cube and trip spent there is one not spent on ownership, which pays for the rest of the match.",
+    "Levitate or a third climber: three cubes buy a sure 30 points and help reach Face the Boss, while an alliance with real climbing help can keep those cubes for the scale.",
+    "Auto on the scale or a sure switch: winning the scale early often snowballed, but a missed long auto could cost the switch ownership needed for Auto Quest.",
+    "Finite cubes: there are 60 in the match, 24 in each alliance's own supply and 12 beside the switches open to anyone. Fast alliances raced for those 12 first or worked to starve the opponent.",
+    "When to play Force and Boost: Boost is only worth it while you already own something, Force can rescue lost ownership, and playing first can leave the opponent waiting in the queue.",
+    "How to rate a robot: points came from time, not cubes. Many teams did not trust ratings calculated from match scores, such as OPR, and counted the cubes each robot placed instead."
+  ],
+  "sources": [
+    {
+      "title": "2018 FIRST Robotics Competition Game and Season Manual",
+      "url": "https://firstfrc.blob.core.windows.net/frc2018/Manual/2018FRCGameSeasonManual.pdf"
+    },
+    {
+      "title": "2018 Team Updates 01 to 21, combined",
+      "url": "https://firstfrc.blob.core.windows.net/frc2018/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+    },
+    {
+      "title": "2018 field layout and marking diagram (FE-00041)",
+      "url": "https://firstfrc.blob.core.windows.net/frc2018/Drawings/LayoutandMarkingDiagram.pdf"
+    },
+    {
+      "title": "WPILib 2018 field image definition",
+      "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2024.3.2/fieldImages/src/main/native/resources/edu/wpi/first/fields/2018-powerup.json"
+    },
+    {
+      "title": "Wikipedia: FIRST Power Up",
+      "url": "https://en.wikipedia.org/wiki/FIRST_Power_Up"
+    },
+    {
+      "title": "Chief Delphi: How to Win Power Up as an 8 Seed?",
+      "url": "https://www.chiefdelphi.com/t/how-to-win-power-up-as-an-8-seed/163710"
+    },
+    {
+      "title": "Chief Delphi: Strategies for switch-only bots?",
+      "url": "https://www.chiefdelphi.com/t/strategies-for-switch-only-bots/164137"
+    },
+    {
+      "title": "Chief Delphi: Power Cubes as a finite resource",
+      "url": "https://www.chiefdelphi.com/t/power-cubes-as-a-finite-resource/161858"
+    },
+    {
+      "title": "Chief Delphi: OPR for Power Up",
+      "url": "https://www.chiefdelphi.com/t/opr-for-power-up/161861"
+    }
+  ]
+}

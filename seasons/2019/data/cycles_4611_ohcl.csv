@@ -1,0 +1,2041 @@
+event,match,team,alliance,scout,phase,piece,structure,level,rocket_code,face_code,bay_code,bay_area
+2019ohcl,qm1,1518,blue,S06,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm1,1518,blue,S06,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm1,1518,blue,S06,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm1,1518,blue,S06,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm1,5053,blue,S03,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm1,5053,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm1,5053,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm1,5053,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm1,5053,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm1,5667,blue,S05,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm1,5667,blue,S05,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm1,5667,blue,S05,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm1,5667,blue,S05,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm1,2603,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm1,2603,red,S01,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm1,2603,red,S01,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm1,2603,red,S01,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm1,3138,red,S02,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm1,3138,red,S02,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm1,3484,red,S04,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm1,3484,red,S04,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm1,3484,red,S04,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm1,3484,red,S04,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm1,3484,red,S04,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm2,2340,blue,S05,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm2,2340,blue,S05,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm2,2340,blue,S05,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm2,3193,blue,S06,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm2,6027,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm2,6027,blue,S03,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm2,2228,red,S02,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm2,2228,red,S02,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm2,2228,red,S02,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm2,2228,red,S02,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm2,2228,red,S02,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm2,2228,red,S02,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm2,2228,red,S02,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm2,3157,red,S01,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm2,3157,red,S01,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm2,3157,red,S01,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm3,2641,blue,S06,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm3,2641,blue,S06,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm3,4119,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm3,4119,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm3,4119,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm3,4119,blue,S03,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm3,4119,blue,S03,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm3,4780,blue,S05,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm3,4780,blue,S05,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm3,4780,blue,S05,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm3,1405,red,S01,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm3,1405,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm3,1405,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm3,1405,red,S01,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm3,1405,red,S01,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm3,2783,red,S02,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm3,2783,red,S02,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm3,2783,red,S02,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm3,2783,red,S02,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm4,2172,blue,S06,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm4,5418,blue,S05,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm4,6916,blue,S03,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm4,379,red,S02,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm4,379,red,S02,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm4,379,red,S02,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm4,379,red,S02,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm4,379,red,S02,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm4,379,red,S02,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm4,5973,red,S04,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm4,6181,red,S01,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm4,6181,red,S01,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm4,6181,red,S01,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm4,6181,red,S01,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm5,1126,blue,S06,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm5,1126,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm5,1507,blue,S03,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm5,1507,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm5,1507,blue,S03,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm5,1507,blue,S03,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm5,6936,blue,S05,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm5,6936,blue,S05,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm5,6936,blue,S05,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm5,6936,blue,S05,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm5,6936,blue,S05,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm5,48,red,S04,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm5,48,red,S04,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm5,48,red,S04,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm5,48,red,S04,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm5,48,red,S04,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm5,1014,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm5,1014,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm5,1014,red,S01,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm5,1014,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm5,6964,red,S02,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm6,3003,blue,S05,sandstorm,hatch,cargo ship,,,,2,side
+2019ohcl,qm6,3003,blue,S05,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm6,7055,blue,S03,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm6,2632,red,S04,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm6,2632,red,S04,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm6,2632,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm6,2632,red,S04,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm6,4085,red,S02,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm6,5413,red,S01,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm6,5413,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm6,5413,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm6,5413,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm6,5413,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm6,5413,red,S01,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm6,5413,red,S01,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm6,5413,red,S01,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm6,5413,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm6,5413,red,S01,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm6,5413,red,S01,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm7,4145,blue,S06,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm7,4145,blue,S06,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm7,6355,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm7,6355,blue,S03,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm7,6355,blue,S03,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm7,6355,blue,S03,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm7,7885,blue,S05,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm7,7885,blue,S05,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm7,7885,blue,S05,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm7,378,red,S04,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm7,378,red,S04,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm7,378,red,S04,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm7,378,red,S04,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm7,378,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm7,378,red,S04,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm7,378,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm7,695,red,S02,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm7,695,red,S02,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm7,4521,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm7,4521,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm8,578,blue,S07,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm8,578,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm8,578,blue,S07,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm8,578,blue,S07,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm8,578,blue,S07,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm8,2399,blue,S10,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm8,2399,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm8,2399,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm8,3266,blue,S08,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm8,3266,blue,S08,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm8,3266,blue,S08,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm8,3641,red,S11,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm8,3641,red,S11,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm8,3641,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm8,3641,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm8,3641,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm8,3641,red,S11,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm8,3641,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm9,2252,blue,S07,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm9,2252,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm9,2252,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm9,2252,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm9,2252,blue,S07,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm9,4611,blue,S10,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm9,4611,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm9,4611,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm9,4611,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm9,4611,blue,S10,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm9,4611,blue,S10,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm9,1559,red,S12,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm9,1559,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm9,1559,red,S12,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm9,1559,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm9,4028,red,S11,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm9,4028,red,S11,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm9,4028,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm9,4028,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm9,4028,red,S11,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm10,120,blue,S10,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm10,120,blue,S10,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm10,2010,blue,S07,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm10,2010,blue,S07,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm10,2010,blue,S07,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm10,3260,red,S11,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm10,3260,red,S11,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm10,3260,red,S11,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm10,3260,red,S11,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm10,3260,red,S11,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm10,3260,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm10,3260,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm10,3260,red,S11,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm10,3260,red,S11,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm10,5254,red,S09,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm10,5254,red,S09,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm11,379,blue,S08,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm11,379,blue,S08,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm11,379,blue,S08,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm11,379,blue,S08,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm11,379,blue,S08,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm11,379,blue,S08,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm11,1126,blue,S07,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm11,1126,blue,S07,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm11,1126,blue,S07,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm11,5030,blue,S10,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm11,5030,blue,S10,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm11,2603,red,S11,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm11,2603,red,S11,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm11,2603,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm11,6936,red,S09,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm11,6936,red,S09,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm11,6936,red,S09,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm12,695,blue,S07,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm12,695,blue,S07,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm12,2632,blue,S08,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm12,2632,blue,S08,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm12,6964,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm12,6964,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm12,6964,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm12,6964,blue,S10,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm12,3157,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm12,3157,red,S12,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm12,3157,red,S12,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm12,3157,red,S12,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm12,3157,red,S12,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm12,3484,red,S11,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm12,3484,red,S11,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm12,3484,red,S11,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm12,3484,red,S11,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm12,3484,red,S11,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm12,6027,red,S09,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm12,6027,red,S09,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm12,6027,red,S09,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm13,48,blue,S08,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm13,48,blue,S08,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm13,48,blue,S08,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm13,48,blue,S08,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm13,48,blue,S08,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm13,48,blue,S08,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm13,3641,red,S11,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm13,3641,red,S11,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm13,3641,red,S11,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm13,3641,red,S11,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm13,3641,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm13,3641,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm13,3641,red,S11,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm13,3641,red,S11,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm13,3641,red,S11,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm13,4119,red,S09,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm13,6181,red,S12,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm13,6181,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm13,6181,red,S12,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm13,6181,red,S12,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm14,1405,blue,S10,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm14,5667,blue,S07,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm14,5667,blue,S07,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm14,3003,red,S12,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm14,3003,red,S12,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm14,3003,red,S12,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm14,4521,red,S11,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm14,4521,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm14,4521,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm14,4521,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm15,451,blue,S07,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm15,2172,blue,S08,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm15,3138,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm15,3138,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm15,3138,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm15,3138,blue,S10,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm15,3138,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm15,1507,red,S12,sandstorm,hatch,cargo ship,,,,2,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm15,1507,red,S12,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm15,1507,red,S12,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm15,1507,red,S12,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm15,1507,red,S12,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm15,1507,red,S12,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm15,2641,red,S11,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm15,2641,red,S11,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm15,2641,red,S11,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm15,2641,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm15,2641,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm15,4028,red,S09,sandstorm,hatch,rocket,high,b,N,,
+2019ohcl,qm15,4028,red,S09,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm15,4028,red,S09,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm15,4028,red,S09,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm15,4028,red,S09,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm15,4028,red,S09,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm16,3260,blue,S15,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm16,7885,blue,S17,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm16,7885,blue,S17,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm16,7885,blue,S17,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm16,7885,blue,S17,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm16,7885,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm16,2252,red,S13,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm16,2252,red,S13,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm16,2252,red,S13,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm16,2252,red,S13,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm16,2399,red,S16,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm16,2399,red,S16,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm16,2399,red,S16,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm16,2399,red,S16,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm16,2399,red,S16,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm16,5418,red,S14,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm17,3266,blue,S17,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm17,3266,blue,S17,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm17,3266,blue,S17,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm17,3266,blue,S17,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm17,3266,blue,S17,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm17,4085,blue,S15,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm17,4085,blue,S15,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm17,4085,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm17,4085,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm17,4780,blue,S18,sandstorm,cargo,cargo ship,,,,1,side
+2019ohcl,qm17,1518,red,S16,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm17,1518,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm17,1518,red,S16,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm17,4121,red,S14,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm17,4121,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm17,4611,red,S13,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm18,378,blue,S18,sandstorm,cargo,cargo ship,,,,1,side
+2019ohcl,qm18,378,blue,S18,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm18,378,blue,S18,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm18,578,blue,S17,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm18,578,blue,S17,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm18,578,blue,S17,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm18,7043,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm18,2783,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm18,2783,red,S14,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm18,2783,red,S14,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm18,3193,red,S16,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm18,5973,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm18,5973,red,S13,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm19,1559,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm19,1559,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm19,1559,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm19,1559,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm19,1559,blue,S15,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm19,5053,blue,S17,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm19,120,red,S13,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm19,120,red,S13,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm19,120,red,S13,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm19,120,red,S13,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm19,120,red,S13,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm19,120,red,S13,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm19,120,red,S13,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm19,5413,red,S14,sandstorm,hatch,rocket,low,f,N,,
+2019ohcl,qm19,5413,red,S14,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm19,5413,red,S14,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm19,5413,red,S14,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm19,5413,red,S14,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm19,5413,red,S14,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm19,5413,red,S14,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm19,6355,red,S16,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm19,6355,red,S16,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm19,6355,red,S16,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm19,6355,red,S16,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm19,6355,red,S16,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm20,2228,blue,S17,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm20,2228,blue,S17,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm20,2228,blue,S17,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm20,2228,blue,S17,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm20,1014,red,S16,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm20,1014,red,S16,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm20,1014,red,S16,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm20,2010,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm20,5254,red,S14,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm20,5254,red,S14,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm20,5254,red,S14,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm20,5254,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm20,5254,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm21,695,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm21,695,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm21,3157,blue,S17,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm21,3157,blue,S17,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm21,3157,blue,S17,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm21,3157,blue,S17,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm21,1126,red,S13,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm21,1126,red,S13,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm21,1126,red,S13,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm21,1126,red,S13,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm21,1126,red,S13,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm21,1126,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm21,2399,red,S14,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm21,2399,red,S14,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm21,2399,red,S14,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm21,2399,red,S14,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm21,2399,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm21,2399,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm22,1507,blue,S17,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm22,1507,blue,S17,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm22,1507,blue,S17,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm22,5418,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm22,5418,blue,S15,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm22,5418,blue,S15,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm22,3484,red,S16,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm22,3484,red,S16,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm22,3484,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm22,3484,red,S16,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm22,3484,red,S16,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm22,4611,red,S14,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm22,4611,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm22,4611,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm22,4611,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm22,4611,red,S14,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm22,4611,red,S14,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm22,5667,red,S13,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm22,5667,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm22,5667,red,S13,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm22,5667,red,S13,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm23,2252,blue,S21,sandstorm,hatch,rocket,mid,f,F,,
+2019ohcl,qm23,2252,blue,S21,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm23,2252,blue,S21,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm23,4119,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm23,4119,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm23,4119,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm23,4601,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm23,4121,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm23,4121,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm23,4121,red,S23,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm23,6936,red,S20,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm23,6936,red,S20,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm23,6936,red,S20,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm23,6936,red,S20,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm23,6936,red,S20,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm23,6936,red,S20,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm23,6936,red,S20,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm24,3193,blue,S21,sandstorm,cargo,cargo ship,,,,2,side
+2019ohcl,qm24,3260,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm24,3260,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm24,3260,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm24,3260,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm24,5413,blue,S22,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm24,5413,blue,S22,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm24,4085,red,S23,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm24,4085,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm24,4085,red,S23,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm24,6964,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm24,6964,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm24,6964,red,S20,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm25,4521,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm25,4521,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm25,5053,blue,S19,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm25,5053,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm25,5053,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm25,5053,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm25,5053,blue,S19,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm25,5053,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm25,5053,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm25,48,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm25,48,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm25,48,red,S20,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm25,48,red,S20,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm25,48,red,S20,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm25,48,red,S20,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm25,578,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm25,578,red,S23,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm25,578,red,S23,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm25,578,red,S23,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm25,578,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm25,578,red,S23,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm26,1014,blue,S19,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm26,1014,blue,S19,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm26,1405,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm26,1405,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm26,1405,blue,S21,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm26,1518,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm26,1518,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm26,1518,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm26,1518,blue,S22,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm26,1518,blue,S22,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm26,378,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm26,378,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm26,1559,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm26,1559,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm26,2632,red,S23,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm26,2632,red,S23,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm26,2632,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm26,2632,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm27,2783,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm27,2783,blue,S22,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm27,2783,blue,S22,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm27,2783,blue,S22,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm27,2783,blue,S22,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm27,5254,blue,S19,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm27,5254,blue,S19,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm27,5254,blue,S19,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm27,5254,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm27,5254,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm27,5254,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm27,5254,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm27,5254,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm27,7885,blue,S21,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm27,451,red,S20,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm27,6181,red,S23,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm27,6181,red,S23,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm28,2228,blue,S19,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm28,2228,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm28,4028,blue,S22,sandstorm,hatch,rocket,high,f,N,,
+2019ohcl,qm28,4028,blue,S22,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm28,4028,blue,S22,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm28,4028,blue,S22,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm28,6355,blue,S21,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm28,6355,blue,S21,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm28,2603,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm28,2603,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm28,2603,red,S20,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm28,2603,red,S20,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm28,2603,red,S20,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm28,3003,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm28,3003,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm28,3003,red,S24,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm28,3003,red,S24,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm28,4780,red,S23,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm28,4780,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm28,4780,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm29,120,blue,S22,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm29,120,blue,S22,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm29,120,blue,S22,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm29,120,blue,S22,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm29,120,blue,S22,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm29,120,blue,S22,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm29,120,blue,S22,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm29,120,blue,S22,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm29,379,blue,S21,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm29,379,blue,S21,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm29,379,blue,S21,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm29,379,blue,S21,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm29,4145,blue,S19,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm29,4145,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm29,4145,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm29,3138,red,S24,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm29,3138,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm29,3266,red,S20,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm29,3266,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm29,3266,red,S20,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm30,3641,blue,S22,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm30,3641,blue,S22,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm30,5030,blue,S19,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm30,5030,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm30,5030,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm30,5030,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm30,7055,blue,S21,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm30,7055,blue,S21,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm30,7055,blue,S21,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm30,7055,blue,S21,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm30,5973,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm30,6027,red,S23,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm30,6027,red,S23,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm30,6027,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm30,6027,red,S23,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm31,1559,blue,S03,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm31,1559,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm31,1559,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm31,1559,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm31,1559,blue,S03,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm31,4521,blue,S05,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm31,4521,blue,S05,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm31,4601,blue,S06,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm31,4601,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm31,4601,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm31,3157,red,S04,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm31,3157,red,S04,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm31,3157,red,S04,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm31,3157,red,S04,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm31,3157,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm31,6964,red,S01,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm31,6964,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm32,1014,blue,S05,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm32,1014,blue,S05,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm32,1014,blue,S05,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm32,1014,blue,S05,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm32,2632,blue,S03,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm32,5053,blue,S06,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm32,5053,blue,S06,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm32,5053,blue,S06,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm32,5053,blue,S06,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm32,5053,blue,S06,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm32,5053,blue,S06,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm32,5053,blue,S06,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm32,5053,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm32,2399,red,S04,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm32,2399,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm32,2399,red,S04,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm32,2399,red,S04,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm32,2399,red,S04,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm32,2399,red,S04,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm32,4611,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm32,4611,red,S01,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm32,4611,red,S01,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm32,4611,red,S01,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm33,1518,blue,S06,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm33,1518,blue,S06,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm33,2228,blue,S03,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm33,2228,blue,S03,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm33,2228,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm33,2228,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm33,1126,red,S02,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm33,1126,red,S02,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm33,1126,red,S02,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm33,1126,red,S02,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm33,2783,red,S04,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm33,2783,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm33,3260,red,S01,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm34,379,blue,S03,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm34,379,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm34,379,blue,S03,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm34,379,blue,S03,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm34,379,blue,S03,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm34,379,blue,S03,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm34,1507,blue,S05,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm34,1507,blue,S05,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm34,4085,blue,S06,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm34,4085,blue,S06,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm34,4085,blue,S06,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm34,4085,blue,S06,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm34,378,red,S04,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm34,378,red,S04,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm34,378,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm34,5254,red,S01,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm34,5254,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm34,5254,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm34,5254,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm34,5254,red,S01,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm34,5254,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm34,5254,red,S01,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm35,3484,blue,S03,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm35,3484,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm35,3484,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm35,3484,blue,S03,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm35,3484,blue,S03,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm35,3484,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm35,3484,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm35,5973,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm35,5973,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm35,451,red,S01,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm35,451,red,S01,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm35,3003,red,S04,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm35,3003,red,S04,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm35,3003,red,S04,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm35,3003,red,S04,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm35,3003,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm36,3266,blue,S05,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm36,3266,blue,S05,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm36,3641,blue,S03,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm36,3641,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm36,3641,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm36,3641,blue,S03,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm36,3641,blue,S03,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm36,3641,blue,S03,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm36,3641,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm36,3641,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm36,3641,blue,S03,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm36,3641,blue,S03,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm36,2641,red,S02,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm36,2641,red,S02,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm36,2641,red,S02,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm36,2641,red,S02,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm36,2641,red,S02,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm36,2641,red,S02,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm36,5667,red,S04,sandstorm,hatch,cargo ship,,,,8,side
+2019ohcl,qm36,5667,red,S04,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm36,5667,red,S04,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm36,5667,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm36,5667,red,S04,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm36,5667,red,S04,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm36,5667,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm36,5667,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm36,5667,red,S04,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm36,6355,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm36,6355,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm36,6355,red,S01,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm37,5030,blue,S06,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm37,5030,blue,S06,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm37,5030,blue,S06,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm37,5030,blue,S06,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm37,5030,blue,S06,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm37,5030,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm37,5030,blue,S06,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm37,5030,blue,S06,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm37,6027,blue,S05,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm37,6027,blue,S05,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm37,6181,blue,S03,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm37,6181,blue,S03,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm37,120,red,S04,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm37,120,red,S04,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm37,120,red,S04,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm37,120,red,S04,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm37,120,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm37,120,red,S04,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm37,120,red,S04,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm37,578,red,S02,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm37,578,red,S02,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm37,578,red,S02,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm37,578,red,S02,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm38,4121,blue,S10,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm38,4121,blue,S10,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm38,4780,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm38,4780,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm38,4780,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm38,4780,blue,S07,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm38,4780,blue,S07,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm38,7885,blue,S08,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm38,7885,blue,S08,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm38,7885,blue,S08,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm38,3138,red,S12,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm38,3138,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm38,3138,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm38,3138,red,S12,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm38,3138,red,S12,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm38,3138,red,S12,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm38,6936,red,S11,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm38,6936,red,S11,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm38,6936,red,S11,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm38,6936,red,S11,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm38,6936,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm38,6936,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm38,6936,red,S11,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm38,6936,red,S11,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm38,7055,red,S09,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm38,7055,red,S09,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm39,48,blue,S07,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm39,48,blue,S07,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm39,48,blue,S07,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm39,48,blue,S07,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm39,48,blue,S07,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm39,48,blue,S07,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm39,48,blue,S07,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm39,48,blue,S07,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm39,4028,blue,S08,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm39,4028,blue,S08,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm39,4028,blue,S08,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm39,4028,blue,S08,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm39,4028,blue,S08,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm39,695,red,S12,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm39,695,red,S12,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm39,695,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm39,2340,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm39,2340,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm39,4145,red,S09,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm39,4145,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm39,4145,red,S09,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm39,4145,red,S09,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm39,4145,red,S09,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm40,1405,blue,S08,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm40,2252,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm40,2252,blue,S10,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm40,2010,red,S12,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm40,2603,red,S11,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm40,2603,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm40,2603,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm40,2603,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm40,5413,red,S09,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm40,5413,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm40,5413,red,S09,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm40,5413,red,S09,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm40,5413,red,S09,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm41,3591,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm41,3591,blue,S10,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm41,2228,red,S11,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm41,2228,red,S11,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm41,2228,red,S11,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm41,2228,red,S11,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm41,2399,red,S12,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm42,578,blue,S07,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm42,578,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm42,578,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm42,4119,blue,S10,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm42,4119,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm42,4119,blue,S10,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm42,2632,red,S09,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm42,2632,red,S09,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm42,2632,red,S09,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm42,3260,red,S11,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm42,3260,red,S11,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm42,3260,red,S11,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm42,3260,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm42,3260,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm42,3260,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm42,5418,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm42,5418,red,S12,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm43,5254,blue,S10,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm43,5254,blue,S10,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm43,5254,blue,S10,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm43,5254,blue,S10,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm43,6936,blue,S07,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm43,6936,blue,S07,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm43,6936,blue,S07,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm43,6936,blue,S07,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm43,6936,blue,S07,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm43,6936,blue,S07,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm43,6936,blue,S07,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm43,6936,blue,S07,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm43,6936,blue,S07,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm43,1518,red,S09,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm43,1518,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm43,1518,red,S09,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm43,1518,red,S09,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm43,1518,red,S09,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm43,1518,red,S09,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm43,1518,red,S09,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm43,1518,red,S09,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm43,2641,red,S12,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm43,2641,red,S12,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm43,2641,red,S12,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm43,2641,red,S12,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm43,2641,red,S12,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm43,2641,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm43,2641,red,S12,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm44,379,blue,S10,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm44,379,blue,S10,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm44,379,blue,S10,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm44,379,blue,S10,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm44,379,blue,S10,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm44,379,blue,S10,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm44,2783,blue,S07,sandstorm,hatch,rocket,low,f,N,,
+2019ohcl,qm44,2783,blue,S07,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm44,2783,blue,S07,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm44,2783,blue,S07,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm44,2783,blue,S07,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm44,3138,blue,S08,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm44,3138,blue,S08,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm44,3138,blue,S08,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm44,48,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm44,48,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm44,48,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm44,48,red,S12,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm44,4521,red,S09,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm44,6027,red,S11,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm44,6027,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm44,6027,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm44,6027,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm45,1126,blue,S07,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm45,1126,blue,S07,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm45,1126,blue,S07,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm45,1126,blue,S07,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm45,5413,blue,S10,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm45,5413,blue,S10,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm45,5413,blue,S10,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm45,4780,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm45,4780,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm45,4780,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm45,4780,red,S12,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm45,5667,red,S11,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm45,5667,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm45,5667,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm45,5667,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm45,5667,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm45,5667,red,S11,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm45,5667,red,S11,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm45,5667,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm46,1559,blue,S15,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm46,1559,blue,S15,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm46,1559,blue,S15,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm46,1559,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm46,1559,blue,S15,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm46,1559,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm46,1559,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm46,1559,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm46,4085,blue,S18,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm46,4085,blue,S18,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm46,4085,blue,S18,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm46,4085,blue,S18,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm46,4611,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm46,4611,blue,S17,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm46,4611,blue,S17,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm46,4611,blue,S17,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm46,4611,blue,S17,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm46,2010,red,S14,sandstorm,hatch,rocket,mid,b,N,,
+2019ohcl,qm46,2010,red,S14,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm46,2010,red,S14,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm46,2172,red,S13,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm46,5030,red,S16,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm47,695,blue,S17,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm47,695,blue,S17,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm47,695,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm47,4121,blue,S18,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm47,4121,blue,S18,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm47,4121,blue,S18,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm47,4121,blue,S18,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm47,4121,blue,S18,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm47,6181,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm47,6181,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm47,6181,blue,S15,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm47,6181,blue,S15,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm47,6181,blue,S15,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm47,1405,red,S16,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm47,1405,red,S16,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm47,1405,red,S16,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm47,1405,red,S16,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm47,1507,red,S14,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm47,1507,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm47,1507,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm47,1507,red,S14,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm47,1507,red,S14,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm47,1507,red,S14,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm47,1507,red,S14,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm47,5053,red,S13,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm47,5053,red,S13,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm47,5053,red,S13,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm47,5053,red,S13,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm47,5053,red,S13,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm47,5053,red,S13,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm47,5053,red,S13,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm47,5053,red,S13,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm47,5053,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm48,378,blue,S17,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm48,378,blue,S17,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm48,378,blue,S17,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm48,378,blue,S17,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm48,378,blue,S17,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm48,378,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm48,2603,blue,S15,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm48,2603,blue,S15,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm48,2603,blue,S15,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm48,3157,blue,S18,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm48,3157,blue,S18,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm48,3157,blue,S18,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm48,120,red,S16,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm48,120,red,S16,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm48,7055,red,S14,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm48,7055,red,S14,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm48,7055,red,S14,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm48,7055,red,S14,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm49,2340,blue,S17,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm49,2340,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm49,3003,blue,S15,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm49,3003,blue,S15,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm49,3003,blue,S15,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm49,3003,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm49,3003,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm49,6964,blue,S18,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm49,6964,blue,S18,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm49,6964,blue,S18,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm49,6964,blue,S18,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm49,1014,red,S14,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm49,1014,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm49,1014,red,S14,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm49,1014,red,S14,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm49,2252,red,S16,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm49,2252,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm49,2252,red,S16,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm49,2252,red,S16,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm49,2252,red,S16,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm49,2252,red,S16,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm49,3641,red,S13,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm49,3641,red,S13,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm49,3641,red,S13,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm49,3641,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm49,3641,red,S13,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm49,3641,red,S13,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm49,3641,red,S13,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm49,3641,red,S13,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm50,3193,blue,S17,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm50,3193,blue,S17,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm50,3193,blue,S17,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm50,3193,blue,S17,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm50,3193,blue,S17,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm50,7885,blue,S18,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm50,7885,blue,S18,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm50,3266,red,S14,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm50,3484,red,S16,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm50,3484,red,S16,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm50,3484,red,S16,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm50,3484,red,S16,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm50,3484,red,S16,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm50,3484,red,S16,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm50,3484,red,S16,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm50,4028,red,S13,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm50,4028,red,S13,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm50,4028,red,S13,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm50,4028,red,S13,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm50,4028,red,S13,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm51,4611,blue,S18,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm51,4611,blue,S18,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm51,4611,blue,S18,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm51,4611,blue,S18,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm51,6355,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm51,6355,blue,S15,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm51,6355,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm51,6355,blue,S15,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm51,6355,blue,S15,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm51,3138,red,S14,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm51,3138,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm51,5254,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm51,5254,red,S16,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm51,5254,red,S16,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm51,5254,red,S16,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm51,5254,red,S16,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm51,5254,red,S16,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm52,695,blue,S18,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm52,1507,blue,S15,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm52,1507,blue,S15,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm52,2783,blue,S17,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm52,1559,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm52,1559,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm52,1559,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm52,1559,red,S14,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm52,3260,red,S13,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm52,3260,red,S13,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm52,3260,red,S13,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm52,3260,red,S13,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm52,3260,red,S13,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm53,48,blue,S21,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm53,48,blue,S21,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm53,48,blue,S21,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm53,48,blue,S21,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm53,48,blue,S21,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm53,378,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm53,378,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm53,378,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm53,378,blue,S22,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm53,378,blue,S22,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm53,378,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm53,378,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm53,5413,blue,S19,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm53,5413,blue,S19,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm53,5413,blue,S19,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm53,5413,blue,S19,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm53,5413,blue,S19,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm53,5413,blue,S19,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm53,5413,blue,S19,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm53,2228,red,S23,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm53,2228,red,S23,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm53,2228,red,S23,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm53,2228,red,S23,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm53,2228,red,S23,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm53,2228,red,S23,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm53,2228,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm53,2228,red,S23,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm53,5030,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm53,5030,red,S20,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm53,5030,red,S20,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm53,5418,red,S24,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm54,1405,blue,S22,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm54,1405,blue,S22,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm54,1405,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm54,1405,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm54,2603,blue,S21,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm54,2603,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm54,2603,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm54,2603,blue,S21,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm54,2603,blue,S21,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm54,3591,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm54,3591,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm54,3591,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm54,451,red,S20,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm54,4145,red,S23,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm54,4145,red,S23,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm54,4145,red,S23,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm54,4145,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm54,6964,red,S24,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm54,6964,red,S24,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm54,6964,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm54,6964,red,S24,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm55,4121,blue,S22,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm55,4121,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm55,4121,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm55,4121,blue,S22,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm55,4121,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm55,5667,blue,S19,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm55,5667,blue,S19,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm55,5667,blue,S19,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm55,5667,blue,S19,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm55,5667,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm55,5667,blue,S19,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm55,5667,blue,S19,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm55,5667,blue,S19,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm55,5667,blue,S19,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm55,578,red,S23,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm55,578,red,S23,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm55,578,red,S23,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm55,578,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm55,1518,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm55,1518,red,S24,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm55,1518,red,S24,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm55,2340,red,S20,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm55,2340,red,S20,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm56,120,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm56,120,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm56,120,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm56,120,blue,S19,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm56,120,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm56,120,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm56,120,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm56,2641,blue,S22,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm56,2641,blue,S22,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm56,2641,blue,S22,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm56,2641,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm56,2641,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm56,4521,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm56,4521,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm56,4521,blue,S21,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm56,4521,blue,S21,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm56,1014,red,S24,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm56,1014,red,S24,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm56,1014,red,S24,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm56,1014,red,S24,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm56,1014,red,S24,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm56,3193,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm56,3193,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm56,3193,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm56,7055,red,S23,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm57,2252,blue,S19,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm57,2252,blue,S19,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm57,2252,blue,S19,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm57,4780,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm57,4780,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm57,4780,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm57,4780,blue,S22,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm57,6181,blue,S21,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm57,6181,blue,S21,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm57,6181,blue,S21,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm57,6181,blue,S21,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm57,379,red,S20,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm57,379,red,S20,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm57,379,red,S20,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm57,379,red,S20,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm57,379,red,S20,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm57,3484,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm57,3484,red,S24,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm57,3484,red,S24,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm57,3484,red,S24,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm57,3484,red,S24,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm57,3484,red,S24,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm57,3484,red,S24,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm57,3484,red,S24,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm58,3003,blue,S21,sandstorm,hatch,cargo ship,,,,2,side
+2019ohcl,qm58,3003,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm58,3003,blue,S21,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm58,3003,blue,S21,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm58,3157,blue,S19,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm58,3157,blue,S19,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm58,3157,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm58,2010,red,S23,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm58,5053,red,S20,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm58,5053,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm59,1126,blue,S19,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm59,1126,blue,S19,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm59,1126,blue,S19,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm59,1126,blue,S19,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm59,1126,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm59,2632,blue,S22,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm59,2632,blue,S22,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm59,2632,blue,S22,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm59,4119,blue,S21,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm59,4119,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm59,4119,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm59,4119,blue,S21,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm59,4119,blue,S21,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm59,3266,red,S23,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm59,3266,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm59,7885,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm59,7885,red,S24,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm60,2399,blue,S22,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm60,2399,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm60,2399,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm60,2399,blue,S22,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm60,2399,blue,S22,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm60,2399,blue,S22,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm60,3641,blue,S19,sandstorm,hatch,rocket,high,f,F,,
+2019ohcl,qm60,3641,blue,S19,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm60,3641,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm60,6027,blue,S21,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm60,6027,blue,S21,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm60,6027,blue,S21,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm60,6027,blue,S21,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm60,6027,blue,S21,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm60,4028,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm60,4028,red,S20,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm60,4028,red,S20,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm60,4028,red,S20,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm60,4028,red,S20,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm60,4028,red,S20,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm60,4085,red,S24,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm60,4085,red,S24,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm60,4085,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm60,4085,red,S24,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm60,6936,red,S23,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm60,6936,red,S23,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm60,6936,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm60,6936,red,S23,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm60,6936,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm60,6936,red,S23,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm61,120,blue,S05,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm61,120,blue,S05,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm61,120,blue,S05,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm61,120,blue,S05,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm61,2340,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm61,2603,blue,S03,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm61,2603,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm61,2603,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm61,2603,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm61,2603,blue,S03,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm61,2603,blue,S03,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm61,1507,red,S02,sandstorm,hatch,cargo ship,,,,2,side
+2019ohcl,qm61,1507,red,S02,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm61,1507,red,S02,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm61,1507,red,S02,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm61,1507,red,S02,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm61,1507,red,S02,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm61,1507,red,S02,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm61,1507,red,S02,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm61,4521,red,S01,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm61,4521,red,S01,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm61,4521,red,S01,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm61,4521,red,S01,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm61,5973,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm62,2228,blue,S06,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm62,2228,blue,S06,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm62,2228,blue,S06,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm62,2228,blue,S06,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm62,2228,blue,S06,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm62,2228,blue,S06,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm62,6964,blue,S03,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm62,6964,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm62,6964,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm62,379,red,S01,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm62,379,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm62,379,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm62,379,red,S01,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm62,379,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm62,578,red,S02,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm62,578,red,S02,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm62,4611,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm63,5254,blue,S03,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm63,5254,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm63,5254,blue,S03,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm63,5254,blue,S03,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm63,5254,blue,S03,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm63,5254,blue,S03,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm63,6870,blue,S05,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm63,6870,blue,S05,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm63,6870,blue,S05,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm63,695,red,S04,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm63,695,red,S04,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm63,3591,red,S01,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm63,3591,red,S01,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm63,5413,red,S02,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm63,5413,red,S02,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm63,5413,red,S02,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm63,5413,red,S02,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm63,5413,red,S02,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm63,5413,red,S02,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm64,2172,blue,S05,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm64,3484,blue,S03,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm64,3484,blue,S03,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm64,3484,blue,S03,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm64,3484,blue,S03,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm64,3484,blue,S03,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm64,3484,blue,S03,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm64,3484,blue,S03,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm64,3484,blue,S03,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm64,6355,blue,S06,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm64,6355,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm64,6355,blue,S06,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm64,6355,blue,S06,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm64,6355,blue,S06,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm64,6355,blue,S06,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm64,1014,red,S01,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm64,1014,red,S01,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm64,1014,red,S01,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm64,1014,red,S01,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm64,2783,red,S04,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm64,2783,red,S04,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm64,2783,red,S04,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm64,2783,red,S04,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm64,2783,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm65,451,blue,S06,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm65,451,blue,S06,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm65,451,blue,S06,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm65,3193,blue,S03,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm65,2632,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm65,2632,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm65,2632,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm65,2632,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm65,2632,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm65,2632,red,S01,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm65,3641,red,S02,sandstorm,cargo,rocket,high,b,F,,
+2019ohcl,qm65,3641,red,S02,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm65,3641,red,S02,sandstorm,hatch,rocket,high,b,F,,
+2019ohcl,qm65,3641,red,S02,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm65,3641,red,S02,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm65,3641,red,S02,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm65,3641,red,S02,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm65,3641,red,S02,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm65,3641,red,S02,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm65,4780,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm65,4780,red,S04,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm65,4780,red,S04,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm65,4780,red,S04,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm65,4780,red,S04,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm66,2010,blue,S06,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm66,2010,blue,S06,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm66,2010,blue,S06,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm66,6181,blue,S05,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm66,6181,blue,S05,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm66,6181,blue,S05,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm66,378,red,S01,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm66,378,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm66,378,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm66,378,red,S01,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm66,378,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm66,378,red,S01,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm66,378,red,S01,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm66,3003,red,S02,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm66,3003,red,S02,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm66,3003,red,S02,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm66,3003,red,S02,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm66,3003,red,S02,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm66,6936,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm66,6936,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm66,6936,red,S04,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm66,6936,red,S04,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm66,6936,red,S04,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm66,6936,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm67,2641,blue,S05,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm67,2641,blue,S05,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm67,4145,blue,S03,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm67,4145,blue,S03,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm67,4145,blue,S03,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm67,4145,blue,S03,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm67,2252,red,S01,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm67,2252,red,S01,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm67,2252,red,S01,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm67,2252,red,S01,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm67,2252,red,S01,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm67,2252,red,S01,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm67,4085,red,S02,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm67,5053,red,S04,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm67,5053,red,S04,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm67,5053,red,S04,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm67,5053,red,S04,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm67,5053,red,S04,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm67,5053,red,S04,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm67,5053,red,S04,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm67,5053,red,S04,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm68,1518,blue,S10,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm68,1518,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm68,1518,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm68,1518,blue,S10,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm68,3260,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm68,3260,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm68,3260,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm68,3260,blue,S07,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm68,3260,blue,S07,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm68,3260,blue,S07,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm68,1405,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm68,1405,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm68,1405,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm68,1405,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm68,1405,red,S11,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm68,1405,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm68,1405,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm68,6027,red,S12,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm68,6027,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm68,6027,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm68,6027,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm68,6027,red,S12,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm68,6027,red,S12,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm69,3157,blue,S08,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm69,3157,blue,S08,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm69,3157,blue,S08,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm69,3157,blue,S08,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm69,3157,blue,S08,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm69,5030,blue,S07,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm69,5030,blue,S07,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm69,4028,red,S11,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm69,4028,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm69,4028,red,S11,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm69,4028,red,S11,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm69,5667,red,S09,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm69,5667,red,S09,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm69,5667,red,S09,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm69,5667,red,S09,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm69,5667,red,S09,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm69,5667,red,S09,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm69,5667,red,S09,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm70,1559,blue,S08,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm70,1559,blue,S08,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm70,1559,blue,S08,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm70,1559,blue,S08,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm70,1559,blue,S08,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm70,2399,blue,S07,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm70,2399,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm70,2399,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm70,2399,blue,S07,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm70,3138,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm70,3138,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm70,3138,blue,S10,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm70,4119,red,S11,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm70,4119,red,S11,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm70,4119,red,S11,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm70,6916,red,S12,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm71,451,blue,S08,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm71,451,blue,S08,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm71,3641,blue,S10,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm71,3641,blue,S10,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm71,5413,blue,S07,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm71,5413,blue,S07,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm71,5413,blue,S07,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm71,5413,blue,S07,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm71,5413,blue,S07,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm71,5413,blue,S07,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm71,5413,blue,S07,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm71,5413,blue,S07,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm71,5413,blue,S07,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm71,379,red,S12,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm71,379,red,S12,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm71,379,red,S12,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm71,379,red,S12,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm71,379,red,S12,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm71,379,red,S12,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm71,379,red,S12,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm71,4121,red,S09,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm71,4121,red,S09,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm71,4121,red,S09,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm71,4121,red,S09,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm71,4121,red,S09,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm71,4121,red,S09,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm71,4521,red,S11,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm71,4521,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm71,4521,red,S11,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm71,4521,red,S11,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm71,4521,red,S11,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm71,4521,red,S11,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm72,2252,blue,S10,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm72,2252,blue,S10,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm72,2252,blue,S10,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm72,2252,blue,S10,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm72,2603,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm72,2603,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm72,2603,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm72,2603,blue,S07,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm72,5254,blue,S08,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm72,5254,blue,S08,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm72,5254,blue,S08,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm72,5254,blue,S08,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm72,5254,blue,S08,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm72,5254,blue,S08,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm72,5254,blue,S08,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm72,578,red,S09,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm72,578,red,S09,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm72,578,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm72,578,red,S09,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm72,578,red,S09,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm72,2172,red,S12,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm72,2632,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm72,2632,red,S11,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm72,2632,red,S11,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm72,2632,red,S11,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm72,2632,red,S11,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm72,2632,red,S11,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm73,2783,blue,S08,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm73,2783,blue,S08,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm73,2783,blue,S08,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm73,6027,blue,S07,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm73,6027,blue,S07,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm73,6027,blue,S07,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm73,6027,blue,S07,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm73,6027,blue,S07,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm73,6027,blue,S07,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm73,6964,blue,S10,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm73,6964,blue,S10,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm73,6964,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm73,6964,blue,S10,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm73,6964,blue,S10,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm73,3266,red,S11,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm73,3266,red,S11,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm73,3266,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm73,3266,red,S11,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm73,5053,red,S09,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm73,5053,red,S09,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm73,5053,red,S09,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm73,5053,red,S09,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm73,5053,red,S09,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm74,3260,blue,S08,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm74,3260,blue,S08,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm74,3260,blue,S08,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm74,3260,blue,S08,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm74,3260,blue,S08,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm74,3260,blue,S08,teleop,cargo,rocket,high,f,F,,
+2019ohcl,qm74,3484,blue,S10,sandstorm,hatch,rocket,low,f,N,,
+2019ohcl,qm74,3484,blue,S10,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm74,3484,blue,S10,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm74,3484,blue,S10,teleop,cargo,rocket,high,f,N,,
+2019ohcl,qm74,3484,blue,S10,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm74,3484,blue,S10,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm74,3484,blue,S10,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm74,3484,blue,S10,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm74,6936,blue,S07,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm74,6936,blue,S07,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm74,6936,blue,S07,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm74,6936,blue,S07,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm74,6936,blue,S07,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm74,6936,blue,S07,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm74,6936,blue,S07,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm74,6936,blue,S07,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm74,6936,blue,S07,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm74,3157,red,S11,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm74,3157,red,S11,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm74,3157,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm74,3157,red,S11,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm74,4145,red,S12,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm74,4145,red,S12,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm74,4145,red,S12,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm75,1405,blue,S08,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm75,120,red,S12,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm75,120,red,S12,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm75,1126,red,S11,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm75,1126,red,S11,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm75,4611,red,S09,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm75,4611,red,S09,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm75,4611,red,S09,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm75,4611,red,S09,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm75,4611,red,S09,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm76,378,blue,S18,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm76,378,blue,S18,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm76,378,blue,S18,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm76,378,blue,S18,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm76,378,blue,S18,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm76,4780,red,S16,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm76,4780,red,S16,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm76,6870,red,S13,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm77,48,blue,S25,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm77,48,blue,S25,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm77,48,blue,S25,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm77,48,blue,S25,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm77,48,blue,S25,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm77,48,blue,S25,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm77,48,blue,S25,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm77,48,blue,S25,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm77,2641,blue,S15,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm77,2641,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm77,5973,blue,S18,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm77,1559,red,S16,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm77,1559,red,S16,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm77,1559,red,S16,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm77,1559,red,S16,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm77,1590,red,S14,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm77,1590,red,S14,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm77,1590,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm77,1590,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm77,1590,red,S14,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm77,7885,red,S13,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm77,7885,red,S13,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm77,7885,red,S13,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm77,7885,red,S13,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm77,7885,red,S13,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm77,7885,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm78,695,blue,S18,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm78,3138,blue,S25,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm78,3138,blue,S25,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm78,3138,blue,S25,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm78,3138,blue,S25,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm78,5667,blue,S15,sandstorm,hatch,cargo ship,,,,5,front
+2019ohcl,qm78,5667,blue,S15,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm78,5667,blue,S15,teleop,hatch,cargo ship,,,,7,side
+2019ohcl,qm78,5667,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm78,1014,red,S14,sandstorm,hatch,cargo ship,,,,3,side
+2019ohcl,qm78,1014,red,S14,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm78,1014,red,S14,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm78,1014,red,S14,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm78,1014,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm78,2228,red,S16,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm78,2228,red,S16,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm78,2228,red,S16,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm78,2228,red,S16,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm78,4085,red,S13,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm78,4085,red,S13,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm79,1507,blue,S15,sandstorm,hatch,cargo ship,,,,7,side
+2019ohcl,qm79,1507,blue,S15,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm79,1507,blue,S15,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm79,1507,blue,S15,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm79,1507,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm79,1507,blue,S15,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm79,1507,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm79,1507,blue,S15,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm79,2399,blue,S25,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm79,2399,blue,S25,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm79,2399,blue,S25,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm79,2399,blue,S25,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm79,6181,blue,S18,sandstorm,hatch,rocket,low,f,F,,
+2019ohcl,qm79,6181,blue,S18,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm79,6181,blue,S18,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm79,3193,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm79,5030,red,S13,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm79,5030,red,S13,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm79,5030,red,S13,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm79,5030,red,S13,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm79,6355,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm79,6355,red,S16,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm79,6355,red,S16,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm80,2010,blue,S18,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm80,2010,blue,S18,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm80,2010,blue,S18,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm80,3003,blue,S25,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm80,3003,blue,S25,teleop,hatch,cargo ship,,,,8,side
+2019ohcl,qm80,3003,blue,S25,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm80,4028,blue,S15,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm80,4028,blue,S15,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm80,1518,red,S16,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm80,1518,red,S16,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm80,1518,red,S16,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm80,1518,red,S16,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm80,1518,red,S16,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm80,3591,red,S13,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm80,3591,red,S13,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm80,3591,red,S13,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm80,3591,red,S13,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm80,4119,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm80,4119,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm80,4119,red,S14,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm81,2632,blue,S15,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm81,2632,blue,S15,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm81,2632,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm81,4611,blue,S18,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm81,4611,blue,S18,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm81,4611,blue,S18,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm81,6936,blue,S25,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm81,6936,blue,S25,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm81,6936,blue,S25,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm81,6936,blue,S25,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm81,6936,blue,S25,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm81,6936,blue,S25,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm81,6936,blue,S25,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm81,120,red,S14,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm81,120,red,S14,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm81,120,red,S14,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm81,120,red,S14,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm81,120,red,S14,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm81,120,red,S14,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm81,2783,red,S16,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm82,378,blue,S15,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm82,378,blue,S15,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm82,378,blue,S15,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm82,378,blue,S15,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm82,6027,blue,S18,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm82,6027,blue,S18,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm82,6027,blue,S18,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm82,6027,blue,S18,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm82,6027,blue,S18,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm82,6027,blue,S18,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm82,2603,red,S16,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm82,2603,red,S16,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm83,3484,blue,S19,sandstorm,cargo,rocket,high,b,N,,
+2019ohcl,qm83,3484,blue,S19,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm83,3484,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm83,3484,blue,S19,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm83,3484,blue,S19,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm83,3484,blue,S19,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm83,3484,blue,S19,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm83,1405,red,S24,sandstorm,cargo,cargo ship,,,,1,side
+2019ohcl,qm83,1405,red,S24,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm83,1405,red,S24,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm83,1405,red,S24,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm83,1405,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm83,1405,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm83,3641,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm83,3641,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm83,3641,red,S20,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm83,3641,red,S20,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm83,3641,red,S20,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm83,3641,red,S20,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm84,379,blue,S21,sandstorm,hatch,rocket,mid,f,F,,
+2019ohcl,qm84,379,blue,S21,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm84,379,blue,S21,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm84,1559,blue,S19,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm84,1559,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,rocket,mid,f,N,,
+2019ohcl,qm84,1559,blue,S19,teleop,cargo,rocket,mid,f,F,,
+2019ohcl,qm84,5254,blue,S22,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm84,5254,blue,S22,teleop,cargo,rocket,low,f,F,,
+2019ohcl,qm84,5254,blue,S22,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm84,5254,blue,S22,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm84,2399,red,S20,sandstorm,cargo,cargo ship,,,,2,side
+2019ohcl,qm84,2399,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm84,2399,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm84,2399,red,S20,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm84,3193,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm84,3193,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm84,5667,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm84,5667,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm84,5667,red,S24,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm85,695,blue,S22,sandstorm,hatch,cargo ship,,,,1,side
+2019ohcl,qm85,695,blue,S22,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm85,695,blue,S22,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm85,695,blue,S22,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm85,695,blue,S22,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm85,695,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm85,695,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm85,1014,blue,S21,teleop,hatch,rocket,mid,f,N,,
+2019ohcl,qm85,1014,blue,S21,teleop,hatch,rocket,high,f,N,,
+2019ohcl,qm85,5973,blue,S19,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm85,3266,red,S24,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm85,3266,red,S24,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm85,3266,red,S24,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm85,3266,red,S24,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm85,4119,red,S20,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm85,4119,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm85,4119,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm85,4119,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm85,4119,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm85,4119,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm85,5413,red,S23,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm85,5413,red,S23,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm85,5413,red,S23,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm85,5413,red,S23,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm85,5413,red,S23,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm85,5413,red,S23,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm85,5413,red,S23,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm86,4521,blue,S19,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm86,4521,blue,S19,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm86,4521,blue,S19,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm86,4780,blue,S21,sandstorm,cargo,cargo ship,,,,2,side
+2019ohcl,qm86,4780,blue,S21,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm86,4780,blue,S21,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm86,4780,blue,S21,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm86,4780,blue,S21,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,high,b,N,,
+2019ohcl,qm86,5030,blue,S22,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm86,3260,red,S20,sandstorm,cargo,cargo ship,,,,6,side
+2019ohcl,qm86,3260,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm86,3260,red,S20,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm86,3260,red,S20,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm86,3260,red,S20,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm86,3260,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm86,3260,red,S20,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm86,3591,red,S24,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm86,3591,red,S24,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm86,3591,red,S24,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm86,5053,red,S23,sandstorm,cargo,cargo ship,,,,7,side
+2019ohcl,qm86,5053,red,S23,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm86,5053,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm86,5053,red,S23,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm86,5053,red,S23,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm86,5053,red,S23,teleop,cargo,rocket,high,b,N,,
+2019ohcl,qm86,5053,red,S23,teleop,cargo,rocket,high,b,F,,
+2019ohcl,qm87,578,blue,S21,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm87,3003,blue,S19,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm87,3003,blue,S19,teleop,hatch,cargo ship,,,,6,side
+2019ohcl,qm87,3003,blue,S19,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm87,4145,blue,S22,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm87,1507,red,S20,sandstorm,hatch,cargo ship,,,,6,side
+2019ohcl,qm87,1507,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm87,1507,red,S20,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm87,1507,red,S20,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm87,1507,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm87,1507,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm87,1507,red,S20,teleop,cargo,rocket,low,f,N,,
+2019ohcl,qm87,7885,red,S23,sandstorm,hatch,cargo ship,,,,8,side
+2019ohcl,qm87,7885,red,S23,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm87,7885,red,S23,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm87,7885,red,S23,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm87,7885,red,S23,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm87,7885,red,S23,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm88,48,blue,S19,sandstorm,cargo,cargo ship,,,,2,side
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm88,48,blue,S19,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm88,3157,blue,S21,sandstorm,hatch,cargo ship,,,,1,side
+2019ohcl,qm88,3157,blue,S21,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm88,3157,blue,S21,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm88,3157,blue,S21,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm88,3157,blue,S21,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm88,3157,blue,S21,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm88,451,red,S23,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm88,451,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm88,2252,red,S20,sandstorm,hatch,rocket,low,b,F,,
+2019ohcl,qm88,2252,red,S20,teleop,cargo,cargo ship,,,,8,side
+2019ohcl,qm88,2252,red,S20,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm88,2252,red,S20,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm88,2252,red,S20,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm88,6355,red,S24,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm88,6355,red,S24,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm88,6355,red,S24,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm88,6355,red,S24,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm88,6355,red,S24,teleop,cargo,cargo ship,,,,7,side
+2019ohcl,qm89,1518,blue,S19,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm89,1518,blue,S19,teleop,cargo,rocket,low,b,N,,
+2019ohcl,qm89,1518,blue,S19,teleop,cargo,rocket,low,b,F,,
+2019ohcl,qm89,1518,blue,S19,teleop,cargo,rocket,mid,b,N,,
+2019ohcl,qm89,1518,blue,S19,teleop,cargo,rocket,mid,b,F,,
+2019ohcl,qm89,4028,blue,S22,sandstorm,hatch,rocket,low,b,N,,
+2019ohcl,qm89,4028,blue,S22,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm89,4028,blue,S22,teleop,hatch,rocket,mid,b,N,,
+2019ohcl,qm89,4028,blue,S22,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm89,4028,blue,S22,teleop,hatch,rocket,high,b,F,,
+2019ohcl,qm89,6964,blue,S21,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm89,6964,blue,S21,teleop,cargo,cargo ship,,,,2,side
+2019ohcl,qm89,6964,blue,S21,teleop,cargo,cargo ship,,,,3,side
+2019ohcl,qm89,6964,blue,S21,teleop,cargo,cargo ship,,,,5,front
+2019ohcl,qm89,6964,blue,S21,teleop,hatch,cargo ship,,,,4,front
+2019ohcl,qm89,6964,blue,S21,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm89,1590,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm89,1590,red,S23,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm89,6181,red,S20,teleop,hatch,rocket,low,f,N,,
+2019ohcl,qm89,6181,red,S20,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm89,6181,red,S20,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm90,2010,blue,S19,teleop,hatch,rocket,low,b,F,,
+2019ohcl,qm90,5418,blue,S21,teleop,hatch,cargo ship,,,,3,side
+2019ohcl,qm90,5418,blue,S21,teleop,hatch,rocket,mid,f,F,,
+2019ohcl,qm90,5418,blue,S21,teleop,hatch,rocket,high,f,F,,
+2019ohcl,qm90,7055,blue,S22,sandstorm,hatch,cargo ship,,,,4,front
+2019ohcl,qm90,7055,blue,S22,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm90,1126,red,S24,teleop,hatch,cargo ship,,,,1,side
+2019ohcl,qm90,1126,red,S24,teleop,hatch,cargo ship,,,,2,side
+2019ohcl,qm90,1126,red,S24,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm90,1126,red,S24,teleop,hatch,rocket,low,f,F,,
+2019ohcl,qm90,2340,red,S23,teleop,hatch,cargo ship,,,,5,front
+2019ohcl,qm90,2340,red,S23,teleop,hatch,rocket,low,b,N,,
+2019ohcl,qm90,2340,red,S23,teleop,hatch,rocket,mid,b,F,,
+2019ohcl,qm90,3138,red,S20,sandstorm,cargo,cargo ship,,,,3,side
+2019ohcl,qm90,3138,red,S20,teleop,cargo,cargo ship,,,,1,side
+2019ohcl,qm90,3138,red,S20,teleop,cargo,cargo ship,,,,4,front
+2019ohcl,qm90,3138,red,S20,teleop,cargo,cargo ship,,,,6,side
+2019ohcl,qm90,3138,red,S20,teleop,cargo,cargo ship,,,,8,side

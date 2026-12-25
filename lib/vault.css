@@ -1,0 +1,117 @@
+/* Chart colours and chrome. Charts never hard-code a colour: they use these names,
+   so light mode, dark mode and your own team colours all come from this one file.
+
+   Red and blue mean ALLIANCES and nothing else.
+   s1-s6  separate series, always taken in this order (checked for colour-blind safety)
+   q1-q9  low to high, one hue            o1-o9  a second low-to-high ramp
+   d1-d9  below / at / above a midpoint   good, warn, bad  status, always with a word or icon */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#eef0f2, #0d1013);
+  --surface: light-dark(#ffffff, #15191d);
+  --ink: light-dark(#14181c, #edf0f2);
+  --ink-2: light-dark(#57616a, #9ba5ad);
+  --grid: light-dark(#e6e9ec, #272d33);
+  --axis: light-dark(#bcc4ca, #434c54);
+  --muted: light-dark(#b9c1c7, #4e5861);
+  --faint: light-dark(#eef1f3, #20262b);
+
+  --red: light-dark(#e2152b, #da3838);
+  --blue: light-dark(#0359d8, #1a70e0);
+  --red-soft: light-dark(#fbdcdf, #42191c);
+  --blue-soft: light-dark(#d8e5fa, #122a4a);
+
+  --s1: light-dark(#009892, #16b6a6);
+  --s2: light-dark(#ed6d13, #f66b04);
+  --s3: light-dark(#6c3ca6, #a184f3);
+  --s4: light-dark(#e2ae2d, #b79944);
+  --s5: light-dark(#f05fa7, #d756a2);
+  --s6: light-dark(#33862b, #4da90e);
+
+  --q1: light-dark(#e1f5f2, #142b28);  --o1: light-dark(#ffece2, #342117);
+  --q2: light-dark(#c3e9e2, #173e39);  --o2: light-dark(#fcd7c3, #4d2e1c);
+  --q3: light-dark(#a0d9d0, #17544d);  --o3: light-dark(#f8be9e, #6a3b1f);
+  --q4: light-dark(#78c7bb, #156a61);  --o4: light-dark(#f1a071, #884922);
+  --q5: light-dark(#4ab2a5, #178378);  --o5: light-dark(#e77f3e, #aa5823);
+  --q6: light-dark(#1c9a8d, #1f9c8f);  --o6: light-dark(#cf630d, #cd6722);
+  --q7: light-dark(#008075, #2ab5a6);  --o7: light-dark(#ac5107, #eb7c33);
+  --q8: light-dark(#00655c, #4ecfc0);  --o8: light-dark(#893e01, #f79f6c);
+  --q9: light-dark(#004942, #8de8db);  --o9: light-dark(#632d08, #fbc8ac);
+
+  --d1: light-dark(#904000, #fca676);
+  --d2: light-dark(#c85d00, #e8721c);
+  --d3: light-dark(#e88e59, #a85419);
+  --d4: light-dark(#f8c4a8, #69391c);
+  --d5: light-dark(#e9ecee, #2c3339);
+  --d6: light-dark(#a5ded5, #18524b);
+  --d7: light-dark(#5fbaae, #177f74);
+  --d8: light-dark(#089487, #1fafa0);
+  --d9: light-dark(#056960, #5dd5c6);
+
+  --good: light-dark(#0a8f1e, #0aac23);
+  --warn: #fbb315;
+  --bad: #dc3c3d;
+
+  /* text that sits on top of a filled mark */
+  --on-dark: #ffffff;
+  --on-light: #14181c;
+  --on-lo: light-dark(#14181c, #ffffff);
+  --on-hi: light-dark(#ffffff, #0d1013);
+}
+[data-theme='light'] { color-scheme: light; }
+[data-theme='dark'] { color-scheme: dark; }
+
+.vc { font: 12px/1.35 system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink); position: relative; }
+.vc svg { display: block; max-width: 100%; }
+.vc svg text { font-family: inherit; font-size: 11px; fill: var(--ink); }
+.vc .axis text { fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.vc .axis.names text { fill: var(--ink); }
+.vc .axis .tick line { stroke: var(--grid); }
+.vc .axis .domain { stroke: var(--axis); }
+.vc text.axis-label { fill: var(--ink-2); }
+.vc text.soft { fill: var(--ink-2); }
+.vc text.strong { font-weight: 650; }
+.vc text.halo { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.vc .ref { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+.vc .hit { outline: none; }
+.vc .hit.on { filter: brightness(1.12) saturate(1.1); }
+.vc .hit:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+.vc-head { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; color: var(--ink-2); }
+.vc-head:not(:empty) { margin-bottom: 8px; }
+.vc-legend { display: flex; flex-wrap: wrap; gap: 3px 14px; align-items: center; }
+.vc-legend b { font-weight: 600; color: var(--ink-2); }
+.vc-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.vc-legend i { flex: none; width: 11px; height: 11px; border-radius: 2px; background: var(--k); }
+.vc-legend i.dot { border-radius: 50%; }
+.vc-legend i.ring { border-radius: 50%; background: none; border: 2px solid var(--k); }
+.vc-legend i.line { height: 3px; width: 16px; border-radius: 2px; }
+.vc-legend i.dash { height: 0; width: 18px; border-radius: 0; background: none; border-top: 2px dashed var(--k); }
+.vc-ramp { display: inline-flex; align-items: center; gap: 7px; font-variant-numeric: tabular-nums; }
+.vc-ramp div { display: flex; gap: 1px; }
+.vc-ramp div i { width: 17px; height: 10px; background: var(--k); }
+
+.vc-control { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-2); }
+.vc-control select, .vc-button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 4px; padding: 4px 8px; min-height: 26px; }
+.vc-control input[type='range'] { width: 116px; accent-color: var(--ink-2); }
+.vc-control output { min-width: 2.6em; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.vc-button { cursor: pointer; font-weight: 600; }
+.vc-button:hover, .vc-control select:hover { border-color: var(--ink-2); }
+.vc-button:focus-visible, .vc-control select:focus-visible, .vc-control input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+.vc-tip { position: fixed; z-index: 1000; pointer-events: none; max-width: 280px; padding: 7px 10px 8px; border-radius: 5px;
+  font: 12px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--axis); box-shadow: 0 4px 16px rgb(0 0 0 / .16); opacity: 0; transition: opacity .08s; }
+.vc-tip.on { opacity: 1; }
+.vc-tip strong { display: block; font-weight: 650; margin-bottom: 1px; }
+.vc-tip div { display: flex; gap: 14px; justify-content: space-between; align-items: center; }
+.vc-tip div span { color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; }
+.vc-tip div span i { width: 11px; height: 3px; border-radius: 2px; background: var(--k); }
+.vc-tip div b { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+
+/* small HTML pieces some charts use instead of SVG: tables, tiles, cards */
+.vc table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.vc th { text-align: right; font-weight: 600; color: var(--ink-2); padding: 5px 8px; border-bottom: 1px solid var(--axis); }
+.vc td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); }
+.vc th:first-child, .vc td:first-child { text-align: left; }
+@media (prefers-reduced-motion: reduce) { .vc-tip { transition: none; } }

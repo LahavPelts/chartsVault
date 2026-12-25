@@ -1,0 +1,185 @@
+event,name,country,state,district,type,week,start,teams,matches,score_mean,score_median,score_max,epa_max,epa_top8,epa_top24,epa_mean,epa_sd
+2023arli,Arkansas Regional,USA,AR,,regional,1,2023-03-01,29,73,84.6,82,144,50.87,31.74,17.14,26.38,10.59
+2023bcvi,Canadian Pacific Regional,Canada,BC,,regional,1,2023-02-28,35,85,69.2,68,175,52.09,26.48,16.03,21.3,10.62
+2023caph,Hueneme Port Regional,USA,CA,,regional,1,2023-03-02,44,98,83,79,167,64.85,37,21.94,25.01,13.12
+2023flwp,South Florida Regional,USA,FL,,regional,1,2023-03-01,34,83,71.6,67,164,54.95,31.66,13.27,21.33,13.52
+2023gaalb,PCH District Albany Event,USA,GA,pch,district,1,2023-03-02,27,57,54,52,114,40.69,19.06,9.94,17.63,7.86
+2023inmis,FIN District Mishawaka Event,USA,IN,fin,district,1,2023-03-03,33,82,78,81,134,47.8,33.39,17.14,25.12,11.36
+2023isde1,ISR District Event #1,Israel,,isr,district,1,2023-02-26,25,65,76.9,77,151,57.4,25,12.28,24.09,11.62
+2023isde2,ISR District Event #2,Israel,,isr,district,1,2023-03-01,29,73,76.3,75,313,42.29,29.95,12.03,22.59,9.76
+2023mabri,NE District SE Mass Event,USA,MA,ne,district,1,2023-03-03,30,77,81.5,82,149,51.33,35.05,16.25,25.8,11.33
+2023miesc,FIM District Escanaba Event presented by Highline Fast,USA,MI,fim,district,1,2023-03-02,38,92,67.4,65,141,48.61,30.36,16.4,21.73,8.89
+2023mifor,FIM District Calvin University Event presented by Amway,USA,MI,fim,district,1,2023-03-02,40,95,75,74,150,49.78,33.6,20.9,24.54,9.92
+2023mijac,FIM District Jackson Event presented by Consumers Energy Foundation,USA,MI,fim,district,1,2023-03-02,38,91,76.9,79,134,49.29,32.1,21.38,25.04,9.43
+2023miket,FIM District Kettering University Event #1 presented by Ford,USA,MI,fim,district,1,2023-03-02,39,93,71.8,70,155,50.23,30.58,17.06,21.98,11.26
+2023mimil,FIM District Milford Event presented by GM Proving Grounds,USA,MI,fim,district,1,2023-03-02,38,91,75.1,71,148,54.84,33.06,18.23,23.43,12.02
+2023mndu,Lake Superior Regional,USA,MN,,regional,1,2023-03-01,60,105,77,75,140,40,33.49,25.82,23.49,8.46
+2023mndu2,Northern Lights Regional,USA,MN,,regional,1,2023-03-01,59,104,78.7,76,146,53.25,38.97,24.96,24.14,11.05
+2023mxmo,Regional Monterrey,Mexico,,,regional,1,2023-03-01,40,82,62.3,59,147,44.45,24.91,16.09,18.53,8
+2023ncash,FNC District UNC Asheville Event,USA,NC,fnc,district,1,2023-03-03,29,74,69.9,70,132,41.48,28.34,11.53,21.56,9.88
+2023nhgrs,NE District Granite State Event,USA,NH,ne,district,1,2023-03-02,39,67,74.4,72,146,51.64,32.5,19.76,23.51,9.68
+2023onbar,ONT District Georgian Event,Canada,ON,ont,district,1,2023-03-03,28,71,82.6,86,150,54.29,34.38,15.06,26.55,11.97
+2023onnew,ONT District Newmarket Complex Event,Canada,ON,ont,district,1,2023-03-03,34,83,70.5,64,159,73.02,31.83,14.66,22.43,13.48
+2023orore,PNW District Clackamas Academy Event,USA,OR,pnw,district,1,2023-03-02,34,84,73.6,72,126,46.11,30.73,17.5,22.92,9.83
+2023pahat,FMA District Hatboro-Horsham Event,USA,PA,fma,district,1,2023-03-03,34,84,88.7,87,163,54.89,42.54,16.48,27.68,13.4
+2023txdal,FIT District Dallas Event,USA,TX,fit,district,1,2023-03-03,31,77,73.1,71,149,59.17,29.76,15.87,23.29,12.48
+2023txwac,FIT District Waco Event,USA,TX,fit,district,1,2023-03-02,41,98,67.8,66,150,49.19,33.62,15.55,21.4,11.44
+2023utwv,Utah Regional,USA,UT,,regional,1,2023-03-01,44,104,70.5,69,151,55.86,31.38,19.9,23.22,8.82
+2023vabla,CHS District Blacksburg VA Event,USA,VA,chs,district,1,2023-03-03,34,83,77.2,76,174,56.52,30.68,18.58,23.92,10.19
+2023wasno,PNW District Glacier Peak Event,USA,WA,pnw,district,1,2023-03-03,34,83,77.4,80,183,62.42,35.14,17.26,24.73,12.41
+2023ausc,Southern Cross Regional,Australia,,,regional,2,2023-03-10,37,83,72.8,69,151,58.42,25.66,17.71,22.34,10.48
+2023cafr,Central Valley Regional,USA,CA,,regional,2,2023-03-09,38,91,86.2,82,165,69.05,37.44,20.76,26.85,13.07
+2023caoc,Orange County Regional,USA,CA,,regional,2,2023-03-09,47,95,81.3,77,186,55.11,37.24,20.55,23.6,11.98
+2023cave,Ventura County Regional,USA,CA,,regional,2,2023-03-09,46,84,82.6,82,160,60.1,31.05,23.95,25.29,10.83
+2023ctwat,NE District Waterbury Event,USA,CT,ne,district,2,2023-03-10,38,91,69.2,66,139,54.17,31.23,17.48,22.15,11.67
+2023gadal,PCH District Dalton Event,USA,GA,pch,district,2,2023-03-09,25,65,51.7,49,121,57.93,17.72,7.75,17.13,10.48
+2023ilch,Midwest Regional,USA,IL,,regional,2,2023-03-08,46,100,85.5,87,150,58.21,37.19,25.37,27.24,12.52
+2023inpri,FIN District Princeton Event presented by Toyota,USA,IN,fin,district,2,2023-03-10,28,71,84.8,88,147,45.24,35.74,17.16,28.3,10.63
+2023isde3,ISR District Event #3,Israel,,isr,district,2,2023-03-12,30,76,104.9,109,179,63.66,40.26,19.16,31.9,12.87
+2023mdbet,CHS District Bethesda MD Event,USA,MD,chs,district,2,2023-03-10,36,87,69.5,69,147,52.62,30.14,16.55,21.96,10.34
+2023midtr,FIM District Wayne State University Event presented by Magna,USA,MI,fim,district,2,2023-03-10,39,94,63.7,62,135,47.36,30.24,13.91,18.96,10.96
+2023mike2,FIM District Kettering University Event #2 presented by Ford,USA,MI,fim,district,2,2023-03-09,39,94,74,74,152,49.26,33.13,16.94,22.77,11.09
+2023milan,FIM District Lansing Event,USA,MI,fim,district,2,2023-03-09,36,87,74.8,73,131,48.21,31.93,17.96,23.55,10.35
+2023misjo,FIM District St. Joseph Event presented by Whirlpool Corporation,USA,MI,fim,district,2,2023-03-09,39,94,73.9,74,136,47.76,34.64,18.83,23.44,10.48
+2023mosl,St. Louis Regional,USA,MO,,regional,2,2023-03-08,43,95,79.7,79,153,54.44,35.37,21.56,24.92,12.39
+2023ncjoh,FNC District Johnston County Event,USA,NC,fnc,district,2,2023-03-10,30,75,50.8,50,120,24.88,19.29,10.83,15.8,5.7
+2023ndgf,Great Northern Regional,USA,ND,,regional,2,2023-03-08,53,104,84.1,84,157,51.03,39.66,26.56,26.45,10.89
+2023njfla,FMA District Mount Olive Event,USA,NJ,fma,district,2,2023-03-10,37,89,74.1,72,144,46.09,30.48,19.92,23.14,9.42
+2023okok,Oklahoma Regional,USA,OK,,regional,2,2023-03-08,34,78,70.7,70,141,55.27,27.32,16.05,22.2,10.28
+2023orwil,PNW District Wilsonville Event,USA,OR,pnw,district,2,2023-03-09,28,71,81.4,77,226,55.54,26.64,14.51,24.43,11.93
+2023rinsc,NE District Rhode Island Event,USA,RI,ne,district,2,2023-03-10,30,75,90,91,170,58.19,37.83,16.37,28.08,12.56
+2023scand,PCH District Anderson Event presented by Magna,USA,SC,pch,district,2,2023-03-10,27,69,62.9,64,141,43.47,26.58,9.87,20.2,10.11
+2023txbel,FIT District Belton Event,USA,TX,fit,district,2,2023-03-09,38,91,56.6,54,119,39.41,22.85,14.1,18.14,7.9
+2023txcha,FIT District Channelview Event,USA,TX,fit,district,2,2023-03-10,36,87,64.4,61,151,53.06,28.32,15.34,20.7,10.3
+2023azva,Arizona East Regional,USA,AZ,,regional,3,2023-03-15,37,89,77.2,76,156,55.88,33.72,18.58,24.11,11.83
+2023brbr,Brazil Regional,Brazil,,,regional,3,2023-03-16,42,86,64.7,63,126,38.05,24.97,16.76,19.44,7.15
+2023cala,Los Angeles Regional,USA,CA,,regional,3,2023-03-16,44,90,86.7,90,163,50.06,40.32,21.79,25.8,11.29
+2023casf,San Francisco Regional,USA,CA,,regional,3,2023-03-16,42,85,90.2,89,193,57.39,42.96,22.8,27.87,12.11
+2023flor,Orlando Regional,USA,FL,,regional,3,2023-03-15,54,107,79.8,77,162,56.09,35.1,23.46,24.2,11.12
+2023gagwi,PCH District Gwinnett Event,USA,GA,pch,district,3,2023-03-17,27,69,67,65,135,43.7,26.57,10.79,20.74,11.5
+2023ilpe,Central Illinois Regional,USA,IL,,regional,3,2023-03-15,32,79,99.2,99,167,58.93,39.09,23.61,31.29,11.43
+2023isde4,ISR District Event #4,Israel,,isr,district,3,2023-03-15,32,80,98.8,100,169,46.28,39.55,22.68,29.99,9.51
+2023ksla,Heartland Regional,USA,KS,,regional,3,2023-03-15,36,87,77.2,78,158,59.45,31.37,18.27,24.45,11.29
+2023marea,NE District North Shore Event,USA,MA,ne,district,3,2023-03-17,40,96,89.2,87,158,57.48,40.34,20.19,27.21,12.48
+2023mawne,NE District Western NE Event,USA,MA,ne,district,3,2023-03-16,36,87,84,84,168,66.13,32.91,18.58,26.08,12.97
+2023mibel,FIM District Belleville Event presented by Belleville Yacht Club,USA,MI,fim,district,3,2023-03-16,40,96,86,85,152,57.09,37.4,20.52,27.16,11.85
+2023midet,FIM District Detroit Event presented by DTE,USA,MI,fim,district,3,2023-03-16,39,93,72.2,68,156,63.45,29.33,16.14,21.61,11.79
+2023mimus,FIM District Muskegon Event presented by RENK,USA,MI,fim,district,3,2023-03-16,38,91,82.1,78,162,67.97,39.59,19.62,26.31,13.87
+2023mista,FIM District Standish-Sterling Event,USA,MI,fim,district,3,2023-03-16,39,93,84.8,87,149,57.99,41.36,20.67,26.55,13.61
+2023mitvc,"FIM District Traverse City Event presented by ""Cone Drive by Timken""",USA,MI,fim,district,3,2023-03-16,38,92,84.6,85,144,47.9,35.5,21.35,26.45,9.93
+2023mslr,Magnolia Regional,USA,MS,,regional,3,2023-03-15,29,79,73.9,77,130,51.38,29.25,12.03,23.54,11.85
+2023mxpu,Regional Puebla,Mexico,,,regional,3,2023-03-15,33,81,65.1,65,118,39.93,23.77,14.63,19.54,7.89
+2023ncmec,FNC District Mecklenburg County Event,USA,NC,fnc,district,3,2023-03-17,27,69,69.8,67,131,46.15,25.9,11.7,21.03,10.26
+2023ncwak,FNC District Wake County Event,USA,NC,fnc,district,3,2023-03-17,27,69,81.2,80,161,54.07,29.66,12.85,24.88,12.64
+2023njrob,FMA District Robbinsville Event,USA,NJ,fma,district,3,2023-03-17,31,77,77.5,76,143,49.6,34.42,15.83,24.29,11.54
+2023nyli,FIRST Long Island Regional #1,USA,NY,,regional,3,2023-03-19,45,91,87.4,87,161,58.63,37.09,22.56,26.35,12.15
+2023nyro,Finger Lakes Regional,USA,NY,,regional,3,2023-03-15,55,98,86.2,84,156,48.6,39.3,27.23,26.25,10.1
+2023ohmv,Miami Valley Regional,USA,OH,,regional,3,2023-03-15,50,99,93.1,95,192,54.77,42.5,27.54,29.16,11.28
+2023onlon,ONT District Western University Engineering Event,Canada,ON,ont,district,3,2023-03-17,33,82,92.5,96,148,63.07,39.55,17.58,28.94,14.23
+2023ontor,ONT District Humber College Event,Canada,ON,ont,district,3,2023-03-17,28,71,78.6,80,145,47.82,26.26,14.96,24.13,9.41
+2023paphi,FMA District Springside Chestnut Hill Academy Event,USA,PA,fma,district,3,2023-03-17,31,77,90.4,88,173,58.08,33.35,18.17,27.93,12.54
+2023txfor,FIT District Fort Worth Event,USA,TX,fit,district,3,2023-03-16,34,84,90.9,93,176,68.87,33.36,19.82,28.06,14.28
+2023txsan,FIT District San Antonio Event,USA,TX,fit,district,3,2023-03-16,43,101,87.3,86,191,61.56,37.3,21.38,27.07,12.44
+2023vaale,CHS District Alexandria VA Event,USA,VA,chs,district,3,2023-03-17,40,95,77.4,75,165,54.38,30.39,19.86,23.72,9.71
+2023vapor,CHS District Portsmouth VA Event,USA,VA,chs,district,3,2023-03-17,29,73,73.5,71,191,62.02,32.14,12.05,22.97,13.29
+2023wabon,PNW District Bonney Lake Event,USA,WA,pnw,district,3,2023-03-17,31,78,76.3,78,145,56.12,25.9,15.15,23.5,12.36
+2023wayak,PNW District SunDome Event,USA,WA,pnw,district,3,2023-03-16,27,69,98.4,98,174,67.96,39.82,16.06,30.89,13.39
+2023azgl,Arizona West Regional,USA,AZ,,regional,4,2023-03-22,42,92,83,83,148,57.07,33.52,21.91,25.84,9.85
+2023cada,Sacramento Regional,USA,CA,,regional,4,2023-03-23,46,92,90.1,86,202,74.44,35.48,25.44,27.27,12.88
+2023casd,San Diego Regional presented by Qualcomm,USA,CA,,regional,4,2023-03-23,50,90,98.8,100,173,57.77,44.17,27.82,29.26,12.36
+2023code,Colorado Regional,USA,CO,,regional,4,2023-03-22,43,101,89.9,94,171,66.44,40,21.38,27.59,14.46
+2023flta,Tallahassee Regional,USA,FL,,regional,4,2023-03-23,38,91,81.4,81,141,56.59,32.66,17.78,24.82,11.89
+2023gacar,PCH District Carrollton Event,USA,GA,pch,district,4,2023-03-23,28,71,77.8,75,160,58.15,26.15,16,24.36,9.8
+2023hiho,Hawaii Regional,USA,HI,,regional,4,2023-03-22,37,89,95.4,95,173,62.2,40.29,22.95,29.77,13.16
+2023iacf,Iowa Regional,USA,IA,,regional,4,2023-03-22,56,109,93.3,93,164,51.8,41.46,31.28,28.96,10.32
+2023inwla,FIN District Tippecanoe Event,USA,IN,fin,district,4,2023-03-24,32,79,105.7,112,169,56.81,42.39,25.14,32.69,11.41
+2023iscmp,FIRST Israel District Championship,Israel,,isr,district_cmp,4,2023-03-20,45,98,124.5,126,190,68.61,48.8,39.35,39.15,10.88
+2023mabos,NE District Greater Boston Event,USA,MA,ne,district,4,2023-03-24,39,93,103.3,103,158,59.68,42.46,27.32,32.36,11.42
+2023mdtim,CHS District Timonium MD Event,USA,MD,chs,district,4,2023-03-24,36,87,88,89,140,58.16,34.84,23.7,27.54,10.22
+2023mila2,FIM District Lakeview Event #2,USA,MI,fim,district,4,2023-03-25,40,95,86.4,85,171,61.92,36.44,21.76,27.67,12.68
+2023milak,FIM District Lakeview Event #1 presented by Parker-Hannifin,USA,MI,fim,district,4,2023-03-23,39,94,88.2,90,144,48.61,39.15,23.1,27.81,10.53
+2023milsu,FIM District LSSU Event,USA,MI,fim,district,4,2023-03-23,40,96,88.8,91,159,58.76,35.35,23.39,27.4,9.93
+2023mimid,FIM District Midland Event presented by Dow,USA,MI,fim,district,4,2023-03-23,39,94,83.6,85,174,55.81,36.64,21.35,25.44,11.76
+2023mitry,FIM District Troy Event #1 presented by Aptiv,USA,MI,fim,district,4,2023-03-24,42,99,89.4,90,167,62.97,42.19,19.73,27.34,13.87
+2023miwmi,FIM District West Michigan Event,USA,MI,fim,district,4,2023-03-23,39,94,101.5,105,156,61.02,45.19,26.07,31.61,13.51
+2023mnmi2,Minnesota North Star Regional at La Crosse,USA,WI,,regional,4,2023-03-23,39,101,105.1,106,164,55.96,49.26,27.52,33.42,11.86
+2023mose,Central Missouri Regional,USA,MO,,regional,4,2023-03-22,27,75,101.7,102,188,60.04,39.52,16.99,31.01,13.66
+2023mxto,Regional Laguna,Mexico,,,regional,4,2023-03-22,41,91,65.9,64,139,53.44,27.87,16.67,19.84,9.87
+2023ncpem,FNC District UNC Pembroke Event,USA,NC,fnc,district,4,2023-03-24,32,80,68.5,68,130,44.76,25.42,17.28,20.94,7.96
+2023nhdur,NE District UNH Event,USA,NH,ne,district,4,2023-03-24,41,97,95.4,94,167,67.05,39.67,26.85,30.22,11.63
+2023njtab,FMA District Seneca Event,USA,NJ,fma,district,4,2023-03-24,31,77,90.3,91,150,58.66,36.2,17.12,27.47,12.29
+2023njwas,FMA District Warren Hills Event,USA,NJ,fma,district,4,2023-03-24,31,78,86.3,85,156,51.09,32.68,18.07,27.24,11.18
+2023nyli2,FIRST Long Island Regional #2,USA,NY,,regional,4,2023-03-23,47,94,87.8,86,162,58.38,40.07,23.77,26.98,12.6
+2023onnob,ONT District North Bay Event,Canada,ON,ont,district,4,2023-03-24,28,71,78.4,76,134,49.86,29.98,15.3,25.04,11.35
+2023onwat,ONT District University of Waterloo Event,Canada,ON,ont,district,4,2023-03-23,30,75,93.7,98,173,66.81,43.57,16.45,29.52,15.62
+2023orsal,PNW District Oregon State Fairgrounds Event,USA,OR,pnw,district,4,2023-03-23,31,78,106.3,108,171,57.28,42.39,22.5,32.27,11.16
+2023schar,PCH District Hartsville Event presented by South Carolina Department of Education,USA,SC,pch,district,4,2023-03-23,27,74,80.4,78,147,49.94,31.84,12.82,25.7,10.85
+2023tuis,Istanbul Regional,Turkiye,,,regional,4,2023-03-24,48,88,56,53,145,44.84,21.56,15.04,16.09,6.83
+2023txhou,FIT District Houston Event,USA,TX,fit,district,4,2023-03-23,33,81,85.6,89,169,62.73,41.78,14.66,26.21,14.57
+2023vagle,CHS District Glen Allen VA Event,USA,VA,chs,district,4,2023-03-24,39,93,95.2,96,179,54.16,40.54,20.78,28.14,12.62
+2023wasam,PNW District Sammamish Event,USA,WA,pnw,district,4,2023-03-24,32,79,97,96,174,71.77,38.45,24.12,31.14,12.48
+2023wimi,Wisconsin Regional,USA,WI,,regional,4,2023-03-22,47,109,100.7,104,156,57.88,42.72,31.52,32.13,10.13
+2023caav,Aerospace Valley Regional,USA,CA,,regional,5,2023-03-29,36,87,105.6,108,185,65.21,46.77,21.32,31.84,15.4
+2023camb,Monterey Bay Regional,USA,CA,,regional,5,2023-03-29,36,81,113.3,116,205,77.44,49.11,23.65,33.53,16.56
+2023cthar,NE District Hartford Event,USA,CT,ne,district,5,2023-03-31,40,95,94.2,94,172,65.83,38.07,24.21,28.47,13.59
+2023gamac,PCH District Macon Event,USA,GA,pch,district,5,2023-03-30,29,73,81.2,77,149,51.12,31.95,13.95,24.6,12.49
+2023idbo,Idaho Regional,USA,ID,,regional,5,2023-03-29,48,104,92.6,92,175,70.09,37.73,25.45,28.35,12.6
+2023ingre,FIN District Greenwood Event,USA,IN,fin,district,5,2023-03-30,28,71,108.3,114,152,53,42.21,21.55,34.65,10.51
+2023lake,Bayou Regional,USA,LA,,regional,5,2023-03-29,39,94,98.7,104,169,64.79,44.57,24.78,30.06,13.77
+2023mawor,NE District WPI Event,USA,MA,ne,district,5,2023-03-31,40,95,94.9,94,175,60.37,40.21,22.46,29.21,12.77
+2023miken,FIM District Kentwood Event presented by Dematic,USA,MI,fim,district,5,2023-03-30,39,94,93.3,95,171,63.63,35.74,23,29.18,12.9
+2023miliv,FIM District Livonia Event presented by Aisin,USA,MI,fim,district,5,2023-03-30,40,96,83.4,83,154,54.86,36.38,16.79,25.07,12.8
+2023mimcc,FIM District Macomb Community College Event presented by DTE,USA,MI,fim,district,5,2023-03-30,40,95,92.7,97,157,59.86,44.02,21.68,28.5,13.74
+2023misal,FIM District Saline Event,USA,MI,fim,district,5,2023-03-30,36,88,87.1,86,153,54.15,30.62,22.6,27.18,10.88
+2023mitr2,FIM District Troy Event #2 presented by Magna,USA,MI,fim,district,5,2023-03-30,38,92,98,100,167,66.38,45.57,19.3,29.33,15.68
+2023mnmi,"Minnesota 10,000 Lakes Regional presented by Medtronic",USA,MN,,regional,5,2023-03-29,61,107,87,86,173,60.11,41.18,25.07,26.28,11.42
+2023mokc,Greater Kansas City Regional,USA,MO,,regional,5,2023-03-29,36,87,94.8,95,165,66.21,40.06,22.27,29.11,11.92
+2023nccmp,FIRST North Carolina District State Championship,USA,NC,fnc,district_cmp,5,2023-03-31,40,95,110.3,108,172,61.72,46.61,29.84,34.22,10.65
+2023njski,FMA District Montgomery Event,USA,NJ,fma,district,5,2023-03-31,35,86,89.6,88,159,52.47,33.82,20.41,27.14,10.9
+2023nvlv,Las Vegas Regional,USA,NV,,regional,5,2023-03-29,44,103,90.4,89,179,61.47,38.72,23.59,27.64,12.95
+2023nytr,New York Tech Valley Regional,USA,NY,,regional,5,2023-03-29,48,96,100.3,100,170,61.26,42.63,29.3,30.69,10.88
+2023ohcl,Buckeye Regional,USA,OH,,regional,5,2023-03-29,52,103,100.7,102,181,61.6,45.33,30.69,30.66,13.42
+2023onham,ONT District McMaster University,Canada,ON,ont,district,5,2023-03-31,36,87,97.2,94,199,83.23,35.95,22.2,29.66,15.57
+2023onwin,ONT District Windsor Essex Great Lakes Event,Canada,ON,ont,district,5,2023-03-30,28,71,93.9,92,168,64.79,39.57,16.69,29.85,13.69
+2023paben,FMA District Bensalem Event,USA,PA,fma,district,5,2023-03-31,29,73,98.2,99,161,53.83,37,20.49,29.67,13.39
+2023qcmo,Festival de Robotique Regional,Canada,QC,,regional,5,2023-03-29,46,84,80.5,79,136,46.51,33.85,23.38,24.81,8.8
+2023tnkn,Smoky Mountains Regional,USA,TN,,regional,5,2023-03-29,38,79,100.2,104,164,59.26,41.63,25.2,30.87,11.8
+2023tuhc,Halic Regional,Turkiye,,,regional,5,2023-03-31,50,82,63.5,59,168,53.38,22.89,16.75,17.75,9.1
+2023tuis2,Bosphorus Regional,Turkiye,,,regional,5,2023-03-27,45,83,60.6,55,125,41.07,23.97,17.03,18.32,7.73
+2023txama,FIT District Amarillo Event,USA,TX,fit,district,5,2023-03-30,39,93,87.7,87,175,61.14,38.15,21.75,26.98,13.01
+2023txcle,FIT District Space City @ Clear Lake Event,USA,TX,fit,district,5,2023-03-31,34,84,77.9,77,148,61.8,30.53,16.17,22.98,11.28
+2023waahs,PNW District Auburn Event,USA,WA,pnw,district,5,2023-03-31,31,77,89.9,88,178,69.04,35.42,16.82,27.73,14.08
+2023wila,Seven Rivers Regional,USA,WI,,regional,5,2023-03-29,54,105,110.5,111,192,69.62,44.82,36.2,34.06,12.52
+2023alhu,Rocket City Regional,USA,AL,,regional,6,2023-04-05,50,99,104.3,108,175,65.77,47.37,29.84,32.05,13.79
+2023casj,Silicon Valley Regional,USA,CA,,regional,6,2023-04-05,59,104,116.2,115,207,80.34,52.81,33.95,34.33,14.67
+2023chcmp,FIRST Chesapeake District Championship,USA,VA,chs,district_cmp,6,2023-04-05,60,135,127.3,129,191,65.48,55.71,43.8,40.7,11.22
+2023gacmp,Peachtree District Championship,USA,GA,pch,district_cmp,6,2023-04-05,50,115,114.7,117,174,57.2,51.48,37.11,36.72,11.1
+2023incmp,FIRST Indiana State Championship,USA,IN,fin,district_cmp,6,2023-04-06,32,79,136.4,139,182,62.07,51.18,39.33,44.31,9.08
+2023micmp,FIRST in Michigan State Championship presented by DTE Foundation,USA,MI,fim,district_cmp,6,2023-04-08,13,7,161.2,168,191,64.08,51.94,,53.33,8.42
+2023micmp1,FIRST in Michigan State Championship presented by DTE Foundation - DTE ENERGY FOUNDATION Division,USA,MI,fim,district_cmp,6,2023-04-06,40,96,132.5,135,183,63.52,54.51,39.88,43.04,10.24
+2023micmp2,FIRST in Michigan State Championship presented by DTE Foundation - FORD Division,USA,MI,fim,district_cmp,6,2023-04-06,40,96,137.1,140,188,69.61,54.51,41.22,44.05,11.07
+2023micmp3,FIRST in Michigan State Championship presented by DTE Foundation - APTIV Division,USA,MI,fim,district_cmp,6,2023-04-06,40,96,135.4,139,190,65.21,56.18,38.96,43.4,11.9
+2023micmp4,FIRST in Michigan State Championship presented by DTE Foundation - CONSUMERS ENERGY Division,USA,MI,fim,district_cmp,6,2023-04-06,40,96,134.8,138,196,60.77,54.68,43.26,43.47,11.37
+2023mrcmp,FIRST Mid-Atlantic District Championship,USA,PA,fma,district_cmp,6,2023-04-05,60,136,128.8,131,195,65,54.64,42.18,40.96,11.66
+2023necmp,New England FIRST District Championship,USA,MA,ne,district_cmp,6,2023-04-08,6,3,179.8,183,190,68.67,,,59.17,10.74
+2023necmp1,New England FIRST District Championship - MEIR Division,USA,MA,ne,district_cmp,6,2023-04-05,45,105,134.6,134,225,68.62,53.06,41.17,43.05,11.35
+2023necmp2,New England FIRST District Championship - WILSON Division,USA,MA,ne,district_cmp,6,2023-04-05,45,105,137.5,138,195,67.89,57.85,43.37,44.34,11.29
+2023nyny,New York City Regional,USA,NY,,regional,6,2023-04-05,50,101,80.6,83,170,60.28,42.73,22.99,24.2,13.28
+2023oktu,Green Country Regional,USA,OK,,regional,6,2023-04-05,47,95,101,103,175,61.86,44.28,29.2,29.87,13.04
+2023oncmp,FIRST Ontario Provincial Championship,Canada,ON,ont,district_cmp,6,2023-04-08,6,3,148.7,180,192,83.66,,,55.57,21.82
+2023oncmp1,FIRST Ontario Provincial Championship - TECHNOLOGY Division,Canada,ON,ont,district_cmp,6,2023-04-05,40,95,121.9,119,191,84.37,49.52,32.18,37.67,13.95
+2023oncmp2,FIRST Ontario Provincial Championship - SCIENCE Division,Canada,ON,ont,district_cmp,6,2023-04-05,40,95,125.2,130,188,70.52,51.79,30.89,39.68,14.13
+2023paca,Greater Pittsburgh Regional presented by Argo AI,USA,PA,,regional,6,2023-04-05,48,95,112,112,182,67.94,49.42,32.72,35.14,12.94
+2023pncmp,Pacific Northwest FIRST District Championship,USA,WA,pnw,district_cmp,6,2023-04-05,50,115,138.7,142,196,74.46,56.8,46.33,44.97,11.67
+2023txcmp,FIRST In Texas District Championship presented by Phillips 66,USA,TX,fit,district_cmp,6,2023-04-08,6,2,173,181,190,75.65,,,60.58,15.14
+2023txcmp1,FIRST In Texas District Championship presented by Phillips 66 - APOLLO Division,USA,TX,fit,district_cmp,6,2023-04-05,40,95,128,127,199,67.3,51.52,38.46,40.5,11.39
+2023txcmp2,FIRST In Texas District Championship presented by Phillips 66 - MERCURY Division,USA,TX,fit,district_cmp,6,2023-04-05,40,95,126.5,127,193,71.47,52.29,33.02,39.69,14.25
+2023arc,Archimedes Division,USA,TX,,champs_div,8,2023-04-19,77,145,146.5,147,211,83.66,67.78,55.8,47.28,15.75
+2023cmptx,Einstein Field,USA,TX,,einstein,8,2023-04-22,30,15,190.3,200,213,84.16,66.42,57.27,62.05,8.66
+2023cur,Curie Division,USA,TX,,champs_div,8,2023-04-19,78,145,138.3,141,207,76.99,59.89,54.25,44.19,14.95
+2023dal,Daly Division,USA,TX,,champs_div,8,2023-04-19,78,145,146.9,148,210,71.53,65.28,56.87,47.59,13.59
+2023gal,Galileo Division,USA,TX,,champs_div,8,2023-04-19,77,145,151.8,153,226,78.53,65.68,56.49,48.54,14.51
+2023hop,Hopper Division,USA,TX,,champs_div,8,2023-04-19,77,144,137.8,138,218,83.59,66.37,53.69,43.52,16.12
+2023joh,Johnson Division,USA,TX,,champs_div,8,2023-04-19,78,146,143.2,143,222,69.41,61.72,54.16,46.14,13.35
+2023mil,Milstein Division,USA,TX,,champs_div,8,2023-04-19,77,145,146,148,203,71.79,62.89,55.33,47.16,13.48
+2023new,Newton Division,USA,TX,,champs_div,8,2023-04-19,77,145,142.7,147,214,72.21,60.96,53.27,45.37,13.94

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chartsVault: 400 ways to show FRC data</title>
+<meta name="description" content="400 working charts built on real FRC matches and scouting from ten seasons, ready to copy for the next one.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lib/vault.css">
+<link rel="stylesheet" href="site/site.css">
+<script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="chartsVault home">charts<span>Vault</span></a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Charts</a>
+    <a href="season.html">Seasons and rules</a>
+    <a href="data.html">Work with data</a>
+    <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/MAKE-A-CHART.md">Make a chart</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <h1><span id="total">400</span> ways to show FRC data</h1>
+    <p>Every chart is drawn from real matches or real scouting. Find one that answers your question, change one function, and it works for next season.</p>
+  </div>
+  <div class="vault">
+    <aside class="index" aria-label="Filter charts">
+      <label><span class="sr">Search charts</span><input class="search" id="q" type="search" placeholder="Search: climb, heat map, pick list"></label>
+      <fieldset><legend>What do you want to know?</legend><div class="picks" id="families"></div></fieldset>
+      <fieldset><legend>Season</legend><div class="picks" id="seasons"></div></fieldset>
+    </aside>
+    <section>
+      <div class="found"><p id="count" role="status">Loading the charts</p><button class="btn" id="clear" type="button" hidden>Clear filters</button></div>
+      <div id="parts"></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">
+  <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+  <p>Not affiliated with FIRST.</p>
+</div></footer>
+<script type="module" src="site/gallery.js"></script>
+</body>
+</html>

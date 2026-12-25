@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seasons and rules · chartsVault</title>
+<meta name="description" content="The rules, field, data files and charts of each FRC season in the vault.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lib/vault.css">
+<link rel="stylesheet" href="site/site.css">
+<script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="chartsVault home">charts<span>Vault</span></a>
+  <nav aria-label="Main">
+    <a href="index.html">Charts</a>
+    <a href="season.html" aria-current="page">Seasons and rules</a>
+    <a href="data.html">Work with data</a>
+    <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/MAKE-A-CHART.md">Make a chart</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</div></header>
+<main class="wrap" id="page"></main>
+<footer><div class="wrap">
+  <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+  <p>Not affiliated with FIRST.</p>
+</div></footer>
+<script type="module" src="site/season-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,759 @@
+{
+ "year": 2016,
+ "game": "FIRST STRONGHOLD",
+ "tagline": "Robots drove over castle defenses, threw boulders into the opposing tower and finished by climbing it.",
+ "pieces": [
+  {
+   "key": "boulder",
+   "label": "Boulder",
+   "plural": "Boulders"
+  },
+  {
+   "key": "defense",
+   "label": "Defense crossing",
+   "plural": "Defense crossings"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 20,
+  "totalSec": 150,
+  "note": "The endgame is the last 20 s of the 135 s teleop, not extra time: robots may extend above the normal height limit in the opposing courtyard and contact protection near the tower begins."
+ },
+ "scoring": [
+  {
+   "key": "auto_reach",
+   "phase": "auto",
+   "action": "Reach a defense",
+   "points": 2,
+   "unit": "per robot",
+   "note": "Only one reach or one crossing counts per robot in auto; a crossing replaces the reach."
+  },
+  {
+   "key": "auto_cross",
+   "phase": "auto",
+   "action": "Cross a defense",
+   "points": 10,
+   "unit": "per robot",
+   "note": "One credited crossing per robot in auto."
+  },
+  {
+   "key": "auto_low_goal",
+   "phase": "auto",
+   "action": "Low goal",
+   "points": 5,
+   "unit": "per boulder",
+   "note": "Also removes 1 tower strength."
+  },
+  {
+   "key": "auto_high_goal",
+   "phase": "auto",
+   "action": "High goal",
+   "points": 10,
+   "unit": "per boulder",
+   "note": "Also removes 1 tower strength."
+  },
+  {
+   "key": "teleop_cross",
+   "phase": "teleop",
+   "action": "Cross a defense",
+   "points": 5,
+   "unit": "per crossing",
+   "note": "Pays only while the defense is undamaged. Each defense takes two crossings, counting auto, so ten crossings pay per alliance."
+  },
+  {
+   "key": "teleop_low_goal",
+   "phase": "teleop",
+   "action": "Low goal",
+   "points": 2,
+   "unit": "per boulder",
+   "note": "Also removes 1 tower strength."
+  },
+  {
+   "key": "teleop_high_goal",
+   "phase": "teleop",
+   "action": "High goal",
+   "points": 5,
+   "unit": "per boulder",
+   "note": "Also removes 1 tower strength."
+  },
+  {
+   "key": "challenge",
+   "phase": "endgame",
+   "action": "Challenge the tower",
+   "points": 5,
+   "unit": "per robot",
+   "note": "Robot ends the match on the batter; does not add to a scale by the same robot."
+  },
+  {
+   "key": "scale",
+   "phase": "endgame",
+   "action": "Scale the tower",
+   "points": 15,
+   "unit": "per robot",
+   "note": "Robot ends the match touching its own rung with its bumpers above the low goals. In the last 20 seconds a robot also gets a scale if an opponent who is defending its own courtyard touches it."
+  },
+  {
+   "key": "breach_playoff",
+   "phase": "teleop",
+   "action": "Breach (playoffs only)",
+   "points": 20,
+   "unit": "per alliance",
+   "note": "Four of the five defenses damaged. Worth 1 ranking point instead in qualifications."
+  },
+  {
+   "key": "capture_playoff",
+   "phase": "endgame",
+   "action": "Capture (playoffs only)",
+   "points": 25,
+   "unit": "per alliance",
+   "note": "Tower weakened and surrounded at the end. Worth 1 ranking point instead in qualifications."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 2,
+   "rule": "Outscore the other alliance in a qualification match.",
+   "note": ""
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish a qualification match level on points.",
+   "note": ""
+  },
+  {
+   "key": "breach",
+   "label": "Breach",
+   "rp": 1,
+   "rule": "Damage at least 4 of the 5 opposing defenses. Each has strength 2 and every credited crossing removes 1.",
+   "note": ""
+  },
+  {
+   "key": "capture",
+   "label": "Capture",
+   "rp": 1,
+   "rule": "Bring the opposing tower to strength 0 or lower (8 boulders before the Championship, plus one for every tech foul your alliance commits) and have all three robots challenge or scale different tower faces at the end.",
+   "note": "Starting tower strength was 8 at regionals, districts and district championships and 10 at the FIRST Championship (Team Updates 19 and 21)."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Foul",
+   "points": 5
+  },
+  {
+   "label": "Tech foul (also adds 1 strength to the tower of the alliance that was fouled)",
+   "points": 5
+  }
+ ],
+ "field": {
+  "lengthM": 16.516,
+  "widthM": 8.121,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "Measured from the official field assembly drawing FE-00039 (rounded to a millimetre): field size, defense positions, tower, batter ramps, secret passages, tape lines and midline boulders. The red half is the blue half turned 180 degrees. The game manual rounds the field to 54 ft 1 in by 26 ft 7 in. Approximate: goals are drawn as small dots at the middle of each tower face.",
+  "elements": [
+   {
+    "key": "blue_secret_passage",
+    "label": "Blue secret passage",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 6.762,
+    "w": 7.302,
+    "h": 1.359
+   },
+   {
+    "key": "red_secret_passage",
+    "label": "Red secret passage",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 9.213,
+    "y": 0.0,
+    "w": 7.302,
+    "h": 1.359
+   },
+   {
+    "key": "blue_defense_1",
+    "label": "Blue defense position 1 (Low Bar, fixed)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.874,
+    "y": 0.0,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "red_defense_1",
+    "label": "Red defense position 1 (Low Bar, fixed)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.442,
+    "y": 6.787,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "blue_defense_2",
+    "label": "Blue defense position 2",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.874,
+    "y": 1.343,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "red_defense_2",
+    "label": "Red defense position 2",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.442,
+    "y": 5.444,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "blue_defense_3",
+    "label": "Blue defense position 3 (audience selected)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.874,
+    "y": 2.686,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "red_defense_3",
+    "label": "Red defense position 3 (audience selected)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.442,
+    "y": 4.101,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "blue_defense_4",
+    "label": "Blue defense position 4",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.874,
+    "y": 4.029,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "red_defense_4",
+    "label": "Red defense position 4",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.442,
+    "y": 2.758,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "blue_defense_5",
+    "label": "Blue defense position 5",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 4.874,
+    "y": 5.372,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "red_defense_5",
+    "label": "Red defense position 5",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 10.442,
+    "y": 1.415,
+    "w": 1.2,
+    "h": 1.333
+   },
+   {
+    "key": "blue_batter",
+    "label": "Blue batter",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.0,
+      2.666
+     ],
+     [
+      0.609,
+      2.666
+     ],
+     [
+      1.134,
+      2.97
+     ],
+     [
+      1.745,
+      4.027
+     ],
+     [
+      1.745,
+      4.634
+     ],
+     [
+      1.134,
+      5.691
+     ],
+     [
+      0.609,
+      5.994
+     ],
+     [
+      0.0,
+      5.994
+     ]
+    ]
+   },
+   {
+    "key": "red_batter",
+    "label": "Red batter",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.516,
+      5.455
+     ],
+     [
+      15.907,
+      5.455
+     ],
+     [
+      15.381,
+      5.151
+     ],
+     [
+      14.771,
+      4.094
+     ],
+     [
+      14.771,
+      3.487
+     ],
+     [
+      15.381,
+      2.43
+     ],
+     [
+      15.907,
+      2.127
+     ],
+     [
+      16.516,
+      2.127
+     ]
+    ]
+   },
+   {
+    "key": "blue_ramp_left",
+    "label": "Blue batter ramp, left (X)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.069,
+      3.602
+     ],
+     [
+      0.609,
+      2.666
+     ],
+     [
+      1.134,
+      2.97
+     ],
+     [
+      0.594,
+      3.905
+     ]
+    ]
+   },
+   {
+    "key": "red_ramp_left",
+    "label": "Red batter ramp, left (X)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.447,
+      4.519
+     ],
+     [
+      15.907,
+      5.454
+     ],
+     [
+      15.381,
+      5.151
+     ],
+     [
+      15.921,
+      4.216
+     ]
+    ]
+   },
+   {
+    "key": "blue_ramp_center",
+    "label": "Blue batter ramp, centre (Y)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.666,
+      4.027
+     ],
+     [
+      1.745,
+      4.027
+     ],
+     [
+      1.745,
+      4.634
+     ],
+     [
+      0.666,
+      4.634
+     ]
+    ]
+   },
+   {
+    "key": "red_ramp_center",
+    "label": "Red batter ramp, centre (Y)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      15.85,
+      4.094
+     ],
+     [
+      14.771,
+      4.094
+     ],
+     [
+      14.771,
+      3.487
+     ],
+     [
+      15.85,
+      3.487
+     ]
+    ]
+   },
+   {
+    "key": "blue_ramp_right",
+    "label": "Blue batter ramp, right (Z)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.069,
+      5.058
+     ],
+     [
+      0.609,
+      5.994
+     ],
+     [
+      1.134,
+      5.691
+     ],
+     [
+      0.594,
+      4.755
+     ]
+    ]
+   },
+   {
+    "key": "red_ramp_right",
+    "label": "Red batter ramp, right (Z)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.447,
+      3.062
+     ],
+     [
+      15.907,
+      2.127
+     ],
+     [
+      15.381,
+      2.43
+     ],
+     [
+      15.921,
+      3.366
+     ]
+    ]
+   },
+   {
+    "key": "blue_tower",
+    "label": "Blue tower",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.0,
+      3.563
+     ],
+     [
+      0.661,
+      3.949
+     ],
+     [
+      0.661,
+      4.711
+     ],
+     [
+      0.0,
+      5.098
+     ]
+    ]
+   },
+   {
+    "key": "red_tower",
+    "label": "Red tower",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.516,
+      4.558
+     ],
+     [
+      15.854,
+      4.172
+     ],
+     [
+      15.854,
+      3.41
+     ],
+     [
+      16.516,
+      3.023
+     ]
+    ]
+   },
+   {
+    "key": "blue_goal_left",
+    "label": "Blue left goals (high and low)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.331,
+    "y": 3.756,
+    "r": 0.152
+   },
+   {
+    "key": "red_goal_left",
+    "label": "Red left goals (high and low)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.185,
+    "y": 4.365,
+    "r": 0.152
+   },
+   {
+    "key": "blue_goal_center",
+    "label": "Blue centre goal (high only)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.661,
+    "y": 4.33,
+    "r": 0.152
+   },
+   {
+    "key": "red_goal_center",
+    "label": "Red centre goal (high only)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.854,
+    "y": 3.791,
+    "r": 0.152
+   },
+   {
+    "key": "blue_goal_right",
+    "label": "Blue right goals (high and low)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.331,
+    "y": 4.904,
+    "r": 0.152
+   },
+   {
+    "key": "red_goal_right",
+    "label": "Red right goals (high and low)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.185,
+    "y": 3.217,
+    "r": 0.152
+   },
+   {
+    "key": "blue_alignment_line",
+    "label": "Blue alignment line",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.353,
+    "y": 0.0,
+    "w": 0.051,
+    "h": 6.75
+   },
+   {
+    "key": "red_alignment_line",
+    "label": "Red alignment line",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.112,
+    "y": 1.371,
+    "w": 0.051,
+    "h": 6.75
+   },
+   {
+    "key": "blue_auto_line",
+    "label": "Auto line on the blue half (red robots start here)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 7.877,
+    "y": 0.0,
+    "w": 0.051,
+    "h": 8.121
+   },
+   {
+    "key": "red_auto_line",
+    "label": "Auto line on the red half (blue robots start here)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 8.588,
+    "y": 0.0,
+    "w": 0.051,
+    "h": 8.121
+   },
+   {
+    "key": "midline",
+    "label": "Midline",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 8.232,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.121
+   },
+   {
+    "key": "boulder_1",
+    "label": "Midline boulder 1",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 1.171,
+    "r": 0.127
+   },
+   {
+    "key": "boulder_2",
+    "label": "Midline boulder 2",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 2.327,
+    "r": 0.127
+   },
+   {
+    "key": "boulder_3",
+    "label": "Midline boulder 3",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 3.483,
+    "r": 0.127
+   },
+   {
+    "key": "boulder_4",
+    "label": "Midline boulder 4",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 4.638,
+    "r": 0.127
+   },
+   {
+    "key": "boulder_5",
+    "label": "Midline boulder 5",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 5.794,
+    "r": 0.127
+   },
+   {
+    "key": "boulder_6",
+    "label": "Midline boulder 6",
+    "alliance": "neutral",
+    "shape": "circle",
+    "x": 8.258,
+    "y": 6.95,
+    "r": 0.127
+   }
+  ]
+ },
+ "strategy": [
+  "Height was the first design choice: a robot short enough for the Low Bar always had one dependable defense and a safe auto route, but had less room for a tall shooter or climber.",
+  "High goals pay 5 and low goals 2, yet both remove one tower strength, so a quick low-goal cycle could be as useful as an accurate shooter when the target was a capture.",
+  "Crossings pay only until a defense is damaged. After ten credited crossings, more driving over defenses earns nothing except the way to more boulders.",
+  "A breach was within reach for most alliances, while a capture needed boulders and three working robots at the tower, which made endgame reliability valuable when ranking.",
+  "A scale pays 10 more than a challenge but takes time and can fail; a failed climb could also cost the capture.",
+  "Alliances chose three of the four movable defenses their opponents had to face, so scouting which defenses each opponent struggled with changed match plans.",
+  "One robot could guard its own courtyard, giving up its own cycles to slow the best opposing shooter. It had to stop before the last 20 seconds, when touching an opponent there gave that opponent a scale.",
+  "Captures were rare before the Championship: about 1 alliance in 18 at the five earlier events in this data. At the Championship the tower rose from 8 to 10 strength, so a capture took two more boulders, yet more than 1 alliance in 3 managed it in the two divisions here."
+ ],
+ "sources": [
+  {
+   "title": "2016 FIRST Robotics Competition Game Manual, sections 1 to 5",
+   "url": "https://firstfrc.blob.core.windows.net/frc2016manuals/GameManual/FRC-2016-game-manual.pdf",
+   "usedFor": "Point values, ranking points, fouls, timing and definitions"
+  },
+  {
+   "title": "2016 Team Updates 1 to 21",
+   "url": "https://firstfrc.blob.core.windows.net/frc2016manuals/TeamUpdates/2016TeamUpdatesComplete.pdf",
+   "usedFor": "Mid-season changes, including tower strength"
+  },
+  {
+   "title": "2016 Field Assembly drawing FE-00039",
+   "url": "https://firstfrc.blob.core.windows.net/frc2016manuals/2016FieldAssembly.pdf",
+   "usedFor": "Field size and position of every element"
+  },
+  {
+   "title": "FIRST Stronghold, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/FIRST_Stronghold",
+   "usedFor": "Point values, ranking points, timing and tower strength"
+  },
+  {
+   "title": "CPR Team 3663 data and scouting form, Chief Delphi",
+   "url": "https://www.chiefdelphi.com/t/tableau-at-pnw-districts/150527",
+   "usedFor": "Robot-level scouting data, Glacier Peak"
+  },
+  {
+   "title": "Citrus Circuits Team 1678, server-2016",
+   "url": "https://github.com/frc1678/server-2016",
+   "usedFor": "Robot-level scouting data, four events"
+  },
+  {
+   "title": "Citrus Circuits 2016 scouting white paper",
+   "url": "https://www.chiefdelphi.com/t/paper-citrus-circuits-2016-scouting-system-white-paper/152897",
+   "usedFor": "Meaning of the scouted fields"
+  }
+ ]
+}

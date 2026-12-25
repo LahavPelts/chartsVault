@@ -1,0 +1,18 @@
+{
+  "name": "charts-vault",
+  "version": "1.0.0",
+  "description": "400 ways to show FRC data, across ten seasons",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node tools/check.mjs",
+    "catalog": "node tools/catalog.mjs",
+    "thumbs": "node tools/thumbs.mjs",
+    "guide": "node tools/guide.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

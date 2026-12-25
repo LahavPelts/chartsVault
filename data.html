@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work with data · chartsVault</title>
+<meta name="description" content="49 short recipes for FRC scouting data, in JavaScript and Python, running live on real scouting files.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lib/vault.css">
+<link rel="stylesheet" href="site/site.css">
+<script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="chartsVault home">charts<span>Vault</span></a>
+  <nav aria-label="Main">
+    <a href="index.html">Charts</a>
+    <a href="season.html">Seasons and rules</a>
+    <a href="data.html" aria-current="page">Work with data</a>
+    <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/MAKE-A-CHART.md">Make a chart</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <h1>Work with data</h1>
+    <p>A chart is only as good as the table behind it. These <span id="count"></span> short recipes take real scouting files from a mess to a table you can draw. Every result below is calculated in your browser, right now, from the files in this vault.</p>
+  </div>
+  <div class="guide">
+    <nav class="index" id="index" aria-label="Recipes"></nav>
+    <label class="jump">Go to <select class="search" id="jump"></select></label>
+    <div id="recipes"></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+  <p>Not affiliated with FIRST.</p>
+</div></footer>
+<script type="module" src="site/data-page.js"></script>
+</body>
+</html>

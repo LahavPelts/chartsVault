@@ -1,0 +1,191 @@
+event,name,country,state,district,type,week,start,teams,matches,score_mean,score_median,score_max
+2024bcvi,Canadian Pacific Regional,Canada,BC,,regional,1,2024-02-28,36,87,38.5,37,99
+2024brbr,Brazil Regional,Brazil,,,regional,1,2024-02-28,55,89,43,42,92
+2024caph,Hueneme Port Regional,USA,CA,,regional,1,2024-02-29,50,90,48.3,46,107
+2024casj,Silicon Valley Regional,USA,CA,,regional,1,2024-02-29,42,93,50.7,48,141
+2024cthar,NE District Hartford Event,USA,CT,ne,district,1,2024-03-01,33,82,46,44,93
+2024flwp,South Florida Regional,USA,FL,,regional,1,2024-02-28,39,95,44.8,43,88
+2024inmis,FIN District Mishawaka Event,USA,IN,fin,district,1,2024-03-01,32,79,45.5,47,87
+2024isde1,ISR District Event #1,Israel,,isr,district,1,2024-02-24,31,78,50.6,44,126
+2024isde2,ISR District Event #2,Israel,,isr,district,1,2024-02-27,30,75,47.5,46,94
+2024isde3,ISR District Event #3,Israel,,isr,district,1,2024-03-03,29,73,58,58,142
+2024mibat,FIM District Battle Creek Event presented by Parker Hannifin,USA,MI,fim,district,1,2024-03-01,37,89,37.5,37,87
+2024miber,FIM District Berrien Springs Event presented by Edgewater Automation,USA,MI,fim,district,1,2024-03-01,34,84,43.4,44,116
+2024mibkn,FIM District Jackson at Columbia Event presented by Consumers Energy Foundation,USA,MI,fim,district,1,2024-03-01,40,95,44,42,110
+2024miket,FIM District Kettering University Event #1 presented by The Gene Haas Foundation,USA,MI,fim,district,1,2024-02-29,40,95,46.2,45,92
+2024mimil,FIM District Milford Event presented by GM Milford Proving Ground,USA,MI,fim,district,1,2024-02-29,38,92,45.9,44,107
+2024mndu,Lake Superior Regional,USA,MN,,regional,1,2024-02-28,55,98,49.6,50,104
+2024mndu2,Northern Lights Regional,USA,MN,,regional,1,2024-02-28,55,98,47.2,46,102
+2024mxmo,Regional Monterrey presented by PrepaTec,Mexico,,,regional,1,2024-02-28,44,89,38.1,39,91
+2024ncwak,FNC District Orange County Event,USA,NC,fnc,district,1,2024-03-01,30,75,34.5,32,116
+2024nhgrs,NE District Granite State Event,USA,NH,ne,district,1,2024-02-29,35,85,54.6,54,110
+2024njfla,FMA District Mount Olive Event,USA,NJ,fma,district,1,2024-03-01,34,85,40.6,41,89
+2024orore,PNW District Clackamas Academy Event,USA,OR,pnw,district,1,2024-02-29,31,77,39.9,37,95
+2024paca,Greater Pittsburgh Regional,USA,PA,,regional,1,2024-02-28,50,90,55.6,53,107
+2024pahat,FMA District Hatboro-Horsham Event,USA,PA,fma,district,1,2024-03-01,33,81,48.8,47,112
+2024qcmo,Festival de Robotique Regional,Canada,QC,,regional,1,2024-03-01,40,89,44.8,45,95
+2024tnkn,Smoky Mountains Regional,USA,TN,,regional,1,2024-03-03,33,76,44,43,102
+2024txkat,FIT District Katy Event,USA,TX,fit,district,1,2024-02-29,40,95,33.5,32,101
+2024txwac,FIT District Waco Event,USA,TX,fit,district,1,2024-02-29,39,93,41.8,40,125
+2024utwv,Utah Regional,USA,UT,,regional,1,2024-02-28,46,107,43.5,42,101
+2024vaash,CHS District Ashland VA Event,USA,VA,chs,district,1,2024-03-01,29,73,41.3,40,88
+2024vabla,CHS District Blacksburg VA Event,USA,VA,chs,district,1,2024-03-01,25,82,44.3,44,111
+2024wasno,PNW District Glacier Peak Event,USA,WA,pnw,district,1,2024-03-01,34,84,48.9,49,135
+2024arli,Arkansas Regional,USA,AR,,regional,2,2024-03-06,28,71,48.4,47,108
+2024casf,San Francisco Regional,USA,CA,,regional,2,2024-03-07,43,87,51.2,49,120
+2024cave,Ventura County Regional,USA,CA,,regional,2,2024-03-07,48,95,50.7,47,143
+2024ctwat,NE District Waterbury Event,USA,CT,ne,district,2,2024-03-08,32,80,54.8,54,97
+2024gadal,PCH District Dalton Event,USA,GA,pch,district,2,2024-03-07,36,87,30,28,84
+2024isde4,ISR District Event #4,Israel,,isr,district,2,2024-03-05,32,80,60.1,61,115
+2024mabri,NE District BSU Event,USA,MA,ne,district,2,2024-03-08,36,87,55.1,54,129
+2024mibel,FIM District Belleville Event presented by Belleville Yacht Club,USA,MI,fim,district,2,2024-03-07,39,93,43.8,46,90
+2024mibro,FIM District Woodhaven Event presented by Altair,USA,MI,fim,district,2,2024-03-08,39,94,43.5,44,107
+2024miesc,FIM District Escanaba Event presented by Highline,USA,MI,fim,district,2,2024-03-07,38,91,38.9,39,87
+2024mike2,FIM District Kettering University Event #2 presented by The Gene Haas Foundation,USA,MI,fim,district,2,2024-03-07,40,95,45.4,43,94
+2024milac,FIM District Lake City Event,USA,MI,fim,district,2,2024-03-08,39,93,45.5,46,87
+2024misjo,FIM District St. Joseph Event presented by Whirlpool,USA,MI,fim,district,2,2024-03-07,38,91,48.5,49,103
+2024mose,Central Missouri Regional,USA,MO,,regional,2,2024-03-06,36,87,55.4,54,111
+2024ncpem,FNC District UNC Pembroke Event,USA,NC,fnc,district,2,2024-03-08,30,75,39.3,39,84
+2024ndgf,Great Northern Regional,USA,ND,,regional,2,2024-03-06,56,99,52.2,52,110
+2024njall,FMA District Allentown Event,USA,NJ,fma,district,2,2024-03-08,27,70,44.1,42,101
+2024njtab,FMA District Seneca Event,USA,NJ,fma,district,2,2024-03-08,27,69,42.8,44,99
+2024nysu,Hudson Valley Regional,USA,NY,,regional,2,2024-03-06,48,95,42.1,40,131
+2024oktu,Green Country Regional,USA,OK,,regional,2,2024-03-06,43,87,47.4,47,90
+2024onnew,ONT District Newmarket Complex Event,Canada,ON,ont,district,2,2024-03-08,34,83,55.4,55,114
+2024onsca,ONT District Centennial College Event,Canada,ON,ont,district,2,2024-03-08,29,73,34.8,34,93
+2024orsal,PNW District Oregon State Fairgrounds Event,USA,OR,pnw,district,2,2024-03-07,27,69,50.5,49,120
+2024scand,PCH District Anderson Event presented by MAGNA,USA,SC,pch,district,2,2024-03-07,32,79,35.7,34,90
+2024tuis,İstanbul Regional,Türkiye,,,regional,2,2024-03-05,51,92,40.9,40,98
+2024tuis2,Bosphorus Regional,Türkiye,,,regional,2,2024-03-08,51,92,47.8,44,139
+2024txbel,FIT District Belton Event,USA,TX,fit,district,2,2024-03-07,42,99,36.2,34,94
+2024txpla,FIT District Plano Event,USA,TX,fit,district,2,2024-03-08,29,74,45.1,44,125
+2024vapor,CHS District Portsmouth VA Event,USA,VA,chs,district,2,2024-03-08,26,61,38.7,40,90
+2024waahs,PNW District Auburn Event,USA,WA,pnw,district,2,2024-03-08,35,86,42,43,94
+2024ausc,Southern Cross Regional,Australia,,,regional,3,2024-03-15,47,94,46.6,48,113
+2024azva,Arizona Valley Regional,USA,AZ,,regional,3,2024-03-13,41,92,49.8,47,127
+2024cada,Sacramento Regional,USA,CA,,regional,3,2024-03-13,38,91,53,53,122
+2024cala,Los Angeles Regional,USA,CA,,regional,3,2024-03-14,44,89,53,51,116
+2024flta,Tallahassee Regional,USA,FL,,regional,3,2024-03-13,44,89,44.5,41,125
+2024gagwi,PCH District Gwinnett Event,USA,GA,pch,district,3,2024-03-15,30,76,38.7,34,109
+2024ilpe,Central Illinois Regional,USA,IL,,regional,3,2024-03-13,38,85,61.5,61,127
+2024incol,FIN District Columbus Event,USA,IN,fin,district,3,2024-03-15,34,84,52.2,52,99
+2024ksla,Heartland Regional,USA,KS,,regional,3,2024-03-13,36,88,54.4,52,128
+2024marea,NE District North Shore Event,USA,MA,ne,district,3,2024-03-15,36,87,54.2,52,130
+2024mdsev,CHS District Severn MD Event,USA,MD,chs,district,3,2024-03-15,36,88,41.6,40,105
+2024melew,NE District Pine Tree Event,USA,ME,ne,district,3,2024-03-15,29,73,57.3,56,139
+2024miann,FIM District Ann Arbor Event presented by DTE,USA,MI,fim,district,3,2024-03-15,42,99,53.4,51,125
+2024midtr,FIM District Wayne State Event presented by Magna,USA,MI,fim,district,3,2024-03-14,40,95,39.2,37,120
+2024milsu,FIM District LSSU Event,USA,MI,fim,district,3,2024-03-14,42,99,49.4,47,100
+2024mimus,FIM District Muskegon Event presented by Renk,USA,MI,fim,district,3,2024-03-14,40,95,49.3,49,126
+2024mitvc,FIM District Traverse City Event presented by Cone Drive,USA,MI,fim,district,3,2024-03-14,40,96,48.9,48,93
+2024mslr,Magnolia Regional,USA,MS,,regional,3,2024-03-13,37,89,47.1,45,122
+2024mxpu,Regional Hermosillo presented by PrepaTec,Mexico,,,regional,3,2024-03-13,29,69,43.3,41,110
+2024ncash,FNC District UNC Asheville Event,USA,NC,fnc,district,3,2024-03-15,28,71,45.4,45,91
+2024njski,FMA District Montgomery Event,USA,NJ,fma,district,3,2024-03-15,36,87,55,55,108
+2024nyro,Finger Lakes Regional,USA,NY,,regional,3,2024-03-13,54,96,59.3,58,136
+2024onbar,ONT District Georgian Event,Canada,ON,ont,district,3,2024-03-15,27,69,47.3,47,102
+2024onosh,ONT District Durham College Event,Canada,ON,ont,district,3,2024-03-15,27,69,45.1,45,103
+2024paphi,FMA District Springside Chestnut Hill Event,USA,PA,fma,district,3,2024-03-15,29,73,57.5,59,106
+2024rikin,NE District URI Event,USA,RI,ne,district,3,2024-03-14,28,71,51,51,93
+2024txfor,FIT District Fort Worth Event,USA,TX,fit,district,3,2024-03-14,31,77,51,50,132
+2024txsan,FIT District San Antonio Event,USA,TX,fit,district,3,2024-03-14,41,97,46.5,46,112
+2024vagle,CHS District Glen Allen VA Event,USA,VA,chs,district,3,2024-03-15,30,75,50,49,105
+2024wabon,PNW District Bonney Lake Event,USA,WA,pnw,district,3,2024-03-15,35,85,57.1,54,132
+2024wayak,PNW District SunDome Event,USA,WA,pnw,district,3,2024-03-14,28,71,52.4,51,104
+2024wimi,Wisconsin Regional,USA,WI,,regional,3,2024-03-14,54,105,54.1,51,113
+2024azgl,Arizona East Regional,USA,AZ,,regional,4,2024-03-20,41,91,52.3,52,119
+2024cafr,Central Valley Regional,USA,CA,,regional,4,2024-03-21,39,93,65.4,64,134
+2024casd,San Diego Regional presented by Qualcomm,USA,CA,,regional,4,2024-03-21,51,92,59.7,60,137
+2024code,Colorado Regional,USA,CO,,regional,4,2024-03-20,49,97,58.9,56,118
+2024flor,Orlando Regional,USA,FL,,regional,4,2024-03-20,61,108,51.4,50,113
+2024gacar,PCH District Carrollton Event,USA,GA,pch,district,4,2024-03-21,38,91,39,38,97
+2024iacf,Iowa Regional,USA,IA,,regional,4,2024-03-20,53,95,57.5,57,120
+2024idbo,Idaho Regional,USA,ID,,regional,4,2024-03-20,43,95,53.5,53,114
+2024inpla,FIN District Plainfield Event presented by Carrier,USA,IN,fin,district,4,2024-03-22,35,86,58.8,59,115
+2024iscmp,FIRST Israel District Championship,Israel,,isr,district_cmp,4,2024-03-19,45,98,74.2,70,144
+2024mabos,NE District Greater Boston Event,USA,MA,ne,district,4,2024-03-22,38,91,64.3,64,144
+2024mawne,NE District Western NE Event,USA,MA,ne,district,4,2024-03-22,36,87,70.6,69,129
+2024mdowi,CHS District Owings Mills MD Event,USA,MD,chs,district,4,2024-03-22,34,83,53.7,52,116
+2024milan,FIM District Lansing Event,USA,MI,fim,district,4,2024-03-21,40,95,49.8,50,117
+2024miliv,FIM District Livonia Event presented by Aisin,USA,MI,fim,district,4,2024-03-22,40,96,58.2,59,111
+2024mimid,FIM District Midland Event presented by Dow,USA,MI,fim,district,4,2024-03-21,40,96,52.5,53,106
+2024mitry,FIM District Troy Event #1 presented by Aptiv,USA,MI,fim,district,4,2024-03-22,42,99,55.5,56,117
+2024miwmi,FIM District West Michigan Event,USA,MI,fim,district,4,2024-03-21,42,99,61.8,62,129
+2024mosl,St. Louis Regional,USA,MO,,regional,4,2024-03-20,46,107,56.8,55,138
+2024mxto,Regional Laguna presented by Peñoles,Mexico,,,regional,4,2024-03-20,41,91,46.8,43,130
+2024ncmec,FNC District Mecklenburg County Event,USA,NC,fnc,district,4,2024-03-22,30,76,43.1,40,95
+2024ncwa2,FNC District Wake County Event,USA,NC,fnc,district,4,2024-03-22,35,86,47.9,45,101
+2024njwas,FMA District Warren Hills Event,USA,NJ,fma,district,4,2024-03-22,32,79,50.4,50,87
+2024nyli2,FIRST Long Island Regional,USA,NY,,regional,4,2024-03-20,49,97,55.9,57,105
+2024nytr,New York Tech Valley Regional,USA,NY,,regional,4,2024-03-20,51,93,60.8,57,131
+2024ohcl,Buckeye Regional,USA,OH,,regional,4,2024-03-20,53,95,58.2,59,122
+2024onnob,ONT District North Bay Event,Canada,ON,ont,district,4,2024-03-22,32,80,54.8,53,111
+2024ontor,ONT District Humber College Event,Canada,ON,ont,district,4,2024-03-18,28,71,51.5,51,109
+2024onwat,ONT District University of Waterloo Event,Canada,ON,ont,district,4,2024-03-21,30,75,59.4,60,126
+2024orwil,PNW District Wilsonville Event,USA,OR,pnw,district,4,2024-03-21,36,88,55.5,53,144
+2024paben,FMA District Bensalem Event,USA,PA,fma,district,4,2024-03-22,35,85,59.2,57,108
+2024sccha,PCH District Charleston Event presented by South Carolina Department of Education,USA,SC,pch,district,4,2024-03-21,29,78,46.6,46,95
+2024tuhc,Haliç Regional,Türkiye,,,regional,4,2024-03-19,52,93,46.3,42,98
+2024tuis3,Marmara Regional,Türkiye,,,regional,4,2024-03-22,53,95,45.9,46,129
+2024txdal,FIT District Dallas Event,USA,TX,fit,district,4,2024-03-21,43,101,48.1,46,119
+2024txhou,FIT District Houston Event,USA,TX,fit,district,4,2024-03-22,31,77,43.8,42,114
+2024vafal,CHS District Falls Church VA Event presented by Department of Energy,USA,VA,chs,district,4,2024-03-22,34,83,52.7,50,114
+2024wasam,PNW District Sammamish Event,USA,WA,pnw,district,4,2024-03-22,34,83,68.7,69,128
+2024camb,Monterey Bay Regional,USA,CA,,regional,5,2024-03-27,36,81,62,58,156
+2024caoc,Orange County Regional,USA,CA,,regional,5,2024-03-27,48,87,62.6,60,137
+2024gaalb,PCH District Albany Event,USA,GA,pch,district,5,2024-03-28,29,73,47,46,121
+2024ilch,Midwest Regional,USA,IL,,regional,5,2024-03-27,50,99,65.6,64,122
+2024ineva,FIN District Washington Event presented by Toyota,USA,IN,fin,district,5,2024-03-28,26,67,54,53,97
+2024mawor,NE District WPI Event,USA,MA,ne,district,5,2024-03-29,36,88,62.3,58,122
+2024midet,FIM District Renaissance Event presented by DTE Energy Foundation,USA,MI,fim,district,5,2024-03-28,40,95,43.2,42,99
+2024miken,FIM District Kentwood Event presented by Dematic,USA,MI,fim,district,5,2024-03-28,39,94,60,60,134
+2024mimcc,FIM District Macomb Event presented by DTE,USA,MI,fim,district,5,2024-03-28,39,94,53.3,51,113
+2024mimtp,FIM District Central Michigan University Event,USA,MI,fim,district,5,2024-03-28,40,96,52.1,52,103
+2024mitr2,FIM District Troy Event #2 presented by Magna,USA,MI,fim,district,5,2024-03-28,39,94,50.8,50,122
+2024nhdur,NE District UNH Event,USA,NH,ne,district,5,2024-03-28,35,85,55.3,55,114
+2024nvlv,Las Vegas Regional,USA,NV,,regional,5,2024-03-27,45,90,57.2,56,147
+2024onham,ONT District McMaster University,Canada,ON,ont,district,5,2024-03-28,35,85,62.1,61,128
+2024onwin,ONT District Windsor Essex Great Lakes Event,Canada,ON,ont,district,5,2024-03-28,31,77,55.5,53,127
+2024txama,FIT District Amarillo Event,USA,TX,fit,district,5,2024-03-28,38,91,42.7,42,104
+2024txcle,FIT District Space City @ Friendswood Event,USA,TX,fit,district,5,2024-03-28,35,85,45.2,42,113
+2024alhu,Rocket City Regional,USA,AL,,regional,6,2024-04-03,47,94,57.2,56,121
+2024caav,Aerospace Valley Regional,USA,CA,,regional,6,2024-04-03,40,91,61.9,58,128
+2024cabe,East Bay Regional,USA,CA,,regional,6,2024-04-04,60,105,68.9,66,189
+2024chcmp,FIRST Chesapeake District Championship,USA,VA,chs,district_cmp,6,2024-04-03,54,123,74.6,74,135
+2024gacmp,Peachtree District Championship,USA,GA,pch,district_cmp,6,2024-04-03,50,115,70.1,68,166
+2024hiho,Hawaii Regional,USA,HI,,regional,6,2024-04-03,34,83,53.6,49,133
+2024incmp,FIRST Indiana State Championship,USA,IN,fin,district_cmp,6,2024-04-05,38,92,80.8,81,134
+2024lake,Bayou Regional,USA,LA,,regional,6,2024-04-03,51,92,61.1,57,131
+2024micmp,FIRST in Michigan State Championship,USA,MI,fim,district_cmp,6,2024-04-04,12,7,110.6,119,138
+2024micmp1,FIRST in Michigan State Championship presented by DTE Foundation - DTE ENERGY FOUNDATION Division,USA,MI,fim,district_cmp,6,,40,95,84.3,85,138
+2024micmp2,FIRST in Michigan State Championship presented by DTE Foundation - FORD Division,USA,MI,fim,district_cmp,6,,40,95,85.6,83,140
+2024micmp3,FIRST in Michigan State Championship presented by DTE Foundation - APTIV Division,USA,MI,fim,district_cmp,6,,40,95,83.4,82,131
+2024micmp4,FIRST in Michigan State Championship presented by DTE Foundation - CONSUMERS ENERGY Division,USA,MI,fim,district_cmp,6,,40,96,83.4,83,129
+2024mnmi,"Minnesota 10,000 Lakes Regional",USA,MN,,regional,6,2024-04-03,62,108,52.5,53,112
+2024mnmi2,Minnesota Granite City Regional,USA,MN,,regional,6,2024-04-04,54,105,67.6,68,129
+2024mokc,Greater Kansas City Regional,USA,MO,,regional,6,2024-04-03,42,99,61.1,59,116
+2024mrcmp,FIRST Mid-Atlantic District Championship,USA,PA,fma,district_cmp,6,2024-04-03,60,136,82.1,79,157
+2024nccmp,FIRST North Carolina District State Championship,USA,NC,fnc,district_cmp,6,2024-04-05,40,95,67.7,67,126
+2024necmp,New England FIRST District Championship,USA,MA,ne,district_cmp,6,2024-04-03,6,4,99.9,98,114
+2024necmp1,New England FIRST District Championship - MEIR Division,USA,MA,ne,district_cmp,6,,48,112,87.6,85,145
+2024necmp2,New England FIRST District Championship - WILSON Division,USA,MA,ne,district_cmp,6,,48,112,84.4,84,147
+2024nyny,New York City Regional,USA,NY,,regional,6,2024-04-04,51,92,48.3,45,124
+2024ohmv,Miami Valley Regional,USA,OH,,regional,6,2024-04-03,50,107,67.1,67,138
+2024okok,Oklahoma Regional,USA,OK,,regional,6,2024-04-03,48,96,63.1,63,130
+2024oncmp,FIRST Ontario Provincial Championship,Canada,ON,ont,district_cmp,6,2024-04-03,7,2,92.3,106,128
+2024oncmp1,FIRST Ontario Provincial Championship - TECHNOLOGY Division,Canada,ON,ont,district_cmp,6,,50,115,72,69,160
+2024oncmp2,FIRST Ontario Provincial Championship - SCIENCE Division,Canada,ON,ont,district_cmp,6,,50,115,71.6,69,136
+2024pncmp,Pacific Northwest FIRST District Championship,USA,OR,pnw,district_cmp,6,2024-04-03,50,116,89.5,90,157
+2024txcmp,FIRST In Texas District Championship,USA,TX,fit,district_cmp,6,2024-04-03,6,2,102.5,118,146
+2024txcmp1,FIRST In Texas District Championship presented by Phillips 66 - APOLLO Division,USA,TX,fit,district_cmp,6,,43,102,77.1,76,150
+2024txcmp2,FIRST In Texas District Championship presented by Phillips 66 - MERCURY Division,USA,TX,fit,district_cmp,6,,43,101,71.8,71,135
+2024wila,Seven Rivers Regional,USA,WI,,regional,6,2024-04-03,54,105,62.5,64,128
+2024arc,Archimedes Division,USA,TX,,champs_div,8,,75,140,89.9,91,186
+2024cmptx,FIRST Championship,USA,TX,,einstein,8,2024-04-17,25,15,130.4,129,192
+2024cur,Curie Division,USA,TX,,champs_div,8,,74,139,91.6,91,186
+2024dal,Daly Division,USA,TX,,champs_div,8,,75,140,92,90,161
+2024gal,Galileo Division,USA,TX,,champs_div,8,,75,140,97.6,94,169
+2024hop,Hopper Division,USA,TX,,champs_div,8,,75,140,89.4,90,195
+2024joh,Johnson Division,USA,TX,,champs_div,8,,74,139,94.5,94,178
+2024mil,Milstein Division,USA,TX,,champs_div,8,,75,140,92.3,92,199
+2024new,Newton Division,USA,TX,,champs_div,8,,75,140,93.1,92,189

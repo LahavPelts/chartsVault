@@ -1,0 +1,179 @@
+event,name,country,state,district,type,week,start,teams,matches,score_mean,score_median,score_max,epa_max,epa_top8,epa_top24,epa_mean,epa_sd
+2018gagai,PCH District Gainesville Event,USA,GA,pch,district,1,2018-03-02,40,97,228.4,235,447,180.11,137.33,114.58,121.6,20.75
+2018mawor,NE District Worcester Polytechnic Institute Event,USA,MA,ne,district,1,2018-03-01,41,97,274.4,271,616,183.7,144.05,123.44,129.8,22.05
+2018migib,FIM District Gibraltar Event,USA,MI,fim,district,1,2018-03-01,38,91,279.2,283,467,187.16,154.33,118.62,131.47,23.56
+2018miket,FIM District Kettering University Event #1,USA,MI,fim,district,1,2018-03-01,38,90,262.5,269,519,175.84,147.34,116.22,126.75,24.17
+2018misou,FIM District Southfield Event,USA,MI,fim,district,1,2018-03-01,40,95,239.6,246,480,198.45,151.65,107.72,121.81,29.97
+2018mitvc,FIM District Traverse City Event,USA,MI,fim,district,1,2018-03-01,40,97,262,277,479,194.91,141.91,123.31,125.82,21.97
+2018mxmo,Monterrey Regional,Mexico,,,regional,1,2018-02-28,48,103,219,215,485,199.97,131.88,110.44,113.29,20.12
+2018ndgf,Great Northern Regional,USA,ND,,regional,1,2018-02-28,47,103,281.4,288,565,200.29,151.2,125.68,129.71,23.92
+2018nhgrs,NE District Granite State Event,USA,NH,ne,district,1,2018-03-02,35,86,242.6,249,505,185.3,138.36,105.45,123.04,25.79
+2018nyut,Central New York Regional,USA,NY,,regional,1,2018-03-01,35,84,298.9,295,746,176.44,158.87,128.15,138.31,19.23
+2018ohmv,Miami Valley Regional,USA,OH,,regional,1,2018-02-28,61,107,289.7,289,519,175.82,152.08,135.57,131.14,18.25
+2018onbar,ONT District Georgian College Event,Canada,ON,ont,district,1,2018-03-02,28,73,273.6,266,541,191.59,145.75,103.5,129.74,26.93
+2018onosh,ONT District Durham College Event,Canada,ON,ont,district,1,2018-03-02,38,90,271.9,273,518,225.78,137.74,115.93,127.39,27.21
+2018orore,PNW District Clackamas Academy Event,USA,OR,pnw,district,1,2018-03-01,37,89,255,247,601,211.91,143.03,110.73,123.53,28.67
+2018qcmo,Festival de Robotique - Montreal Regional,Canada,QC,,regional,1,2018-02-28,55,100,280.7,286,555,189.4,145.02,127.56,123.86,21.36
+2018scmb,Palmetto Regional,USA,SC,,regional,1,2018-02-28,64,112,268,274,497,186.09,150.4,130.54,123.85,24.18
+2018txda,Dallas Regional,USA,TX,,regional,1,2018-03-01,60,106,248.5,248,494,224.09,146.23,118.77,121.98,28.3
+2018utwv,Utah Regional,USA,UT,,regional,1,2018-02-28,52,92,265,263,499,226.09,152.24,118.92,124.82,25.27
+2018vahay,CHS District Northern Virginia Event,USA,VA,chs,district,1,2018-03-02,38,91,278.5,282,633,172.14,151.19,119.71,127.79,23.64
+2018wamou,PNW District Mount Vernon Event,USA,WA,pnw,district,1,2018-03-02,39,94,270.9,271,510,174.16,155.59,116.67,128.55,24.76
+2018arli,Arkansas Rock City Regional,USA,AR,,regional,2,2018-03-07,55,108,271.1,277,526,211.47,149.54,123.24,124.31,24.03
+2018ausc,Southern Cross Regional,Australia,,,regional,2,2018-03-10,30,80,285.2,294,506,200.43,137.91,106.32,126.99,26.98
+2018azfl,Arizona North Regional,USA,AZ,,regional,2,2018-03-07,60,106,278,275,594,238.99,152.39,131.18,130.1,26.01
+2018casd,San Diego Regional presented by Qualcomm,USA,CA,,regional,2,2018-03-07,66,104,277.6,282,609,177.31,149.39,128.24,122.99,21.67
+2018ctwat,NE District Waterbury Event,USA,CT,ne,district,2,2018-03-09,32,80,301.8,302,587,199.37,153.3,119.13,134.95,23.82
+2018flor,Orlando Regional,USA,FL,,regional,2,2018-03-07,64,102,259,263,475,183.24,148.45,126.23,121.37,23.62
+2018gadal,PCH District Dalton Event,USA,GA,pch,district,2,2018-03-08,37,90,213.2,211,514,197.05,129.42,96.89,112.72,27
+2018gush,Shenzhen Regional,China,,,regional,2,2018-03-07,35,92,251.7,250,552,160.07,133.46,108,116.29,19.01
+2018inmis,IN District St. Joseph Event,USA,IN,fin,district,2,2018-03-09,40,94,306.3,325,524,196.86,156.62,129.97,138.49,23.7
+2018isde1,ISR District Event #1,Israel,,isr,district,2,2018-03-05,34,79,260.8,272,557,200.36,141.96,113.11,125.14,25.43
+2018isde2,ISR District Event #2,Israel,,isr,district,2,2018-03-07,36,82,288.2,301,517,164.34,142.59,109.78,123.81,21.64
+2018mabri,NE District SE Mass Event,USA,MA,ne,district,2,2018-03-09,40,95,279,283,790,188.08,142.81,126.8,130.11,21.45
+2018micen,FIM District Center Line Event,USA,MI,fim,district,2,2018-03-08,40,96,213.4,218,506,176.13,123.16,103.83,110.25,21.41
+2018mike2,FIM District Kettering University Event #2,USA,MI,fim,district,2,2018-03-08,39,95,285.4,284,565,194.73,149.84,119.49,129.9,26.85
+2018misjo,FIM District St. Joseph Event,USA,MI,fim,district,2,2018-03-08,40,96,289.3,296,601,208.94,161.11,122.34,134.37,27.16
+2018miwat,FIM District Waterford Event,USA,MI,fim,district,2,2018-03-08,40,97,292.8,294,481,181.16,154.19,125.13,132.64,23.04
+2018mndu,Lake Superior Regional,USA,MN,,regional,2,2018-03-07,62,108,281.4,284,474,202.14,146.27,130,127.28,20.03
+2018mndu2,Northern Lights Regional,USA,MN,,regional,2,2018-03-07,58,102,277.2,281,686,172.1,146.44,130.85,124.39,21.32
+2018mokc2,Heartland Regional,USA,MO,,regional,2,2018-03-08,43,101,282.5,290,510,187.93,145.51,128.34,129.67,19.75
+2018mosl,St. Louis Regional,USA,MO,,regional,2,2018-03-07,49,96,264.6,266,506,188.61,150.32,120.5,125.88,21.01
+2018ncgre,NC District Pitt County Event,USA,NC,fnc,district,2,2018-03-09,33,80,236.9,240,789,178.44,130.49,99.86,118.8,25.25
+2018njfla,MAR District Mount Olive Event,USA,NJ,fma,district,2,2018-03-09,40,94,286.7,293,530,191.1,144.09,119.95,126.01,23.8
+2018orwil,PNW District Wilsonville Event,USA,OR,pnw,district,2,2018-03-08,37,90,269.1,271,455,190.64,150.7,116.52,125.79,24.06
+2018pawch,MAR District Westtown Event,USA,PA,fma,district,2,2018-03-09,40,98,294.9,305,572,186.48,147.97,126.78,132.82,24.21
+2018tuis,Istanbul Regional,Turkey,,,regional,2,2018-03-09,37,91,227.8,223,562,174.7,123.91,103.73,113.05,19.11
+2018txlu,Hub City Regional,USA,TX,,regional,2,2018-03-07,40,89,265,276,472,205.75,144.87,112.74,121.75,25.73
+2018vagdc,CHS District Greater DC Event co-sponsored by Micron,USA,VA,chs,district,2,2018-03-09,38,91,279.5,279,674,205.86,155.14,110.25,128.62,30.48
+2018vagle,CHS District Central Virginia Event sponsored by Dominion Energy,USA,VA,chs,district,2,2018-03-09,35,85,266.9,259,487,184.83,141.67,107.41,124.77,23.07
+2018alhu,Rocket City Regional,USA,AL,,regional,3,2018-03-14,43,96,277.8,284,481,182.11,144.56,117.38,124.82,23.55
+2018ausp,South Pacific Regional,Australia,,,regional,3,2018-03-16,39,87,278.6,277,528,207.44,143.92,113.32,124.26,27.02
+2018bcvi,Canadian Pacific Regional,Canada,BC,,regional,3,2018-03-13,30,77,252.1,245,463,207.37,132.83,101.23,121.03,26.56
+2018capo,Los Angeles Regional,USA,CA,,regional,3,2018-03-14,54,96,256.9,264,519,187.79,142.37,117.82,119.28,21.9
+2018casf,San Francisco Regional,USA,CA,,regional,3,2018-03-15,43,87,281.5,269,548,203.89,143.92,119.8,128.23,22.86
+2018ctsct,NE District Southern CT Event,USA,CT,ne,district,3,2018-03-16,30,76,307.3,318,713,227.98,157.93,107.39,138.11,34.29
+2018gaalb,PCH District Albany Event,USA,GA,pch,district,3,2018-03-15,26,68,245.2,259,462,151.19,137.27,98.29,119.59,20.18
+2018ilpe,Central Illinois Regional,USA,IL,,regional,3,2018-03-14,37,90,301.1,310,603,205.22,155.33,125.87,134.5,24.83
+2018isde3,ISR District Event #3,Israel,,isr,district,3,2018-03-12,32,75,291.6,300,518,216.9,146.13,110.31,128.75,31.4
+2018isde4,ISR District Event #4,Israel,,isr,district,3,2018-03-14,38,85,286.7,290,505,183.25,149.75,117.28,127.27,25.58
+2018marea,NE District North Shore Event,USA,MA,ne,district,3,2018-03-16,40,95,301.8,297,861,208.56,153.86,118.95,132.8,28.35
+2018mdoxo,CHS District Southern Maryland Event,USA,MD,chs,district,3,2018-03-16,38,93,277.3,277,550,176.54,146.17,112.29,122.43,24.14
+2018miesc,FIM District Escanaba Event,USA,MI,fim,district,3,2018-03-15,39,93,247.8,250,454,197.49,138.36,113.27,123.34,24.15
+2018migay,FIM District Gaylord Event,USA,MI,fim,district,3,2018-03-15,40,95,269.2,279,517,194.16,148.55,118.34,128.68,24.59
+2018migul,FIM District Gull Lake Event,USA,MI,fim,district,3,2018-03-15,40,97,283.7,285,482,197.15,149.95,121.22,131.48,24.92
+2018milin,FIM District Lincoln Event,USA,MI,fim,district,3,2018-03-15,39,93,293.6,287,490,185.3,163.14,121.87,133.52,27.07
+2018mimil,FIM District Milford Event,USA,MI,fim,district,3,2018-03-15,40,95,302.9,306,496,208.23,168.97,127.55,139.57,30.39
+2018mokc,Greater Kansas City Regional,USA,MO,,regional,3,2018-03-14,43,103,271.7,268,633,191.76,154.14,118.14,125.65,25.85
+2018ncpem,NC District UNC Pembroke Event,USA,NC,fnc,district,3,2018-03-16,37,90,252.7,246,522,205.45,138.66,109.07,121.7,26.76
+2018njbri,MAR District Bridgewater-Raritan Event,USA,NJ,fma,district,3,2018-03-16,36,88,290.1,301,571,190.99,153.9,112.39,127.85,29.73
+2018nyro,Finger Lakes Regional ,USA,NY,,regional,3,2018-03-14,50,101,303.9,302,540,202.52,158.53,133.69,133.19,23.83
+2018nytr,New York Tech Valley Regional,USA,NY,,regional,3,2018-03-14,35,93,298.2,299,540,203.36,148.52,116.54,133.64,25.54
+2018onto1,ONT District Ryerson University Event,Canada,ON,ont,district,3,2018-03-15,37,89,292.6,292,544,218.85,147.27,116.6,129.92,29.67
+2018paphi,MAR District Springside Chestnut Hill Academy Event,USA,PA,fma,district,3,2018-03-16,31,78,302.1,309,506,221.55,154.84,110.78,137.49,28.76
+2018shmi,Shanghai Regional,China,,,regional,3,2018-03-15,44,90,245.1,237,515,184.2,135.61,106.98,115.35,23.67
+2018txho,Lone Star Central Regional,USA,TX,,regional,3,2018-03-14,40,94,264,267,507,179.31,144,116.18,123.96,22.69
+2018vapor,CHS District Hampton Roads Event sponsored by Newport News Shipbuilding,USA,VA,chs,district,3,2018-03-16,37,91,269,280,444,175.06,145.29,113.01,122.88,24.48
+2018waahs,PNW District Auburn Event,USA,WA,pnw,district,3,2018-03-16,35,85,258.4,262,467,216.19,148.91,110.73,126.69,29.1
+2018wayak,PNW District SunDome Event,USA,WA,pnw,district,3,2018-03-15,31,76,259.5,275,461,196.75,144.05,108.54,127.09,26.63
+2018cada,Sacramento Regional,USA,CA,,regional,4,2018-03-21,65,105,289.6,287,671,249.44,148.27,132,127.1,24.1
+2018cair,Orange County Regional,USA,CA,,regional,4,2018-03-21,52,102,269,275,563,197.26,145.02,116.14,120.68,25.77
+2018code,Colorado Regional,USA,CO,,regional,4,2018-03-21,52,111,291.8,287,576,243.56,173.94,125.41,135.35,36.21
+2018gacol,PCH District Columbus Event,USA,GA,pch,district,4,2018-03-22,33,82,234.4,228,488,222.67,126.87,101.64,116.23,30.12
+2018hiho,Hawaii Regional,USA,HI,,regional,4,2018-03-21,37,95,285.8,280,847,220.75,145.52,116.72,128.33,27.22
+2018iacf,Iowa Regional,USA,IA,,regional,4,2018-03-21,61,108,289.5,299,478,185.07,155.68,133.16,126.55,22.78
+2018inpla,IN District Plainfield Event sponsored by Toyota,USA,IN,fin,district,4,2018-03-23,35,86,329.1,334,1080,193.99,164.88,127.75,144.03,24.06
+2018lake,Bayou Regional,USA,LA,,regional,4,2018-03-21,55,98,265,260,500,190.64,158.54,116.63,121.99,25.84
+2018mdedg,CHS District Central Maryland Event sponsored by Leidos,USA,MD,chs,district,4,2018-03-23,38,93,298.5,296,563,202.9,159.13,113.97,128.87,29.8
+2018melew,NE District Pine Tree Event,USA,ME,ne,district,4,2018-03-22,40,94,298.3,296,555,213.44,157.56,128.88,136.44,27.54
+2018mibel,FIM District Belleville Event,USA,MI,fim,district,4,2018-03-22,41,98,293.3,293,500,191.74,158.5,116.54,130.02,27.7
+2018milan,FIM District Lansing Event,USA,MI,fim,district,4,2018-03-22,40,95,287.4,284,529,217.31,147.41,115.15,131.29,30.36
+2018mimid,FIM District Midland Event,USA,MI,fim,district,4,2018-03-22,40,95,285.1,297,473,179,152.15,116.12,124.73,24.42
+2018miwmi,FIM District West Michigan Event,USA,MI,fim,district,4,2018-03-22,40,96,298.8,305,533,198.46,164.47,120.5,135.18,28.76
+2018mxto,Laguna Regional,Mexico,,,regional,4,2018-03-21,41,91,249.2,247,652,179.57,130.4,108.35,116.25,18.75
+2018ncash,NC District UNC Asheville Event,USA,NC,fnc,district,4,2018-03-23,32,79,275.8,279,526,209.17,136.69,105.59,124.23,31.08
+2018njski,MAR District Montgomery Event,USA,NJ,fma,district,4,2018-03-23,39,93,317.4,322,626,231.79,157.87,128.74,137.06,31.57
+2018njtab,MAR District Seneca Event,USA,NJ,fma,district,4,2018-03-23,39,94,298.6,300,510,187.69,159.29,119.02,132.41,27.15
+2018nvlv,Las Vegas Regional,USA,NV,,regional,4,2018-03-21,44,103,304.9,308,521,194.68,164.52,128.22,133.62,27.77
+2018nysu,Hudson Valley Regional,USA,NY,,regional,4,2018-03-22,40,94,284.5,292,569,217.21,140.71,117.05,126.79,25.21
+2018onnyo,ONT District York University Event,Canada,ON,ont,district,4,2018-03-23,35,86,298.2,299,552,198.31,151.66,113.48,133.64,28.22
+2018onwat,ONT District University of Waterloo Event,Canada,ON,ont,district,4,2018-03-22,32,80,307.2,306,519,245.51,160.43,113.08,136.06,35.64
+2018paca,Greater Pittsburgh Regional,USA,PA,,regional,4,2018-03-21,52,95,301.8,308,585,201.89,164.15,130.24,134.01,26.75
+2018rismi,NE District Rhode Island Event,USA,RI,ne,district,4,2018-03-23,41,97,312.5,319,531,197.63,157.69,124.3,137.18,24.73
+2018tnkn,Smoky Mountains Regional,USA,TN,,regional,4,2018-03-21,50,99,293.7,287,549,182.57,150.68,130.12,128.29,22.86
+2018vabla,CHS District Southwest Virginia Event sponsored by Anton Paar,USA,VA,chs,district,4,2018-03-23,31,76,310.3,313,487,184.72,150.01,125.3,136.36,22.25
+2018wasno,PNW District Glacier Peak Event,USA,WA,pnw,district,4,2018-03-23,36,86,302.3,318,501,202.22,161.27,116.67,134.38,25.42
+2018waspo,PNW District West Valley Event,USA,WA,pnw,district,4,2018-03-22,28,73,278.8,280,503,191.23,144.96,106.58,128.96,28.04
+2018wimi,Wisconsin Regional,USA,WI,,regional,4,2018-03-21,55,107,291.3,299,480,216.74,164.67,133.42,133.67,25.21
+2018casj,Silicon Valley Regional,USA,CA,,regional,5,2018-03-28,60,105,303.5,300,540,260.1,162.21,131.49,131.71,30.32
+2018cave,Ventura Regional,USA,CA,,regional,5,2018-03-28,42,100,291.4,300,493,179.13,144.09,119.29,125.5,22.71
+2018chcmp,FIRST Chesapeake District Championship,USA,MD,chs,district_cmp,5,2018-03-28,60,135,318.2,319,532,211.22,174.55,156.83,151.64,20.83
+2018flwp,South Florida Regional ,USA,FL,,regional,5,2018-03-28,55,109,301.6,306,536,204.82,173.27,136.27,135.31,28.37
+2018gadul,PCH District Duluth Event,USA,GA,pch,district,5,2018-03-29,37,89,257.3,269,443,187.13,153.18,104.86,122.45,28.36
+2018idbo,Idaho Regional,USA,ID,,regional,5,2018-03-28,39,88,302.6,306,554,220.06,161.47,128.8,136.16,29.5
+2018inwla,IN District Tippecanoe Event,USA,IN,fin,district,5,2018-03-29,36,88,322.2,320,537,200.12,160.45,126.41,140.8,23.99
+2018iscmp,FIRST Israel District Championship,Israel,,isr,district_cmp,5,2018-03-27,45,100,329.3,339,555,221.34,174.96,139.24,146.47,27.02
+2018miken,FIM District East Kentwood Event,USA,MI,fim,district,5,2018-03-29,40,95,302.9,309,541,231.23,162.94,120.84,134.32,34.37
+2018miliv,FIM District Livonia Event,USA,MI,fim,district,5,2018-03-29,40,94,292.5,297,505,208.52,161.78,114.9,129.36,31.8
+2018mishe,FIM District Shepherd Event,USA,MI,fim,district,5,2018-03-29,41,99,286.7,285,635,195.01,155.35,118.82,128.36,26.75
+2018mitry,FIM District Troy Event,USA,MI,fim,district,5,2018-03-29,40,96,296.8,315,583,212.12,173.47,116.93,135.08,35.44
+2018mnmi,Medtronic Foundation Regional,USA,MN,,regional,5,2018-03-28,60,104,273,272,500,215.12,148.54,124.84,121.96,24.48
+2018mnmi2,Minnesota North Star Regional,USA,MN,,regional,5,2018-03-28,54,106,299.2,309,502,190.63,154.32,128.52,130.73,25.18
+2018ncwin,NC District Forsyth County Event,USA,NC,fnc,district,5,2018-03-29,32,79,251.5,251,566,176.26,139.69,102.3,118.44,26.33
+2018nhdur,NE District UNH Event,USA,NH,ne,district,5,2018-03-29,41,96,282.4,281,539,218.05,146.21,112.02,123.3,26.94
+2018ohcl,Buckeye Regional,USA,OH,,regional,5,2018-03-28,55,109,314.9,324,545,195.04,159.64,136.15,135.59,24.04
+2018okok,Oklahoma Regional ,USA,OK,,regional,5,2018-03-28,61,110,285.3,286,502,207.56,157,128.3,126.14,25.76
+2018onnob,ONT District North Bay Event,Canada,ON,ont,district,5,2018-03-29,32,79,310.2,293,592,218.96,148.48,111.34,133.92,34
+2018onwin,ONT District Windsor Essex Great Lakes Event,Canada,ON,ont,district,5,2018-03-29,37,90,293.9,288,611,246.55,162.64,116,135.2,38.55
+2018orlak,PNW District Lake Oswego Event,USA,OR,pnw,district,5,2018-03-29,36,86,295.5,293,545,201.06,141.83,116.61,128.38,26.12
+2018pahat,MAR District Hatboro-Horsham Event,USA,PA,fma,district,5,2018-03-29,32,79,315.6,314,522,236.85,158.76,121.62,141.84,30.99
+2018txel,El Paso Regional,USA,TX,,regional,5,2018-03-28,37,91,299,292,520,215.32,150.38,118.53,129.74,27.36
+2018waamv,PNW District Auburn Mountainview Event,USA,WA,pnw,district,5,2018-03-29,35,87,289.9,285,590,210.16,148.5,112.04,131.74,31.18
+2018abca,Canadian Rockies Regional,Canada,AB,,regional,6,2018-04-04,35,85,283,271,513,222.91,146.03,108.57,128.59,32.79
+2018azpx,Arizona West Regional,USA,AZ,,regional,6,2018-04-04,42,100,268.7,275,521,176.51,151.74,115.64,123.94,23.52
+2018caav,Aerospace Valley Regional,USA,CA,,regional,6,2018-04-04,36,94,315.3,325,539,211,157.54,124.54,140.12,30.43
+2018cafr,Central Valley Regional,USA,CA,,regional,6,2018-04-05,47,109,307.5,312,590,261.83,151.79,127.57,133.48,32.82
+2018cthar,NE District Hartford Event,USA,CT,ne,district,6,2018-04-06,41,97,315.1,317,554,234.73,154.81,126.48,134.05,33.2
+2018gacmp,Peachtree District State Championship,USA,GA,pch,district_cmp,6,2018-04-04,45,107,291.3,293,504,217.71,169.7,137.97,139.87,29.03
+2018ilch,Midwest Regional,USA,IL,,regional,6,2018-04-04,54,107,289.9,303,560,204.71,171.23,129.02,130.16,29.43
+2018mabos,NE District Greater Boston Event,USA,MA,ne,district,6,2018-04-06,42,100,288.5,285,517,221.23,169.18,118.98,130.57,31.12
+2018mialp,FIM District Alpena Event,USA,MI,fim,district,6,2018-04-05,40,95,286.1,287,506,194.81,144.14,119.09,124.73,23
+2018mifor,FIM District Forest Hills Event,USA,MI,fim,district,6,2018-04-05,39,94,306.8,313,535,236.13,162.47,121.08,138.67,34.68
+2018milak,FIM District Lakeview Event,USA,MI,fim,district,6,2018-04-05,40,96,297.5,304,573,202.09,157.04,115.9,128.52,28.74
+2018milsu,FIM District Lake Superior State University Event,USA,MI,fim,district,6,2018-04-05,40,96,281.3,279,500,187.78,148.79,119.54,126.12,25.59
+2018mimar,FIM District Marysville Event,USA,MI,fim,district,6,2018-04-05,40,95,301.8,300,515,223.84,161.22,126.73,132.63,27.71
+2018mrcmp,FIRST Mid-Atlantic District Championship,USA,PA,fma,district_cmp,6,2018-04-04,60,136,334.6,334,551,244.58,185.9,160.84,157.14,27.17
+2018nccmp,FIRST North Carolina State Championship,USA,NC,fnc,district_cmp,6,2018-04-06,32,79,316.2,327,678,214.78,170.17,126.1,147.76,32.67
+2018nyny,New York City Regional,USA,NY,,regional,6,2018-04-05,51,102,270.5,276,492,208.61,139.64,114.32,118.29,25.45
+2018onham,ONT District McMaster University Event,Canada,ON,ont,district,6,2018-04-06,38,91,332.5,326,573,255.52,173.25,125.23,143.29,37.68
+2018onlon,"ONT District Western University, Western Engineering Event",Canada,ON,ont,district,6,2018-04-06,38,92,308.7,299,684,178.84,142.76,116.79,126.04,19.98
+2018pncmp,Pacific Northwest District Championship,USA,OR,pnw,district_cmp,6,2018-04-04,64,145,327.9,328,512,219.24,186.11,161.57,155.99,24.91
+2018txpa,Lone Star South Regional,USA,TX,,regional,6,2018-04-04,30,86,268.1,258,494,235.32,144.44,102.44,131.66,36.45
+2018txsa,Alamo Regional,USA,TX,,regional,6,2018-04-04,51,101,264.2,256,488,193.15,144.64,113.55,118.51,21.25
+2018wila,Seven Rivers Regional,USA,WI,,regional,6,2018-04-04,53,108,312.2,309,615,204.23,170.59,141.31,138.19,26.21
+2018incmp,Indiana State Championship,USA,IN,fin,district_cmp,7,2018-04-12,32,80,342.9,350,526,196.71,174.51,139.28,155.49,23.95
+2018micmp,Michigan State Championship,USA,MI,fim,district_cmp,7,2018-04-14,13,9,324.9,325,430,240.54,192.92,,192.62,31.96
+2018micmp1,Michigan State Championship - DTE Energy Foundation Division,USA,MI,fim,district_cmp,7,2018-04-11,41,100,344.4,350,571,214.45,199.05,157.1,165.98,28.47
+2018micmp2,Michigan State Championship - Consumers Energy Division,USA,MI,fim,district_cmp,7,2018-04-11,40,98,343.7,349,520,231.06,192.19,156.62,164.45,26.56
+2018micmp3,Michigan State Championship - Ford Division,USA,MI,fim,district_cmp,7,2018-04-11,40,97,337.4,333,550,207.26,183.61,164.82,164,23.46
+2018micmp4,Michigan State Championship - Dow Division,USA,MI,fim,district_cmp,7,2018-04-11,40,97,336.1,340,538,239.6,178.16,158.91,163.26,25.66
+2018necmp,New England District Championship,USA,MA,ne,district_cmp,7,2018-04-11,64,143,340.9,340,545,249.77,201.03,166.17,164.38,27.38
+2018nyli,SBPLI Long Island Regional #1,USA,NY,,regional,7,2018-04-09,35,86,305.6,300,987,183.39,141.59,116.94,127.25,20.27
+2018nyli2,SBPLI Long Island Regional #2,USA,NY,,regional,7,2018-04-12,44,105,321.1,339,637,227.76,156.67,131.39,135.28,27.56
+2018oncmp,FIRST Ontario Provincial Championship,Canada,ON,ont,district_cmp,7,2018-04-14,6,2,382.5,398,423,260.4,,,194.37,49.85
+2018oncmp1,FIRST Ontario Provincial Championship - Science Division,Canada,ON,ont,district_cmp,7,2018-04-11,40,96,340,338,536,258.21,183.06,147.93,158.09,35.06
+2018oncmp2,FIRST Ontario Provincial Championship - Technology Division,Canada,ON,ont,district_cmp,7,2018-04-11,40,96,342.4,346,524,241.96,175.6,139.58,153.41,33.32
+2018arc,Archimedes Division,USA,MI,,champs_div,8,2018-04-25,68,130,341.5,345,605,230.17,193.94,168.93,160.94,26.45
+2018cars,Carson Division,USA,MI,,champs_div,8,2018-04-25,68,131,348.5,354,676,227.32,205.25,176.83,166.38,28.81
+2018carv,Carver Division,USA,TX,,champs_div,8,2018-04-18,68,131,331.6,327,574,219.25,186.32,159.01,149.58,28.41
+2018cmpmi,Einstein Field (Detroit),USA,MI,,einstein,8,2018-04-28,21,17,361.4,357,490,260.4,211.11,,198.19,33.42
+2018cmptx,Einstein Field (Houston),USA,TX,,einstein,8,2018-04-21,22,17,340.7,361,552,262.88,205.16,,189.61,36.81
+2018cur,Curie Division,USA,MI,,champs_div,8,2018-04-25,67,128,339.8,344,524,238.24,195.67,175.49,165.12,26.16
+2018dal,Daly Division,USA,MI,,champs_div,8,2018-04-25,68,130,347.7,351,540,240.5,203.09,173.06,162.71,31.62
+2018dar,Darwin Division,USA,MI,,champs_div,8,2018-04-25,67,130,349.2,354,651,217.66,201.34,179.51,165.81,29.02
+2018gal,Galileo Division,USA,TX,,champs_div,8,2018-04-18,68,131,314.9,314,519,220.67,196.97,164.6,149.57,33.12
+2018hop,Hopper Division,USA,TX,,champs_div,8,2018-04-18,68,130,331.4,325,727,265.71,191.36,164.89,153.17,31.54
+2018new,Newton Division,USA,TX,,champs_div,8,2018-04-18,67,126,337.3,348,698,258.1,200.64,168.7,152.93,37.57
+2018roe,Roebling Division,USA,TX,,champs_div,8,2018-04-18,67,127,322.2,329,585,230.64,185.62,154.39,146.3,29.28
+2018tes,Tesla Division,USA,MI,,champs_div,8,2018-04-25,67,129,342.6,346,555,260.79,203.11,178.99,167.84,30.69
+2018tur,Turing Division,USA,TX,,champs_div,8,2018-04-18,67,130,327.2,329,1035,219.71,201.4,174.47,160.8,31.13

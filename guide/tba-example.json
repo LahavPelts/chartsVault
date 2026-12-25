@@ -1,0 +1,122 @@
+[
+ {
+  "key": "2025iscmp_f1m1",
+  "event_key": "2025iscmp",
+  "comp_level": "f",
+  "set_number": 1,
+  "match_number": 1,
+  "time": 1743084540,
+  "actual_time": 1743084540,
+  "winning_alliance": "blue",
+  "alliances": {
+   "red": {
+    "score": 190,
+    "team_keys": [
+     "frc5654",
+     "frc1690",
+     "frc5990"
+    ]
+   },
+   "blue": {
+    "score": 218,
+    "team_keys": [
+     "frc5951",
+     "frc3339",
+     "frc4320"
+    ]
+   }
+  },
+  "score_breakdown": {
+   "red": {
+    "autoPoints": 72,
+    "foulPoints": 0,
+    "totalPoints": 190
+   },
+   "blue": {
+    "autoPoints": 51,
+    "foulPoints": 14,
+    "totalPoints": 218
+   }
+  }
+ },
+ {
+  "key": "2025iscmp_qm10",
+  "event_key": "2025iscmp",
+  "comp_level": "qm",
+  "set_number": 1,
+  "match_number": 10,
+  "time": 1742980320,
+  "actual_time": 1742980320,
+  "winning_alliance": "blue",
+  "alliances": {
+   "red": {
+    "score": 110,
+    "team_keys": [
+     "frc4416",
+     "frc5654",
+     "frc9740"
+    ]
+   },
+   "blue": {
+    "score": 142,
+    "team_keys": [
+     "frc4744",
+     "frc7067",
+     "frc5635"
+    ]
+   }
+  },
+  "score_breakdown": {
+   "red": {
+    "autoPoints": 25,
+    "foulPoints": 0,
+    "totalPoints": 110
+   },
+   "blue": {
+    "autoPoints": 32,
+    "foulPoints": 0,
+    "totalPoints": 142
+   }
+  }
+ },
+ {
+  "key": "2025iscmp_qm2",
+  "event_key": "2025iscmp",
+  "comp_level": "qm",
+  "set_number": 1,
+  "match_number": 2,
+  "time": 1742976480,
+  "actual_time": 1742976480,
+  "winning_alliance": "blue",
+  "alliances": {
+   "red": {
+    "score": 160,
+    "team_keys": [
+     "frc3083",
+     "frc5928",
+     "frc2630"
+    ]
+   },
+   "blue": {
+    "score": 164,
+    "team_keys": [
+     "frc4744",
+     "frc1937",
+     "frc3339"
+    ]
+   }
+  },
+  "score_breakdown": {
+   "red": {
+    "autoPoints": 44,
+    "foulPoints": 12,
+    "totalPoints": 160
+   },
+   "blue": {
+    "autoPoints": 37,
+    "foulPoints": 8,
+    "totalPoints": 164
+   }
+  }
+ }
+]

@@ -1,0 +1,206 @@
+event,match,match_number,team,alliance,period,goal,success,shots,zone,zone_name,zone_row,zone_col,zone_x_m,zone_y_m
+2016wasno,qm1,1,949,blue,auto,low,0,1,J,courtyard,3,2,4.06,2.01
+2016wasno,qm1,1,3681,red,teleop,low,1,1,,,,,,
+2016wasno,qm1,1,3681,red,teleop,low,0,4,X,left batter ramp,,,0.6,3.29
+2016wasno,qm1,1,2910,blue,teleop,low,1,2,B,courtyard,1,2,0.81,2.01
+2016wasno,qm3,3,2412,red,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm3,3,1778,blue,teleop,high,0,2,G,courtyard,2,4,2.44,4.7
+2016wasno,qm3,3,3684,blue,teleop,high,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm4,4,4915,blue,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm4,4,3663,red,teleop,high,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm5,5,3268,blue,teleop,high,0,2,E,courtyard,2,2,2.44,2.01
+2016wasno,qm5,5,5495,red,teleop,high,0,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm5,5,3826,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm6,6,2522,red,auto,high,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm6,6,2522,red,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm6,6,2522,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm7,7,2412,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm7,7,4915,red,teleop,high,1,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm8,8,949,blue,teleop,low,0,1,C,courtyard,1,5,0.81,6.04
+2016wasno,qm8,8,3663,blue,teleop,high,1,4,G,courtyard,2,4,2.44,4.7
+2016wasno,qm8,8,3663,blue,teleop,high,0,2,C,courtyard,1,5,0.81,6.04
+2016wasno,qm9,9,2910,red,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm9,9,2522,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm9,9,2522,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm10,10,1778,red,teleop,high,1,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm10,10,1778,red,teleop,high,0,2,L,courtyard,3,4,4.06,4.7
+2016wasno,qm10,10,4205,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm11,11,3826,blue,teleop,high,1,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm11,11,3826,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm11,11,4089,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm12,12,5495,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm12,12,5588,blue,auto,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm13,13,3223,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm13,13,4915,red,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm14,14,2928,blue,teleop,high,0,1,A,courtyard,1,1,0.81,0.67
+2016wasno,qm14,14,3663,red,teleop,high,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm14,14,3663,red,teleop,high,0,1,A,courtyard,1,1,0.81,0.67
+2016wasno,qm15,15,4180,blue,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm15,15,4180,blue,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm15,15,5588,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm15,15,2910,blue,teleop,low,0,1,F,courtyard,2,3,2.44,3.35
+2016wasno,qm16,16,4077,blue,teleop,high,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm16,16,4089,red,teleop,high,0,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm16,16,4089,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm16,16,3070,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm17,17,3268,red,teleop,high,1,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm17,17,3268,red,teleop,high,0,2,B,courtyard,1,2,0.81,2.01
+2016wasno,qm17,17,2930,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm17,17,1258,blue,teleop,high,0,1,H,courtyard,2,5,2.44,6.04
+2016wasno,qm17,17,1258,blue,teleop,low,1,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm17,17,2976,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm17,17,2976,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm18,18,5495,blue,teleop,high,0,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm18,18,568,red,teleop,low,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm18,18,3223,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm18,18,3684,red,teleop,high,1,2,E,courtyard,2,2,2.44,2.01
+2016wasno,qm19,19,2903,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm19,19,4681,blue,teleop,high,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm19,19,4030,red,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm20,20,4180,blue,teleop,high,1,1,K,courtyard,3,3,4.06,3.35
+2016wasno,qm20,20,4309,red,teleop,high,0,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm20,20,4309,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm21,21,5495,red,teleop,high,1,1,A,courtyard,1,1,0.81,0.67
+2016wasno,qm21,21,5495,red,teleop,high,0,1,A,courtyard,1,1,0.81,0.67
+2016wasno,qm21,21,3826,red,teleop,high,1,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm21,21,3826,red,teleop,high,0,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm21,21,4915,red,teleop,high,1,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm23,23,4089,blue,teleop,low,1,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm23,23,4205,blue,teleop,low,0,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm24,24,2522,red,auto,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm24,24,2522,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm24,24,3684,blue,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm24,24,3684,blue,teleop,high,0,2,F,courtyard,2,3,2.44,3.35
+2016wasno,qm25,25,1778,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm26,26,4683,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm26,26,4180,blue,teleop,high,0,2,B,courtyard,1,2,0.81,2.01
+2016wasno,qm27,27,4681,red,teleop,low,0,2,G,courtyard,2,4,2.44,4.7
+2016wasno,qm28,28,5495,blue,teleop,high,0,1,A,courtyard,1,1,0.81,0.67
+2016wasno,qm28,28,1778,red,teleop,high,1,4,G,courtyard,2,4,2.44,4.7
+2016wasno,qm29,29,3684,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm29,29,4309,blue,teleop,high,0,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm29,29,2928,blue,teleop,high,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm30,30,492,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm30,30,492,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm30,30,3826,red,teleop,high,1,2,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm30,30,3826,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm31,31,2522,red,teleop,high,0,2,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm32,32,3663,red,teleop,high,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm32,32,3663,red,teleop,high,0,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm32,32,4089,red,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm32,32,4681,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm33,33,5495,blue,teleop,high,0,2,A,courtyard,1,1,0.81,0.67
+2016wasno,qm33,33,2910,red,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm33,33,5588,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm34,34,4030,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm35,35,3663,red,teleop,high,1,1,C,courtyard,1,5,0.81,6.04
+2016wasno,qm35,35,3826,blue,teleop,high,1,2,G,courtyard,2,4,2.44,4.7
+2016wasno,qm35,35,3826,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm36,36,2928,red,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm36,36,492,red,teleop,low,1,3,X,left batter ramp,,,0.6,3.29
+2016wasno,qm36,36,2522,blue,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm37,37,3070,red,teleop,high,0,1,D,courtyard,2,1,2.44,0.67
+2016wasno,qm37,37,4180,blue,teleop,high,1,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm37,37,1778,blue,teleop,high,0,4,G,courtyard,2,4,2.44,4.7
+2016wasno,qm39,39,4681,blue,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm39,39,4681,blue,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm40,40,3826,blue,teleop,high,1,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm40,40,3826,blue,teleop,high,0,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm40,40,3826,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm41,41,2522,blue,teleop,high,1,2,L,courtyard,3,4,4.06,4.7
+2016wasno,qm41,41,2522,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm41,41,4180,blue,teleop,high,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm42,42,4089,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm42,42,2412,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm42,42,3663,blue,teleop,high,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm42,42,3663,blue,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm43,43,1258,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm43,43,1258,red,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm43,43,4682,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm43,43,4205,blue,teleop,high,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm43,43,4205,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm43,43,4205,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm44,44,2930,red,teleop,high,1,2,B,courtyard,1,2,0.81,2.01
+2016wasno,qm44,44,4915,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm45,45,3684,blue,teleop,high,1,3,G,courtyard,2,4,2.44,4.7
+2016wasno,qm45,45,3684,blue,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm45,45,949,blue,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm45,45,949,blue,teleop,low,1,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm45,45,4309,blue,teleop,low,1,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm46,46,4205,red,teleop,high,0,1,K,courtyard,3,3,4.06,3.35
+2016wasno,qm47,47,4915,blue,teleop,high,0,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm47,47,2910,blue,teleop,low,1,4,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm47,47,3826,red,teleop,high,1,2,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm47,47,3826,red,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm47,47,2412,red,teleop,low,1,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm48,48,1778,red,teleop,high,0,2,E,courtyard,2,2,2.44,2.01
+2016wasno,qm48,48,4089,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm48,48,2930,red,teleop,high,0,3,C,courtyard,1,5,0.81,6.04
+2016wasno,qm48,48,1258,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm48,48,1258,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm50,50,3684,red,teleop,high,1,2,E,courtyard,2,2,2.44,2.01
+2016wasno,qm50,50,3684,red,teleop,high,0,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm51,51,2412,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm51,51,2412,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm52,52,2910,red,teleop,low,1,3,X,left batter ramp,,,0.6,3.29
+2016wasno,qm52,52,2910,red,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm52,52,2930,red,teleop,high,1,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm52,52,2930,red,teleop,high,0,3,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm52,52,4180,blue,teleop,high,0,1,E,courtyard,2,2,2.44,2.01
+2016wasno,qm53,53,5495,blue,teleop,high,0,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm53,53,2522,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm53,53,2522,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm53,53,4089,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm54,54,1258,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm54,54,4681,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm55,55,3663,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm55,55,3663,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm55,55,3684,blue,teleop,high,1,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm55,55,3684,blue,teleop,high,0,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm55,55,4682,red,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm56,56,4309,red,teleop,high,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm56,56,4205,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm57,57,949,red,teleop,high,1,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm57,57,3826,red,teleop,low,1,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm57,57,5588,red,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm57,57,5588,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm58,58,1258,red,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm58,58,3681,red,teleop,low,1,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm58,58,3681,red,teleop,low,0,3,X,left batter ramp,,,0.6,3.29
+2016wasno,qm59,59,2910,blue,teleop,low,1,4,X,left batter ramp,,,0.6,3.29
+2016wasno,qm59,59,4682,blue,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm59,59,4089,red,teleop,high,0,1,L,courtyard,3,4,4.06,4.7
+2016wasno,qm60,60,3663,red,teleop,low,1,5,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm60,60,2522,red,teleop,high,0,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm60,60,2522,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm61,61,4205,blue,teleop,high,0,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm61,61,4205,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm61,61,949,red,teleop,high,0,1,C,courtyard,1,5,0.81,6.04
+2016wasno,qm62,62,5495,blue,teleop,high,0,1,B,courtyard,1,2,0.81,2.01
+2016wasno,qm62,62,2412,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm62,62,1778,blue,teleop,high,1,3,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm62,62,1778,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm62,62,3826,red,teleop,high,1,1,Y,centre batter ramp,,,1.2,4.33
+2016wasno,qm62,62,3826,red,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm62,62,3826,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm63,63,5588,red,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm63,63,3684,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm65,65,4682,blue,teleop,low,1,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm65,65,2660,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm65,65,1778,red,teleop,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm66,66,4915,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm66,66,4915,blue,teleop,low,0,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm66,66,3663,blue,teleop,low,1,3,X,left batter ramp,,,0.6,3.29
+2016wasno,qm66,66,3663,blue,teleop,low,0,2,X,left batter ramp,,,0.6,3.29
+2016wasno,qm67,67,949,red,teleop,high,0,2,F,courtyard,2,3,2.44,3.35
+2016wasno,qm67,67,2412,red,teleop,low,1,3,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm67,67,492,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm67,67,3268,blue,teleop,high,0,1,D,courtyard,2,1,2.44,0.67
+2016wasno,qm69,69,4077,red,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm69,69,568,blue,teleop,low,1,1,X,left batter ramp,,,0.6,3.29
+2016wasno,qm69,69,1258,red,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm69,69,1258,red,teleop,low,0,1,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm69,69,2522,blue,auto,high,0,1,G,courtyard,2,4,2.44,4.7
+2016wasno,qm69,69,2522,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm70,70,3826,blue,teleop,low,1,2,Z,right batter ramp,,,0.6,5.37
+2016wasno,qm70,70,2930,red,teleop,high,0,2,Y,centre batter ramp,,,1.2,4.33

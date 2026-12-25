@@ -1,0 +1,1162 @@
+{
+ "year": 2023,
+ "game": "CHARGED UP",
+ "tagline": "Robots placed cones and cubes on a three-row grid, linked neighbouring nodes, and balanced together on a tilting charge station.",
+ "pieces": [
+  {
+   "key": "cone",
+   "label": "Cone",
+   "plural": "Cones"
+  },
+  {
+   "key": "cube",
+   "label": "Cube",
+   "plural": "Cubes"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 30,
+  "totalSec": 150,
+  "note": "The endgame is the last 30 s of teleop, not extra time. There is a 3 s pause between auto and teleop. The charge station is judged 3 s after auto and again 3 s after the end of the match, together with parking. Pieces that settle in those 3 s still count."
+ },
+ "scoring": [
+  {
+   "key": "auto_mobility",
+   "phase": "auto",
+   "action": "Leave the community",
+   "points": 3,
+   "unit": "per robot",
+   "note": "The robot has to end up completely outside its own community at some point in auto."
+  },
+  {
+   "key": "auto_piece_low",
+   "phase": "auto",
+   "action": "Piece in a bottom-row (hybrid) node",
+   "points": 3,
+   "unit": "per piece",
+   "note": "Cone or cube. An auto piece that is knocked out in teleop loses its auto value unless the node is refilled."
+  },
+  {
+   "key": "auto_piece_mid",
+   "phase": "auto",
+   "action": "Piece in a middle node",
+   "points": 4,
+   "unit": "per piece",
+   "note": "Cones on poles, cubes on shelves."
+  },
+  {
+   "key": "auto_piece_high",
+   "phase": "auto",
+   "action": "Piece in a top node",
+   "points": 6,
+   "unit": "per piece",
+   "note": "Cones on poles, cubes on shelves."
+  },
+  {
+   "key": "auto_docked",
+   "phase": "auto",
+   "action": "Docked, charge station not level",
+   "points": 8,
+   "unit": "per robot (one robot counts)",
+   "note": "Only a single robot per alliance can earn auto charge station points."
+  },
+  {
+   "key": "auto_engaged",
+   "phase": "auto",
+   "action": "Docked and engaged",
+   "points": 12,
+   "unit": "per robot (one robot counts)",
+   "note": "Station level with every contacting alliance robot docked. Replaces the 8, does not add to it."
+  },
+  {
+   "key": "tele_piece_low",
+   "phase": "teleop",
+   "action": "Piece in a bottom-row (hybrid) node",
+   "points": 2,
+   "unit": "per piece",
+   "note": "Cone or cube."
+  },
+  {
+   "key": "tele_piece_mid",
+   "phase": "teleop",
+   "action": "Piece in a middle node",
+   "points": 3,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_piece_high",
+   "phase": "teleop",
+   "action": "Piece in a top node",
+   "points": 5,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "link",
+   "phase": "teleop",
+   "action": "Link: three neighbouring filled nodes in one row",
+   "points": 5,
+   "unit": "per link",
+   "note": "Judged on the final grid; each node belongs to at most one link, so a row holds three and an alliance nine at most. The three pieces may come from auto or teleop."
+  },
+  {
+   "key": "supercharged_node",
+   "phase": "teleop",
+   "action": "Supercharged node: a node with more than one piece, once all 27 nodes are full",
+   "points": 3,
+   "unit": "per node",
+   "note": "Added by Team Update 21 (11 April 2023), so among official events it was only used at the FIRST Championship. Worth the same in every row. The extra piece must fit that kind of node, and a node counts once however many extra pieces it holds."
+  },
+  {
+   "key": "endgame_park",
+   "phase": "endgame",
+   "action": "Parked in the community",
+   "points": 2,
+   "unit": "per robot",
+   "note": "Fully inside the community and not docked when the match settles."
+  },
+  {
+   "key": "endgame_docked",
+   "phase": "endgame",
+   "action": "Docked, charge station not level",
+   "points": 6,
+   "unit": "per robot",
+   "note": "Up to three robots."
+  },
+  {
+   "key": "endgame_engaged",
+   "phase": "endgame",
+   "action": "Docked and engaged",
+   "points": 10,
+   "unit": "per robot",
+   "note": "Up to three robots, so 30 points for a triple engage. If an opponent touches a robot on the station in the endgame, or moves the station, the robots on it at that moment count as docked and engaged."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 2,
+   "rule": "Finish the qualification match with more points than the opponent.",
+   "note": "No ranking points in playoffs. Most a team can earn in one match is 4."
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level on points.",
+   "note": ""
+  },
+  {
+   "key": "sustainability",
+   "label": "Sustainability bonus (links)",
+   "rp": 1,
+   "rule": "Complete at least 5 links. If both alliances place 3 or more pieces on their own co-op grid, the requirement drops to 4 links for both.",
+   "note": "Raised by Team Update 21 (11 April 2023) to 6 links, or 5 with co-op. All regionals, district events and district championships were over by 8 April, so 5/4 applies to them and 6/5 to the FIRST Championship. An alliance also gets the bonus when an opponent robot moves one of its scored pieces out of a node (rule G405)."
+  },
+  {
+   "key": "activation",
+   "label": "Activation bonus (charge station)",
+   "rp": 1,
+   "rule": "Earn at least 26 charge station points across auto and endgame combined. Parking and mobility do not count towards it.",
+   "note": "Unchanged all season. Example: one auto engage (12) plus two endgame engages (20) is enough; three endgame engages alone (30) are too."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Foul (points go to the opponent)",
+   "points": 5
+  },
+  {
+   "label": "Tech foul (points go to the opponent)",
+   "points": 12
+  }
+ ],
+ "field": {
+  "lengthM": 16.54175,
+  "widthM": 8.0137,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "AprilTags and overall size are the published WPILib values. Tape lines, grids, charge stations, node centres, cable protectors, staging marks and double substations come from the official drawings and are good to a few centimetres. Approximate: the position of the barrier along x, the depth of the single substation chute (drawn as a thin strip along the guardrail) and all circle sizes. The field is mirrored, not rotated: red is blue reflected across the centre line with the same y. Node columns run 1 to 9 the way the official data numbers them, left to right when facing the grid from the field, so blue column 1 is at the scoring-table side (low y) and red column 1 is at the loading-zone side (high y).",
+  "elements": [
+   {
+    "key": "blue_community",
+    "label": "Blue community",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      5.487
+     ],
+     [
+      3.362,
+      5.487
+     ],
+     [
+      3.362,
+      4.029
+     ],
+     [
+      4.909,
+      4.029
+     ],
+     [
+      4.909,
+      0.0
+     ]
+    ]
+   },
+   {
+    "key": "red_community",
+    "label": "Red community",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      16.542,
+      0.0
+     ],
+     [
+      16.542,
+      5.487
+     ],
+     [
+      13.179,
+      5.487
+     ],
+     [
+      13.179,
+      4.029
+     ],
+     [
+      11.633,
+      4.029
+     ],
+     [
+      11.633,
+      0.0
+     ]
+    ]
+   },
+   {
+    "key": "blue_loading_zone",
+    "label": "Blue loading zone",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      16.542,
+      5.497
+     ],
+     [
+      16.542,
+      8.014
+     ],
+     [
+      9.83,
+      8.014
+     ],
+     [
+      9.83,
+      6.731
+     ],
+     [
+      13.183,
+      6.731
+     ],
+     [
+      13.183,
+      5.497
+     ]
+    ]
+   },
+   {
+    "key": "red_loading_zone",
+    "label": "Red loading zone",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      0.0,
+      5.497
+     ],
+     [
+      0.0,
+      8.014
+     ],
+     [
+      6.712,
+      8.014
+     ],
+     [
+      6.712,
+      6.731
+     ],
+     [
+      3.359,
+      6.731
+     ],
+     [
+      3.359,
+      5.497
+     ]
+    ]
+   },
+   {
+    "key": "blue_grid_outer_table_side",
+    "label": "Blue outer grid, scoring-table side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.378,
+    "h": 1.905
+   },
+   {
+    "key": "red_grid_outer_table_side",
+    "label": "Red outer grid, scoring-table side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.164,
+    "y": 0.0,
+    "w": 1.378,
+    "h": 1.905
+   },
+   {
+    "key": "blue_grid_coop",
+    "label": "Blue co-op grid",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 1.905,
+    "w": 1.378,
+    "h": 1.676
+   },
+   {
+    "key": "red_grid_coop",
+    "label": "Red co-op grid",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.164,
+    "y": 1.905,
+    "w": 1.378,
+    "h": 1.676
+   },
+   {
+    "key": "blue_grid_outer_loading_side",
+    "label": "Blue outer grid, loading-zone side",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 3.581,
+    "w": 1.378,
+    "h": 1.906
+   },
+   {
+    "key": "red_grid_outer_loading_side",
+    "label": "Red outer grid, loading-zone side",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.164,
+    "y": 3.581,
+    "w": 1.378,
+    "h": 1.906
+   },
+   {
+    "key": "blue_charge_station",
+    "label": "Blue charge station",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 2.919,
+    "y": 1.509,
+    "w": 1.938,
+    "h": 2.47
+   },
+   {
+    "key": "red_charge_station",
+    "label": "Red charge station",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 11.684,
+    "y": 1.509,
+    "w": 1.938,
+    "h": 2.47
+   },
+   {
+    "key": "blue_cable_protector",
+    "label": "Blue cable protector (bump)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 3.797,
+    "y": 0.0,
+    "w": 0.178,
+    "h": 1.509
+   },
+   {
+    "key": "red_cable_protector",
+    "label": "Red cable protector (bump)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 12.567,
+    "y": 0.0,
+    "w": 0.178,
+    "h": 1.509
+   },
+   {
+    "key": "blue_barrier",
+    "label": "Blue barrier between community and loading zone",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 1.127,
+    "y": 5.284,
+    "w": 2.235,
+    "h": 0.406
+   },
+   {
+    "key": "red_barrier",
+    "label": "Red barrier between community and loading zone",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 13.179,
+    "y": 5.284,
+    "w": 2.235,
+    "h": 0.406
+   },
+   {
+    "key": "blue_double_substation",
+    "label": "Blue double substation",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 16.186,
+    "y": 5.531,
+    "w": 0.356,
+    "h": 2.438
+   },
+   {
+    "key": "red_double_substation",
+    "label": "Red double substation",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 0.0,
+    "y": 5.531,
+    "w": 0.356,
+    "h": 2.438
+   },
+   {
+    "key": "blue_single_substation",
+    "label": "Blue single substation chute",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 13.931,
+    "y": 7.912,
+    "w": 0.578,
+    "h": 0.102
+   },
+   {
+    "key": "red_single_substation",
+    "label": "Red single substation chute",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 2.033,
+    "y": 7.912,
+    "w": 0.578,
+    "h": 0.102
+   },
+   {
+    "key": "blue_node_low_1",
+    "label": "Blue low node 1 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 0.513,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_2",
+    "label": "Blue low node 2 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_3",
+    "label": "Blue low node 3 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 1.63,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_4",
+    "label": "Blue low node 4 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 2.189,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_5",
+    "label": "Blue low node 5 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_6",
+    "label": "Blue low node 6 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 3.307,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_7",
+    "label": "Blue low node 7 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 3.866,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_8",
+    "label": "Blue low node 8 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_low_9",
+    "label": "Blue low node 9 (any piece)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.197,
+    "y": 4.983,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_mid_1",
+    "label": "Blue mid node 1 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 0.513,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_mid_2",
+    "label": "Blue mid node 2 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_mid_3",
+    "label": "Blue mid node 3 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 1.63,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_mid_4",
+    "label": "Blue mid node 4 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 2.189,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_mid_5",
+    "label": "Blue mid node 5 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_mid_6",
+    "label": "Blue mid node 6 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 3.307,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_mid_7",
+    "label": "Blue mid node 7 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 3.866,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_mid_8",
+    "label": "Blue mid node 8 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_mid_9",
+    "label": "Blue mid node 9 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.8,
+    "y": 4.983,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_1",
+    "label": "Blue high node 1 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 0.513,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_2",
+    "label": "Blue high node 2 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_high_3",
+    "label": "Blue high node 3 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 1.63,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_4",
+    "label": "Blue high node 4 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 2.189,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_5",
+    "label": "Blue high node 5 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_high_6",
+    "label": "Blue high node 6 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 3.307,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_7",
+    "label": "Blue high node 7 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 3.866,
+    "r": 0.06
+   },
+   {
+    "key": "blue_node_high_8",
+    "label": "Blue high node 8 (cube)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "blue_node_high_9",
+    "label": "Blue high node 9 (cone)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 0.368,
+    "y": 4.983,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_low_9",
+    "label": "Red low node 9 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 0.513,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_8",
+    "label": "Red low node 8 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_7",
+    "label": "Red low node 7 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 1.63,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_6",
+    "label": "Red low node 6 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 2.189,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_5",
+    "label": "Red low node 5 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_4",
+    "label": "Red low node 4 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 3.307,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_3",
+    "label": "Red low node 3 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 3.866,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_2",
+    "label": "Red low node 2 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_low_1",
+    "label": "Red low node 1 (any piece)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.345,
+    "y": 4.983,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_mid_9",
+    "label": "Red mid node 9 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 0.513,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_mid_8",
+    "label": "Red mid node 8 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_mid_7",
+    "label": "Red mid node 7 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 1.63,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_mid_6",
+    "label": "Red mid node 6 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 2.189,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_mid_5",
+    "label": "Red mid node 5 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_mid_4",
+    "label": "Red mid node 4 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 3.307,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_mid_3",
+    "label": "Red mid node 3 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 3.866,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_mid_2",
+    "label": "Red mid node 2 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_mid_1",
+    "label": "Red mid node 1 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.742,
+    "y": 4.983,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_9",
+    "label": "Red high node 9 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 0.513,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_8",
+    "label": "Red high node 8 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 1.072,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_high_7",
+    "label": "Red high node 7 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 1.63,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_6",
+    "label": "Red high node 6 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 2.189,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_5",
+    "label": "Red high node 5 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 2.748,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_high_4",
+    "label": "Red high node 4 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 3.307,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_3",
+    "label": "Red high node 3 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 3.866,
+    "r": 0.06
+   },
+   {
+    "key": "red_node_high_2",
+    "label": "Red high node 2 (cube)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 4.424,
+    "r": 0.12
+   },
+   {
+    "key": "red_node_high_1",
+    "label": "Red high node 1 (cone)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 16.173,
+    "y": 4.983,
+    "r": 0.06
+   },
+   {
+    "key": "centre_line",
+    "label": "Centre line",
+    "alliance": "neutral",
+    "shape": "rect",
+    "x": 8.246,
+    "y": 0.0,
+    "w": 0.05,
+    "h": 8.014
+   },
+   {
+    "key": "blue_staged_piece_1",
+    "label": "Staged piece mark 1, blue side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.068,
+    "y": 0.919,
+    "r": 0.1
+   },
+   {
+    "key": "blue_staged_piece_2",
+    "label": "Staged piece mark 2, blue side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.068,
+    "y": 2.138,
+    "r": 0.1
+   },
+   {
+    "key": "blue_staged_piece_3",
+    "label": "Staged piece mark 3, blue side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.068,
+    "y": 3.358,
+    "r": 0.1
+   },
+   {
+    "key": "blue_staged_piece_4",
+    "label": "Staged piece mark 4, blue side",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.068,
+    "y": 4.577,
+    "r": 0.1
+   },
+   {
+    "key": "red_staged_piece_1",
+    "label": "Staged piece mark 1, red side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.474,
+    "y": 0.919,
+    "r": 0.1
+   },
+   {
+    "key": "red_staged_piece_2",
+    "label": "Staged piece mark 2, red side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.474,
+    "y": 2.138,
+    "r": 0.1
+   },
+   {
+    "key": "red_staged_piece_3",
+    "label": "Staged piece mark 3, red side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.474,
+    "y": 3.358,
+    "r": 0.1
+   },
+   {
+    "key": "red_staged_piece_4",
+    "label": "Staged piece mark 4, red side",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.474,
+    "y": 4.577,
+    "r": 0.1
+   },
+   {
+    "key": "tag_1",
+    "label": "AprilTag 1",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.514,
+    "y": 1.072,
+    "r": 0.08
+   },
+   {
+    "key": "tag_2",
+    "label": "AprilTag 2",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.514,
+    "y": 2.748,
+    "r": 0.08
+   },
+   {
+    "key": "tag_3",
+    "label": "AprilTag 3",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 15.514,
+    "y": 4.424,
+    "r": 0.08
+   },
+   {
+    "key": "tag_4",
+    "label": "AprilTag 4",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 16.179,
+    "y": 6.75,
+    "r": 0.08
+   },
+   {
+    "key": "tag_5",
+    "label": "AprilTag 5",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 0.362,
+    "y": 6.75,
+    "r": 0.08
+   },
+   {
+    "key": "tag_6",
+    "label": "AprilTag 6",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.027,
+    "y": 4.424,
+    "r": 0.08
+   },
+   {
+    "key": "tag_7",
+    "label": "AprilTag 7",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.027,
+    "y": 2.748,
+    "r": 0.08
+   },
+   {
+    "key": "tag_8",
+    "label": "AprilTag 8",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 1.027,
+    "y": 1.072,
+    "r": 0.08
+   }
+  ]
+ },
+ "strategy": [
+  "One more cycle or the charge station: an engaged robot is worth 10, as much as two top-row pieces in teleop, but getting two or three robots balanced costs time and one slip costs the whole alliance. Weaker robots sometimes waited on the station early so stronger partners could keep cycling.",
+  "Height or links: a top node pays 5 and a bottom node 2, yet any three neighbours in a row add 5 and count towards the links ranking point, so quick bottom-row cycles that finish a link could beat scattered top-row pieces.",
+  "Cones, cubes or both: cubes were easier to handle but only fit 6 of the 18 upper nodes, so cube-only robots leaned on the bottom row while a robot that handled both could finish any link.",
+  "Where to collect: the double substation shelf was reliable but crowded, the single substation chute let a robot slip past waiting partners, and floor pickup opened up auto pieces and dropped pieces at the price of a harder intake.",
+  "Auto route: starting on the open side made two and three piece autos practical, the cable-protector side had a bump to cross, and the middle start suited one piece plus an engage worth 12.",
+  "Co-op grid: three pieces in the middle grid lowered the links target for both alliances, which also helps the opponent you are ranked against.",
+  "Defence or scoring: the open midfield offered few pinch points and contact near an opponent community or loading zone risked fouls, so a defender had to prevent more than the pieces it gave up placing.",
+  "Saving a link for the end: some alliances held back the last piece of several links to hide their true score, at the risk of running out of time."
+ ],
+ "sources": [
+  {
+   "title": "2023 FIRST Robotics Competition Game Manual (final version)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2023/Manual/2023FRCGameManual.pdf"
+  },
+  {
+   "title": "2023 Team Updates, combined",
+   "url": "https://firstfrc.blob.core.windows.net/frc2023/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+  },
+  {
+   "title": "2023 Layout and Marking Diagram",
+   "url": "https://firstfrc.blob.core.windows.net/frc2023/FieldAssets/2023LayoutMarkingDiagram.pdf"
+  },
+  {
+   "title": "WPILib 2023 AprilTag layout (release v2023.4.3)",
+   "url": "https://raw.githubusercontent.com/wpilibsuite/allwpilib/v2023.4.3/apriltag/src/main/native/resources/edu/wpi/first/apriltag/2023-chargedup.json"
+  },
+  {
+   "title": "FRC 6328 RobotCode2023, FieldConstants.java",
+   "url": "https://raw.githubusercontent.com/Mechanical-Advantage/RobotCode2023/main/src/main/java/org/littletonrobotics/frc2023/FieldConstants.java"
+  },
+  {
+   "title": "Charged Up (FIRST), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charged_Up_(FIRST)"
+  },
+  {
+   "title": "FRC 111 WildStang, 2023 scouting data with official match results",
+   "url": "https://github.com/wildstang/2023_scouting_data"
+  },
+  {
+   "title": "What have you learned from week 1 competitions? (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/428710"
+  },
+  {
+   "title": "The Charged Up Retrospective (Chief Delphi)",
+   "url": "https://www.chiefdelphi.com/t/443693"
+  }
+ ]
+}

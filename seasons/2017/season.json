@@ -1,0 +1,688 @@
+{
+  "year": 2017,
+  "game": "FIRST STEAMWORKS",
+  "tagline": "Robots carried gears to an airship to start its rotors, shot plastic balls into a boiler to build steam pressure, and climbed ropes before time ran out.",
+  "pieces": [
+    {
+      "key": "gear",
+      "label": "Gear",
+      "plural": "Gears"
+    },
+    {
+      "key": "fuel",
+      "label": "Fuel",
+      "plural": "Fuel"
+    }
+  ],
+  "timing": {
+    "autoSec": 15,
+    "teleopSec": 135,
+    "endgameSec": 30,
+    "totalSec": 150,
+    "note": "The 135 s of teleop include the last 30 s. The manual does not name a separate endgame; 30 s is when touchpads go live and opponents' ropes become protected."
+  },
+  "scoring": [
+    {
+      "key": "auto_mobility",
+      "phase": "auto",
+      "action": "Cross the base line",
+      "points": 5,
+      "unit": "per robot",
+      "note": "Bumpers must break the line's vertical plane before auto ends."
+    },
+    {
+      "key": "auto_fuel_high",
+      "phase": "auto",
+      "action": "Fuel in high goal",
+      "points": 1,
+      "unit": "per piece",
+      "note": "One ball is 1 kPa, and each whole kPa is 1 point. Part-kPa carries into teleop."
+    },
+    {
+      "key": "auto_fuel_low",
+      "phase": "auto",
+      "action": "Fuel in low goal",
+      "points": 1,
+      "unit": "per 3 pieces",
+      "note": "Three balls make 1 kPa."
+    },
+    {
+      "key": "auto_rotor",
+      "phase": "auto",
+      "action": "Rotor turning in auto",
+      "points": 60,
+      "unit": "per rotor",
+      "note": "A rotor started in auto keeps turning and does not score again in teleop. It needs a gear from a robot, because the reserve gear may not be used until teleop."
+    },
+    {
+      "key": "teleop_fuel_high",
+      "phase": "teleop",
+      "action": "Fuel in high goal",
+      "points": 1,
+      "unit": "per 3 pieces",
+      "note": "Three balls make 1 kPa."
+    },
+    {
+      "key": "teleop_fuel_low",
+      "phase": "teleop",
+      "action": "Fuel in low goal",
+      "points": 1,
+      "unit": "per 9 pieces",
+      "note": "Nine balls make 1 kPa."
+    },
+    {
+      "key": "teleop_rotor",
+      "phase": "teleop",
+      "action": "Rotor turning in teleop",
+      "points": 40,
+      "unit": "per rotor",
+      "note": "Rotors start in order. Gears placed by pilots: 1, 2, 4, then 6, so 1, 3, 7 and 13 in total. One reserve gear waits on the airship, so robots need to deliver 0, 2, 6 and 12 in teleop."
+    },
+    {
+      "key": "takeoff",
+      "phase": "endgame",
+      "action": "Climb and hold the touchpad",
+      "points": 50,
+      "unit": "per robot",
+      "note": "Touchpad must be pressed as the match ends. From Team Update 15 a robot had to climb a rope to earn it. Up to three per alliance."
+    },
+    {
+      "key": "playoff_pressure_bonus",
+      "phase": "teleop",
+      "action": "Reach 40 kPa (playoffs only)",
+      "points": 20,
+      "unit": "per alliance",
+      "note": "Replaces the ranking point, which does not exist in playoffs."
+    },
+    {
+      "key": "playoff_rotor_bonus",
+      "phase": "teleop",
+      "action": "All four rotors turning (playoffs only)",
+      "points": 100,
+      "unit": "per alliance",
+      "note": "Replaces the ranking point, which does not exist in playoffs."
+    }
+  ],
+  "rankingPoints": [
+    {
+      "key": "win",
+      "label": "Win",
+      "rp": 2,
+      "rule": "Finish a qualification match with more points than the opponent. A tie gives 1 to each side.",
+      "note": ""
+    },
+    {
+      "key": "tie",
+      "label": "Tie",
+      "rp": 1,
+      "rule": "Finish a qualification match level on points.",
+      "note": ""
+    },
+    {
+      "key": "rotor",
+      "label": "Rotor",
+      "rp": 1,
+      "rule": "Have all four rotors turning by the end of the match.",
+      "note": "The manual allowed fewer pre-placed gears at championships, but Team Updates 19 and 21 kept the regular setup."
+    },
+    {
+      "key": "pressure",
+      "label": "Pressure",
+      "rp": 1,
+      "rule": "Build at least 40 kPa of steam pressure from fuel.",
+      "note": "The manual allowed a higher threshold at championships, but Team Updates 19 and 21 left it at 40 kPa."
+    }
+  ],
+  "fouls": [
+    {
+      "label": "Foul",
+      "points": 5
+    },
+    {
+      "label": "Tech foul",
+      "points": 25
+    }
+  ],
+  "field": {
+    "lengthM": 16.561,
+    "widthM": 8.23,
+    "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+    "accuracy": "Read from the official field assembly drawing FE-00040. Field size, airship distance and size, lift, key and retrieval zone distances come from printed dimensions. Boilers, goals, ropes, hoppers, loading stations and lines were scaled from the line work and are good to roughly 2 cm. Lift and rope circles mark positions, not real sizes. Boilers and hopper containers stand outside the guardrail, so some points fall beyond the field edge. For rectangles x and y are the corner with the smallest values; for circles they are the center.",
+    "elements": [
+      {
+        "key": "blue_airship_deck",
+        "label": "Blue airship (deck edge)",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            2.903,
+            3.598
+          ],
+          [
+            3.799,
+            3.081
+          ],
+          [
+            4.694,
+            3.598
+          ],
+          [
+            4.694,
+            4.632
+          ],
+          [
+            3.799,
+            5.149
+          ],
+          [
+            2.903,
+            4.632
+          ]
+        ]
+      },
+      {
+        "key": "red_airship_deck",
+        "label": "Red airship (deck edge)",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            13.658,
+            3.598
+          ],
+          [
+            12.762,
+            3.081
+          ],
+          [
+            11.867,
+            3.598
+          ],
+          [
+            11.867,
+            4.632
+          ],
+          [
+            12.762,
+            5.149
+          ],
+          [
+            13.658,
+            4.632
+          ]
+        ]
+      },
+      {
+        "key": "blue_lift_loading_side",
+        "label": "Blue gear lift, loading side",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 3.35,
+        "y": 3.34,
+        "r": 0.127
+      },
+      {
+        "key": "red_lift_loading_side",
+        "label": "Red gear lift, loading side",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 13.211,
+        "y": 3.34,
+        "r": 0.127
+      },
+      {
+        "key": "blue_lift_center",
+        "label": "Blue gear lift, center",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 2.903,
+        "y": 4.115,
+        "r": 0.127
+      },
+      {
+        "key": "red_lift_center",
+        "label": "Red gear lift, center",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 13.658,
+        "y": 4.115,
+        "r": 0.127
+      },
+      {
+        "key": "blue_lift_boiler_side",
+        "label": "Blue gear lift, boiler side",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 3.35,
+        "y": 4.889,
+        "r": 0.127
+      },
+      {
+        "key": "red_lift_boiler_side",
+        "label": "Red gear lift, boiler side",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 13.211,
+        "y": 4.889,
+        "r": 0.127
+      },
+      {
+        "key": "blue_rope_wall_side",
+        "label": "Blue rope, driver station side",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 2.259,
+        "y": 4.115,
+        "r": 0.102
+      },
+      {
+        "key": "red_rope_wall_side",
+        "label": "Red rope, driver station side",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 14.301,
+        "y": 4.115,
+        "r": 0.102
+      },
+      {
+        "key": "blue_rope_loading_side",
+        "label": "Blue rope, loading side of midfield",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 4.568,
+        "y": 2.781,
+        "r": 0.102
+      },
+      {
+        "key": "red_rope_loading_side",
+        "label": "Red rope, loading side of midfield",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 11.993,
+        "y": 2.781,
+        "r": 0.102
+      },
+      {
+        "key": "blue_rope_boiler_side",
+        "label": "Blue rope, boiler side of midfield",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 4.568,
+        "y": 5.448,
+        "r": 0.102
+      },
+      {
+        "key": "red_rope_boiler_side",
+        "label": "Red rope, boiler side of midfield",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 11.993,
+        "y": 5.448,
+        "r": 0.102
+      },
+      {
+        "key": "blue_boiler",
+        "label": "Blue boiler",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            0.089,
+            7.379
+          ],
+          [
+            0.859,
+            8.115
+          ],
+          [
+            0.183,
+            8.821
+          ],
+          [
+            -0.587,
+            8.085
+          ]
+        ]
+      },
+      {
+        "key": "red_boiler",
+        "label": "Red boiler",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            16.472,
+            7.379
+          ],
+          [
+            15.702,
+            8.115
+          ],
+          [
+            16.378,
+            8.821
+          ],
+          [
+            17.148,
+            8.085
+          ]
+        ]
+      },
+      {
+        "key": "blue_high_goal",
+        "label": "Blue high efficiency goal",
+        "alliance": "blue",
+        "shape": "circle",
+        "x": 0.165,
+        "y": 8.067,
+        "r": 0.273
+      },
+      {
+        "key": "red_high_goal",
+        "label": "Red high efficiency goal",
+        "alliance": "red",
+        "shape": "circle",
+        "x": 16.396,
+        "y": 8.067,
+        "r": 0.273
+      },
+      {
+        "key": "blue_key",
+        "label": "Blue key",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            0.0,
+            5.392
+          ],
+          [
+            0.0,
+            8.23
+          ],
+          [
+            2.837,
+            8.23
+          ]
+        ]
+      },
+      {
+        "key": "red_key",
+        "label": "Red key",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            16.561,
+            5.392
+          ],
+          [
+            16.561,
+            8.23
+          ],
+          [
+            13.724,
+            8.23
+          ]
+        ]
+      },
+      {
+        "key": "red_retrieval_zone",
+        "label": "Red retrieval zone",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            0.0,
+            2.151
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.282,
+            0.0
+          ]
+        ]
+      },
+      {
+        "key": "blue_retrieval_zone",
+        "label": "Blue retrieval zone",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            16.561,
+            2.151
+          ],
+          [
+            16.561,
+            0.0
+          ],
+          [
+            12.278,
+            0.0
+          ]
+        ]
+      },
+      {
+        "key": "red_return_loading_station",
+        "label": "Red return loading station",
+        "alliance": "red",
+        "shape": "polygon",
+        "points": [
+          [
+            0.076,
+            0.919
+          ],
+          [
+            1.768,
+            0.071
+          ],
+          [
+            1.768,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.919
+          ]
+        ]
+      },
+      {
+        "key": "blue_return_loading_station",
+        "label": "Blue return loading station",
+        "alliance": "blue",
+        "shape": "polygon",
+        "points": [
+          [
+            16.485,
+            0.919
+          ],
+          [
+            14.793,
+            0.071
+          ],
+          [
+            14.793,
+            0.0
+          ],
+          [
+            16.561,
+            0.0
+          ],
+          [
+            16.561,
+            0.919
+          ]
+        ]
+      },
+      {
+        "key": "blue_overflow_station",
+        "label": "Blue overflow loading station",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 0.0,
+        "y": 2.819,
+        "w": 0.076,
+        "h": 0.787
+      },
+      {
+        "key": "red_overflow_station",
+        "label": "Red overflow loading station",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 16.485,
+        "y": 2.819,
+        "w": 0.076,
+        "h": 0.787
+      },
+      {
+        "key": "hopper_table_blue_half",
+        "label": "Hopper, scoring table side, blue half",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 4.209,
+        "y": -0.591,
+        "w": 2.108,
+        "h": 0.591
+      },
+      {
+        "key": "hopper_table_red_half",
+        "label": "Hopper, scoring table side, red half",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 10.244,
+        "y": -0.591,
+        "w": 2.108,
+        "h": 0.591
+      },
+      {
+        "key": "hopper_boiler_blue_half",
+        "label": "Hopper, boiler side, blue half",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 1.999,
+        "y": 8.23,
+        "w": 2.108,
+        "h": 0.591
+      },
+      {
+        "key": "hopper_boiler_center",
+        "label": "Hopper, boiler side, center",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 7.231,
+        "y": 8.23,
+        "w": 2.108,
+        "h": 0.591
+      },
+      {
+        "key": "hopper_boiler_red_half",
+        "label": "Hopper, boiler side, red half",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 12.454,
+        "y": 8.23,
+        "w": 2.108,
+        "h": 0.591
+      },
+      {
+        "key": "blue_base_line",
+        "label": "Blue base line",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 2.369,
+        "y": 0.0,
+        "w": 0.047,
+        "h": 8.23
+      },
+      {
+        "key": "red_base_line",
+        "label": "Red base line",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 14.145,
+        "y": 0.0,
+        "w": 0.047,
+        "h": 8.23
+      },
+      {
+        "key": "blue_launchpad_line",
+        "label": "Blue launchpad line",
+        "alliance": "blue",
+        "shape": "rect",
+        "x": 4.694,
+        "y": 0.0,
+        "w": 0.051,
+        "h": 8.23
+      },
+      {
+        "key": "red_launchpad_line",
+        "label": "Red launchpad line",
+        "alliance": "red",
+        "shape": "rect",
+        "x": 11.816,
+        "y": 0.0,
+        "w": 0.051,
+        "h": 8.23
+      },
+      {
+        "key": "neutral_zone",
+        "label": "Neutral zone",
+        "alliance": "neutral",
+        "shape": "rect",
+        "x": 4.745,
+        "y": 0.0,
+        "w": 7.071,
+        "h": 8.23
+      }
+    ]
+  },
+  "strategy": [
+    "Gears or fuel: a rotor is worth 40 points for a few deliveries, while 40 points of teleop pressure takes 120 balls in the high goal. Most teams built for gears and treated shooting as an extra.",
+    "Stop at three rotors or push for four: the fourth rotor needs six more gears than the third. It is worth a ranking point, or 140 points in playoffs, but a push that falls one gear short earns nothing for those trips.",
+    "Forty balls in auto: a shooter that sank 40 balls in the first 15 seconds, ten preloaded and the rest from a hopper, could earn the pressure ranking point alone, because auto fuel is worth three times teleop fuel. That meant giving up a safe auto gear.",
+    "When to leave for the rope: a climb is worth 50 points, more than a single teleop rotor. Leaving early protects those points, leaving late may add one more gear.",
+    "Ground pickup or loading station only: a floor intake rescues dropped gears and avoids queues at the station, at the cost of space, weight and complexity.",
+    "Three gear robots or two plus a defender: the third robot speeds up the fourth rotor but adds traffic at the lifts and loading station. Slowing the opponent by one gear can cost them a whole rotor.",
+    "Center or side gear in auto: the center lift is a straight drive and the most reliable. The side lifts need a turn, but leave the center open for a partner and put the robot nearer a hopper or loading station.",
+    "Own rope or event rope: a rope a team brought gave its climber a surface it was tuned for, but pilots had to deploy it at the right time."
+  ],
+  "sources": [
+    {
+      "title": "2017 FRC Game and Season Manual (final version)",
+      "url": "https://firstfrc.blob.core.windows.net/frc2017/Manual/HTML/2017FRCGameSeasonManual.htm"
+    },
+    {
+      "title": "2017 Team Updates, combined",
+      "url": "https://firstfrc.blob.core.windows.net/frc2017/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+    },
+    {
+      "title": "2017 Field Assembly drawing FE-00040",
+      "url": "https://firstfrc.blob.core.windows.net/frc2017/Drawings/2017FieldAssembly.pdf"
+    },
+    {
+      "title": "FIRST Steamworks, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FIRST_Steamworks"
+    },
+    {
+      "title": "How to win Steamworks? (Weeks 1/2), Chief Delphi",
+      "url": "https://www.chiefdelphi.com/t/156453"
+    },
+    {
+      "title": "Fuel Does NOT Matter, Chief Delphi",
+      "url": "https://www.chiefdelphi.com/t/156814"
+    },
+    {
+      "title": "Fuel Balancing, Chief Delphi",
+      "url": "https://www.chiefdelphi.com/t/157582"
+    }
+  ]
+}

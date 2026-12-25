@@ -1,0 +1,855 @@
+{
+ "year": 2020,
+ "game": "INFINITE RECHARGE",
+ "tagline": "Robots shot foam balls called power cells into a tall three-hole port, could spin a colour wheel, and finished by hanging from a swinging bar that paid extra when it was level.",
+ "pieces": [
+  {
+   "key": "power_cell",
+   "label": "Power cell",
+   "plural": "Power cells"
+  }
+ ],
+ "timing": {
+  "autoSec": 15,
+  "teleopSec": 135,
+  "endgameSec": 30,
+  "totalSec": 150,
+  "note": "The endgame is the last 30 s of teleop, not extra time. Power cells still on their way through the port count for 5 s after auto and after teleop. Hanging, parking and level are judged 5 s after the clock reaches zero."
+ },
+ "scoring": [
+  {
+   "key": "auto_init_line",
+   "phase": "auto",
+   "action": "Leave the initiation line",
+   "points": 5,
+   "unit": "per robot",
+   "note": "The whole robot must be clear of the line at some moment before auto ends. Official files call this auto_init_line_points."
+  },
+  {
+   "key": "auto_cell_bottom",
+   "phase": "auto",
+   "action": "Power cell in the bottom port",
+   "points": 2,
+   "unit": "per piece",
+   "note": "Teleop value doubled."
+  },
+  {
+   "key": "auto_cell_outer",
+   "phase": "auto",
+   "action": "Power cell in the outer port",
+   "points": 4,
+   "unit": "per piece",
+   "note": "Hexagon, centre about 2.49 m above the carpet."
+  },
+  {
+   "key": "auto_cell_inner",
+   "phase": "auto",
+   "action": "Power cell in the inner port",
+   "points": 6,
+   "unit": "per piece",
+   "note": "A 33 cm hole about 74 cm behind the outer port. The ball flies through the outer port but is paid only once, as inner."
+  },
+  {
+   "key": "tele_cell_bottom",
+   "phase": "teleop",
+   "action": "Power cell in the bottom port",
+   "points": 1,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_cell_outer",
+   "phase": "teleop",
+   "action": "Power cell in the outer port",
+   "points": 2,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "tele_cell_inner",
+   "phase": "teleop",
+   "action": "Power cell in the inner port",
+   "points": 3,
+   "unit": "per piece",
+   "note": ""
+  },
+  {
+   "key": "rotation_control",
+   "phase": "teleop",
+   "action": "Control panel: rotation control (3 to 5 full turns)",
+   "points": 10,
+   "unit": "per alliance, once",
+   "note": "Only counts once stage 2 is full, so 29 power cells at the earliest (9 for stage 1, 20 for stage 2). Raised to 15 in the 2021 rules, which had no regular season."
+  },
+  {
+   "key": "position_control",
+   "phase": "teleop",
+   "action": "Control panel: position control (stop on the given colour)",
+   "points": 20,
+   "unit": "per alliance, once",
+   "note": "Only counts once stage 3 holds another 20 power cells, 49 in total. The colour must be held for 5 s."
+  },
+  {
+   "key": "endgame_hang",
+   "phase": "endgame",
+   "action": "Hang from the generator switch",
+   "points": 25,
+   "unit": "per robot",
+   "note": "Up to three robots. A robot held up by a hanging partner also counts."
+  },
+  {
+   "key": "endgame_park",
+   "phase": "endgame",
+   "action": "Park in the own rendezvous point",
+   "points": 5,
+   "unit": "per robot",
+   "note": "Standing on the shield generator floor and not hanging."
+  },
+  {
+   "key": "endgame_level",
+   "phase": "endgame",
+   "action": "Generator switch level",
+   "points": 15,
+   "unit": "per alliance",
+   "note": "Paid once, with one to three robots hanging. The bar must be within 8 degrees of horizontal and every alliance robot touching the switch must be hanging."
+  }
+ ],
+ "rankingPoints": [
+  {
+   "key": "win",
+   "label": "Win",
+   "rp": 2,
+   "rule": "Finish the qualification match with more points than the opponent.",
+   "note": "No ranking points in playoffs. The most a team can earn in one match is 4."
+  },
+  {
+   "key": "tie",
+   "label": "Tie",
+   "rp": 1,
+   "rule": "Finish level on points.",
+   "note": ""
+  },
+  {
+   "key": "energized",
+   "label": "Shield generator energized (stage 3)",
+   "rp": 1,
+   "rule": "Activate all three stages: 9 power cells, then 20 more plus rotation control, then 20 more plus position control. Any port counts the same towards a stage. Cells scored while a full stage still waits for its panel task give points but do not count for the next stage.",
+   "note": "This is rp1 in the official files. The manual allowed higher stage sizes at district championships and the FIRST Championship, but those were cancelled, so 9/20/20 is the only setting that was played in 2020. The 2021 rules lowered stages 2 and 3 to 15. The bonus was also handed to an alliance whose control panel was touched by an opponent at the wrong moment (rule G12)."
+  },
+  {
+   "key": "operational",
+   "label": "Shield generator operational (endgame)",
+   "rp": 1,
+   "rule": "Score at least 65 endgame points. The cheapest way is two robots hanging and the switch level (25 + 25 + 15).",
+   "note": "This is rp2 in the official files. Three robots hanging without level (75) is also enough; one hanging and level with two parked (50) is not."
+  }
+ ],
+ "fouls": [
+  {
+   "label": "Foul (points go to the opponent)",
+   "points": 3
+  },
+  {
+   "label": "Tech foul (points go to the opponent)",
+   "points": 15
+  }
+ ],
+ "field": {
+  "lengthM": 15.983,
+  "widthM": 8.211,
+  "origin": "blue wall is x=0, y=0 is the right-hand corner seen from the blue driver station (WPILib convention)",
+  "accuracy": "No AprilTags in 2020. Overall size, trench runs, initiation lines, power port centres (94.66 in from the guardrail), control panel position and trench power cells come from dimensions on the official layout drawing (FE-2020 rev C) and the manual. The shield generator is turned 22.5 degrees around the field centre; the rendezvous points are placed from the manual's sizes. Approximate, a few centimetres: loading bay centre, rendezvous power cells, switch handle, truss legs and the angled corners, measured from the drawing or from the WPILib field picture. The 3 in deep strips for ports and loading bays are only a way to draw them. The field is turned, not mirrored: red is blue rotated by 180 degrees, so use lengthM - x and widthM - y. An alliance's power port and initiation line are at the OPPONENT's end: blue shoots at the wall at x = 15.98 and starts near it, while its loading bay is in its own wall.",
+  "elements": [
+   {
+    "key": "blue_trench_run",
+    "label": "Blue trench run (protected zone)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 5.248,
+    "y": 0,
+    "w": 5.486,
+    "h": 1.41
+   },
+   {
+    "key": "red_trench_run",
+    "label": "Red trench run (protected zone)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 5.248,
+    "y": 6.801,
+    "w": 5.486,
+    "h": 1.41
+   },
+   {
+    "key": "blue_rendezvous_point",
+    "label": "Blue rendezvous point (park and climb area)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      6.252,
+      3.302
+     ],
+     [
+      9.789,
+      4.768
+     ],
+     [
+      10.438,
+      3.201
+     ],
+     [
+      6.901,
+      1.736
+     ]
+    ]
+   },
+   {
+    "key": "red_rendezvous_point",
+    "label": "Red rendezvous point (park and climb area)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      9.731,
+      4.908
+     ],
+     [
+      6.194,
+      3.443
+     ],
+     [
+      5.545,
+      5.009
+     ],
+     [
+      9.082,
+      6.475
+     ]
+    ]
+   },
+   {
+    "key": "blue_generator_switch",
+    "label": "Blue generator switch handle",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      6.913,
+      2.686
+     ],
+     [
+      9.758,
+      3.864
+     ],
+     [
+      9.777,
+      3.817
+     ],
+     [
+      6.933,
+      2.639
+     ]
+    ]
+   },
+   {
+    "key": "red_generator_switch",
+    "label": "Red generator switch handle",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      9.069,
+      5.525
+     ],
+     [
+      6.225,
+      4.347
+     ],
+     [
+      6.206,
+      4.394
+     ],
+     [
+      9.05,
+      5.572
+     ]
+    ]
+   },
+   {
+    "key": "blue_trench",
+    "label": "Blue trench tunnel under the control panel",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 6.468,
+    "y": 0,
+    "w": 0.762,
+    "h": 1.41
+   },
+   {
+    "key": "red_trench",
+    "label": "Red trench tunnel under the control panel",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 8.753,
+    "y": 6.801,
+    "w": 0.762,
+    "h": 1.41
+   },
+   {
+    "key": "blue_control_panel",
+    "label": "Blue control panel",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 6.849,
+    "y": 0.705,
+    "r": 0.406
+   },
+   {
+    "key": "red_control_panel",
+    "label": "Red control panel",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.134,
+    "y": 7.506,
+    "r": 0.406
+   },
+   {
+    "key": "blue_initiation_line",
+    "label": "Blue initiation line (start of match)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 12.884,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.211
+   },
+   {
+    "key": "red_initiation_line",
+    "label": "Red initiation line (start of match)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 3.048,
+    "y": 0,
+    "w": 0.051,
+    "h": 8.211
+   },
+   {
+    "key": "blue_target_zone",
+    "label": "Blue target zone (protected zone at the power port)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      15.983,
+      1.795
+     ],
+     [
+      15.221,
+      2.404
+     ],
+     [
+      15.983,
+      3.014
+     ]
+    ]
+   },
+   {
+    "key": "red_target_zone",
+    "label": "Red target zone (protected zone at the power port)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      6.416
+     ],
+     [
+      0.762,
+      5.806
+     ],
+     [
+      0,
+      5.197
+     ]
+    ]
+   },
+   {
+    "key": "blue_power_port",
+    "label": "Blue power port (outer and inner on top, bottom port below)",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 15.907,
+    "y": 1.795,
+    "w": 0.076,
+    "h": 1.219
+   },
+   {
+    "key": "red_power_port",
+    "label": "Red power port (outer and inner on top, bottom port below)",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 0,
+    "y": 5.197,
+    "w": 0.076,
+    "h": 1.219
+   },
+   {
+    "key": "blue_loading_zone",
+    "label": "Blue loading zone (protected zone)",
+    "alliance": "blue",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      1.806
+     ],
+     [
+      0.762,
+      2.568
+     ],
+     [
+      0,
+      3.33
+     ]
+    ]
+   },
+   {
+    "key": "red_loading_zone",
+    "label": "Red loading zone (protected zone)",
+    "alliance": "red",
+    "shape": "polygon",
+    "points": [
+     [
+      15.983,
+      6.405
+     ],
+     [
+      15.221,
+      5.643
+     ],
+     [
+      15.983,
+      4.881
+     ]
+    ]
+   },
+   {
+    "key": "blue_loading_bay",
+    "label": "Blue loading bay",
+    "alliance": "blue",
+    "shape": "rect",
+    "x": 0,
+    "y": 1.806,
+    "w": 0.076,
+    "h": 1.524
+   },
+   {
+    "key": "red_loading_bay",
+    "label": "Red loading bay",
+    "alliance": "red",
+    "shape": "rect",
+    "x": 15.907,
+    "y": 4.881,
+    "w": 0.076,
+    "h": 1.524
+   },
+   {
+    "key": "blue_trench_cell_1",
+    "label": "Blue trench power cell 1",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 7.991,
+    "y": 0.705,
+    "r": 0.089
+   },
+   {
+    "key": "red_trench_cell_1",
+    "label": "Red trench power cell 1",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 7.991,
+    "y": 7.506,
+    "r": 0.089
+   },
+   {
+    "key": "blue_trench_cell_2",
+    "label": "Blue trench power cell 2",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 8.906,
+    "y": 0.705,
+    "r": 0.089
+   },
+   {
+    "key": "red_trench_cell_2",
+    "label": "Red trench power cell 2",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 7.077,
+    "y": 7.506,
+    "r": 0.089
+   },
+   {
+    "key": "blue_trench_cell_3",
+    "label": "Blue trench power cell 3",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 9.82,
+    "y": 0.705,
+    "r": 0.089
+   },
+   {
+    "key": "red_trench_cell_3",
+    "label": "Red trench power cell 3",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 6.163,
+    "y": 7.506,
+    "r": 0.089
+   },
+   {
+    "key": "blue_trench_cell_4",
+    "label": "Blue trench power cell 4 (behind the control panel)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 6.359,
+    "y": 0.474,
+    "r": 0.089
+   },
+   {
+    "key": "red_trench_cell_4",
+    "label": "Red trench power cell 4 (behind the control panel)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.624,
+    "y": 7.737,
+    "r": 0.089
+   },
+   {
+    "key": "blue_trench_cell_5",
+    "label": "Blue trench power cell 5 (behind the control panel)",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 6.359,
+    "y": 0.944,
+    "r": 0.089
+   },
+   {
+    "key": "red_trench_cell_5",
+    "label": "Red trench power cell 5 (behind the control panel)",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 9.624,
+    "y": 7.267,
+    "r": 0.089
+   },
+   {
+    "key": "blue_rendezvous_cell_1",
+    "label": "Blue rendezvous power cell 1",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 9.87,
+    "y": 4.474,
+    "r": 0.089
+   },
+   {
+    "key": "red_rendezvous_cell_1",
+    "label": "Red rendezvous power cell 1",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 6.112,
+    "y": 3.737,
+    "r": 0.089
+   },
+   {
+    "key": "blue_rendezvous_cell_2",
+    "label": "Blue rendezvous power cell 2",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 10.033,
+    "y": 4.082,
+    "r": 0.089
+   },
+   {
+    "key": "red_rendezvous_cell_2",
+    "label": "Red rendezvous power cell 2",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 5.95,
+    "y": 4.128,
+    "r": 0.089
+   },
+   {
+    "key": "blue_rendezvous_cell_3",
+    "label": "Blue rendezvous power cell 3",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 10.196,
+    "y": 3.688,
+    "r": 0.089
+   },
+   {
+    "key": "red_rendezvous_cell_3",
+    "label": "Red rendezvous power cell 3",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 5.787,
+    "y": 4.523,
+    "r": 0.089
+   },
+   {
+    "key": "blue_rendezvous_cell_4",
+    "label": "Blue rendezvous power cell 4",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 10.015,
+    "y": 3.069,
+    "r": 0.089
+   },
+   {
+    "key": "red_rendezvous_cell_4",
+    "label": "Red rendezvous power cell 4",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 5.968,
+    "y": 5.142,
+    "r": 0.089
+   },
+   {
+    "key": "blue_rendezvous_cell_5",
+    "label": "Blue rendezvous power cell 5",
+    "alliance": "blue",
+    "shape": "circle",
+    "x": 9.624,
+    "y": 2.906,
+    "r": 0.089
+   },
+   {
+    "key": "red_rendezvous_cell_5",
+    "label": "Red rendezvous power cell 5",
+    "alliance": "red",
+    "shape": "circle",
+    "x": 6.359,
+    "y": 5.304,
+    "r": 0.089
+   },
+   {
+    "key": "corner_1",
+    "label": "Angled player station corner (outside the field)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0.635,
+      0
+     ],
+     [
+      0,
+      1.778
+     ]
+    ]
+   },
+   {
+    "key": "corner_2",
+    "label": "Angled player station corner (outside the field)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      15.983,
+      0
+     ],
+     [
+      15.348,
+      0
+     ],
+     [
+      15.983,
+      1.778
+     ]
+    ]
+   },
+   {
+    "key": "corner_3",
+    "label": "Angled player station corner (outside the field)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      0,
+      8.211
+     ],
+     [
+      0.635,
+      8.211
+     ],
+     [
+      0,
+      6.433
+     ]
+    ]
+   },
+   {
+    "key": "corner_4",
+    "label": "Angled player station corner (outside the field)",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      15.983,
+      8.211
+     ],
+     [
+      15.348,
+      8.211
+     ],
+     [
+      15.983,
+      6.433
+     ]
+    ]
+   },
+   {
+    "key": "truss_leg_red_side_1",
+    "label": "Shield generator leg",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      5.257,
+      5.131
+     ],
+     [
+      5.539,
+      5.248
+     ],
+     [
+      5.655,
+      4.966
+     ],
+     [
+      5.374,
+      4.849
+     ]
+    ]
+   },
+   {
+    "key": "truss_leg_red_side_2",
+    "label": "Shield generator leg",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      8.918,
+      6.647
+     ],
+     [
+      9.2,
+      6.764
+     ],
+     [
+      9.316,
+      6.482
+     ],
+     [
+      9.035,
+      6.366
+     ]
+    ]
+   },
+   {
+    "key": "truss_leg_blue_side_1",
+    "label": "Shield generator leg",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      6.667,
+      1.728
+     ],
+     [
+      6.948,
+      1.845
+     ],
+     [
+      7.065,
+      1.563
+     ],
+     [
+      6.783,
+      1.447
+     ]
+    ]
+   },
+   {
+    "key": "truss_leg_blue_side_2",
+    "label": "Shield generator leg",
+    "alliance": "neutral",
+    "shape": "polygon",
+    "points": [
+     [
+      10.327,
+      3.245
+     ],
+     [
+      10.609,
+      3.361
+     ],
+     [
+      10.726,
+      3.08
+     ],
+     [
+      10.444,
+      2.963
+     ]
+    ]
+   }
+  ]
+ },
+ "strategy": [
+  "Low or tall: a robot under 28 in (71 cm) could drive through the trench tunnel, the protected short cut between the loading bay and the power port, but a low frame made a high shooter and a climber harder to package. The height limit was 45 in (114 cm).",
+  "Accuracy or volume: an inner port shot is worth three bottom port shots in teleop, but all count the same towards the stages. Lining up against the wall, at the line or in the trench changed both the angle to the inner port and the time per cycle.",
+  "Is a control panel arm worth its weight? It needs 29 power cells before it pays 10 points and 49 before it gives a ranking point. At the three events in the match file, 3 of 480 alliance scores include any panel points, all in the playoffs.",
+  "Climb together and balance: the cheapest way to 65 endgame points is two robots hanging and a level bar, so a climber that could slide along the bar or hang in the middle was very useful. About 19% of all alliance scores in 2020 reached 65.",
+  "When to stop shooting: 25 points for hanging equal more than twelve outer port shots, so leaving early was usually right. The 5 points for parking are less than three outer shots.",
+  "Auto: shoot the three loaded balls from a safe start in front of the port, or drive back for trench or rendezvous balls and risk missing. Auto shots are worth double and also fill stage 1.",
+  "Defence near protected zones: touching a robot in its own target zone or loading zone cost 15 points each time. So did touching any opponent while inside the opponents' trench run. Defenders worked in the open middle, where shooters without a protected spot were easy to disturb.",
+  "Share the lanes: three robots wanted the same trench and the same spot in front of the port, so alliances had to split shooting places, loading bay trips and a feeder role before the match."
+ ],
+ "sources": [
+  {
+   "title": "2020 FIRST Robotics Competition Game and Season Manual (final version)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2020/Manual/2020FRCGameSeasonManual.pdf"
+  },
+  {
+   "title": "2020 Team Updates combined (01 to 17)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2020/Manual/TeamUpdates/TeamUpdates-combined.pdf"
+  },
+  {
+   "title": "2020 Field Layout and Marking drawing FE-2020 rev C",
+   "url": "https://firstfrc.blob.core.windows.net/frc2020/PlayingField/LayoutandMarkingDiagram.pdf"
+  },
+  {
+   "title": "WPILib field picture and size for 2020",
+   "url": "https://github.com/wpilibsuite/allwpilib/tree/v2022.4.1/fieldImages/src/main/native/resources/edu/wpi/first/fields"
+  },
+  {
+   "title": "Wikipedia: Infinite Recharge",
+   "url": "https://en.wikipedia.org/wiki/Infinite_Recharge"
+  },
+  {
+   "title": "2021 FIRST Robotics Competition Game Manual (the rules used again in 2021)",
+   "url": "https://firstfrc.blob.core.windows.net/frc2021/Manual/2021FRCGameManual.pdf"
+  },
+  {
+   "title": "Statbotics: official results and ratings",
+   "url": "https://www.statbotics.io"
+  }
+ ]
+}

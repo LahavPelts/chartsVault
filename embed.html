@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chart</title>
+<link rel="stylesheet" href="lib/vault.css">
+<style>
+  html, body { margin: 0; background: var(--surface); }
+  #chart { padding: 14px; box-sizing: border-box; }
+  #chart > div { width: 100%; }
+</style>
+</head>
+<body>
+<!-- One chart on its own: embed.html?chart=seasons/2023/charts/07-name.js (add &theme=dark for dark mode) -->
+<div id="chart"><div></div></div>
+<script type="module">
+  import { show } from './lib/chart.js'
+  const q = new URLSearchParams(location.search)
+  if (q.get('theme')) document.documentElement.dataset.theme = q.get('theme')
+  const path = q.get('chart') ?? ''
+  try {
+    if (!/^seasons\/\d{4}\/charts\/[\w-]+\.js$/.test(path)) throw new Error('Unknown chart')
+    const c = await show(document.querySelector('#chart > div'), path)
+    document.title = c.chart.meta.title
+    window.vault = { ...c, takeaway: c.chart.takeaway?.(c.rows, c.season) }
+  } catch (e) {
+    document.querySelector('#chart > div').textContent = e.message
+    window.vault = { error: e.stack ?? String(e) }
+  }
+</script>
+</body>
+</html>

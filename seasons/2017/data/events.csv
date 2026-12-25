@@ -1,0 +1,164 @@
+event,name,country,state,district,type,week,start,teams,matches,score_mean,score_median,score_max,epa_max,epa_top8,epa_top24,epa_mean,epa_sd
+2017ctwat,NE District - Waterbury Event,USA,CT,ne,district,1,2017-03-03,42,92,181.7,185,340,109.75,80.47,49.78,58.99,21.74
+2017flwp,South Florida Regional ,USA,FL,,regional,1,2017-03-01,47,98,185.8,180,331,111.74,82.95,59.12,59.16,21.61
+2017gagai,PCH District - Gainesville Event,USA,GA,pch,district,1,2017-03-03,39,84,157.3,145,311,90.9,75.02,41.44,52.27,21.77
+2017inwla,IN District - Tippecanoe Event,USA,IN,fin,district,1,2017-03-03,38,92,189.8,195,346,108.52,78.94,59.13,64.93,19.25
+2017isde1,ISR District Event #1,Israel,,isr,district,1,2017-03-06,35,75,180.3,175,370,117.27,72.73,49.1,58.27,20.72
+2017miket,FIM District - Kettering University Event #1,USA,MI,fim,district,1,2017-03-02,38,91,198.1,195,350,108.26,92.19,55.34,64.44,22.41
+2017milak,FIM District - Lakeview Event,USA,MI,fim,district,1,2017-03-02,40,96,160.8,149,330,104.22,75.88,39.75,51.54,24.29
+2017misou,FIM District - Southfield Event,USA,MI,fim,district,1,2017-03-02,40,97,178.6,170,397,135.18,80.11,53.95,59.99,24.09
+2017mndu,Lake Superior Regional,USA,MN,,regional,1,2017-03-01,63,101,195.8,195,425,111.54,85.17,68.94,62.43,20.15
+2017mndu2,Northern Lights Regional,USA,MN,,regional,1,2017-03-01,60,97,191.1,190,425,108.51,88.32,64.2,60.48,20.96
+2017mxtl,Toluca Regional,Mexico,,,regional,1,2017-03-01,43,89,121.8,115,282,85.7,52.26,38.76,41,12.24
+2017ncwin,NC District - Pitt County Event,USA,NC,fnc,district,1,2017-03-03,30,78,177.6,180,325,104.68,69.59,42.4,58.7,18.08
+2017nhgrs,NE District - Granite State Event,USA,NH,ne,district,1,2017-03-03,39,88,213.4,205,445,112.21,83.52,59.7,68.04,20.49
+2017onosh,ONT District - Durham College Event,Canada,ON,ont,district,1,2017-03-03,41,100,192.3,195,365,106.59,89.1,51.95,62.77,24.2
+2017pahat,MAR District - Hatboro-Horsham Event,USA,PA,fma,district,1,2017-03-03,36,77,187.2,185,405,107.91,77.46,49.21,58.61,22.73
+2017scmb,Palmetto Regional,USA,SC,,regional,1,2017-03-01,62,101,177.6,185,395,118.84,83.02,61.71,57.26,23.77
+2017txlu,Hub City Regional,USA,TX,,regional,1,2017-03-01,45,102,180,175,495,125.65,79.75,50.15,54.81,25.58
+2017vabla,CHS District - Southwest Virginia Event,USA,VA,chs,district,1,2017-03-03,38,82,166.4,165,360,87.95,71.6,49.38,53.47,18.78
+2017vahay,CHS District - Northern Virginia Event sponsored by Bechtel,USA,VA,chs,district,1,2017-03-03,39,94,177.2,175,330,102.29,69.81,52.74,58.05,20.28
+2017waamv,PNW District - Auburn Mountainview Event,USA,WA,pnw,district,1,2017-03-03,40,97,186.1,190,335,91.84,78.86,55.89,59.48,20.5
+2017waspo,PNW District - West Valley Event,USA,WA,pnw,district,1,2017-03-02,30,75,155.4,150,390,94.69,60.28,32.79,50.13,20.14
+2017arli,Arkansas Rock City Regional,USA,AR,,regional,2,2017-03-08,51,94,189.1,190,445,111.68,78.47,62.38,59.17,23.39
+2017ausc,Southern Cross Regional,Australia,,,regional,2,2017-03-13,28,71,193.5,201,400,111.93,88.72,38.64,63.27,25.36
+2017azfl,Arizona North Regional,USA,AZ,,regional,2,2017-03-08,48,104,191.5,195,355,98.11,85.92,61.57,62.27,19.84
+2017cama,Central Valley Regional,USA,CA,,regional,2,2017-03-09,47,89,188.4,188,361,132.22,79.44,59.3,62.68,21.55
+2017casd,San Diego Regional presented by Qualcomm,USA,CA,,regional,2,2017-03-08,66,105,182.1,180,335,101.84,81.6,66.81,58.79,18.4
+2017flor,Orlando Regional,USA,FL,,regional,2,2017-03-08,63,100,215.5,206,473,112.07,97.17,77.88,67.34,22.71
+2017gadal,PCH District - Dalton Event,USA,GA,pch,district,2,2017-03-09,35,82,164.4,145,470,101.27,74.08,38.98,52.73,22.94
+2017gush,Shenzhen Regional,China,,,regional,2,2017-03-08,41,87,162.1,160,323,96.62,69,45.71,51.3,17.46
+2017inmis,IN District - St. Joseph Event,USA,IN,fin,district,2,2017-03-10,34,84,234.6,246,345,109.6,95.65,65.82,76.97,19.64
+2017isde2,ISR District Event #2,Israel,,isr,district,2,2017-03-08,31,68,183.6,185,325,100.37,72.64,42.23,57.97,20.02
+2017isde3,ISR District Event #3,Israel,,isr,district,2,2017-03-13,35,75,228.8,226,395,122.9,89.05,56.32,71.29,22.37
+2017mabri,NE District - SE Mass Event,USA,MA,ne,district,2,2017-03-10,42,102,185.9,190,350,106.04,81.23,60.74,60.46,24.18
+2017mawor,NE District - Worcester Polytechnic Institute Event,USA,MA,ne,district,2,2017-03-08,40,98,196.9,195,360,106.34,85.64,61.51,64.1,22.74
+2017mdbet,CHS District - Greater DC Event sponsored by Accenture,USA,MD,chs,district,2,2017-03-10,39,96,172.9,170,410,109.2,75.44,48.64,56.08,20.82
+2017miann,FIM District - Ann Arbor Pioneer Event,USA,MI,fim,district,2,2017-03-09,40,95,207.4,205,355,125.09,86.76,63.08,70.04,21.71
+2017micen,FIM District - Center Line Event,USA,MI,fim,district,2,2017-03-09,38,92,156.9,155,380,107.56,69,40.18,49.57,20.23
+2017mike2,FIM District - Kettering University Event #2,USA,MI,fim,district,2,2017-03-09,39,94,205.8,205,360,122.64,87.95,61.53,67.53,21.97
+2017misjo,FIM District - St. Joseph Event,USA,MI,fim,district,2,2017-03-09,40,96,201.5,195,455,107.4,89.62,58.15,66.44,21.35
+2017mosl,St. Louis Regional,USA,MO,,regional,2,2017-03-08,52,103,200.2,200,441,112.2,83.18,69.69,63.38,19.46
+2017ncgre,NC District - Greensboro Event,USA,NC,fnc,district,2,2017-03-09,31,80,173.9,165,330,110.34,62.66,38.28,54.02,21.52
+2017njfla,MAR District - Mount Olive Event,USA,NJ,fma,district,2,2017-03-10,37,90,174.8,165,435,106.92,77.44,45.14,56,21.56
+2017ohsp,Miami Valley Regional,USA,OH,,regional,2,2017-03-08,47,107,201.3,200,395,107.56,82.45,63.3,65.15,20.52
+2017onto1,ONT District - Ryerson University Event,Canada,ON,ont,district,2,2017-03-10,39,92,205,205,363,121.76,89.65,57.16,66.3,26.04
+2017orwil,PNW District - Wilsonville Event,USA,OR,pnw,district,2,2017-03-09,40,97,185.5,185,345,107.66,80.25,55.8,60.33,23.66
+2017pawch,MAR District - Westtown Event,USA,PA,fma,district,2,2017-03-10,31,79,213.6,215,370,115.62,85.01,54.04,69.85,22.49
+2017txda,Dallas Regional,USA,TX,,regional,2,2017-03-08,54,88,179.2,175,330,115.23,79.63,57.13,56.88,23.21
+2017utwv,Utah Regional,USA,UT,,regional,2,2017-03-08,48,94,196.5,195,361,147.74,84.96,59.04,63.39,24.08
+2017ausp,South Pacific Regional,Australia,,,regional,3,2017-03-16,39,90,194.3,195,410,114.43,93.31,46.94,60.17,27.98
+2017casf,San Francisco Regional,USA,CA,,regional,3,2017-03-16,41,84,209.9,205,406,145.12,83.29,56.79,65.35,25.22
+2017cave,Ventura Regional,USA,CA,,regional,3,2017-03-15,42,93,199,197,450,98.52,81.56,59.1,64.82,17.37
+2017gacol,PCH District - Columbus Event,USA,GA,pch,district,3,2017-03-16,37,91,190.1,195,470,104.5,91.48,43.96,59.69,26.14
+2017ilpe,Central Illinois Regional,USA,IL,,regional,3,2017-03-15,40,83,224.8,235,506,140.92,87.16,70.47,73.25,22.25
+2017isde4,ISR District Event #4,Israel,,isr,district,3,2017-03-15,27,62,231,231,491,111.23,89.44,49.94,72.25,20.18
+2017mabos,NE District - Greater Boston Event,USA,MA,ne,district,3,2017-03-17,31,79,217.9,215,475,128.69,91.63,44.19,67.81,26.88
+2017marea,NE District - North Shore Event,USA,MA,ne,district,3,2017-03-17,40,99,232,242,470,122.63,97.14,68.5,72.55,26.02
+2017mdowi,CHS District - Northern Maryland Event,USA,MD,chs,district,3,2017-03-17,39,96,206.4,206,445,100.47,91.6,52.87,63.17,24.83
+2017miesc,FIM District - Escanaba Event,USA,MI,fim,district,3,2017-03-16,39,96,172.5,170,320,103.59,79.79,47.94,55.86,21.84
+2017migay,FIM District - Gaylord Event,USA,MI,fim,district,3,2017-03-16,40,97,210,205,395,127.9,89.75,63.39,67.61,23.88
+2017migul,FIM District - Gull Lake Event,USA,MI,fim,district,3,2017-03-16,40,96,220.9,230,395,109.68,91.3,69.74,71.13,20.7
+2017miwat,FIM District - Waterford Event,USA,MI,fim,district,3,2017-03-16,40,97,216.3,215,465,127.54,91.93,63.41,69.06,25.89
+2017mokc,Greater Kansas City Regional,USA,MO,,regional,3,2017-03-15,60,107,219.8,215,494,123.89,98.37,76.38,69.27,23.61
+2017ncash,NC District - UNC Asheville Event,USA,NC,fnc,district,3,2017-03-17,27,74,235.9,245,515,112.41,81.39,51.43,73.23,21.42
+2017njbri,MAR District - Bridgewater-Raritan Event,USA,NJ,fma,district,3,2017-03-17,37,90,225.1,235,360,121.47,96.26,52.72,70.84,25.02
+2017nyro,Finger Lakes Regional ,USA,NY,,regional,3,2017-03-15,49,96,217,210,345,118.34,92.22,72.38,72.03,17.99
+2017nytr,New York Tech Valley Regional,USA,NY,,regional,3,2017-03-15,36,88,227.4,233,450,123.93,94.17,63.7,73.59,22.14
+2017onto2,ONT District - Victoria Park Collegiate Event,Canada,ON,ont,district,3,2017-03-17,27,70,202.7,205,365,120.04,73.98,40.55,63.56,25.82
+2017paca,Greater Pittsburgh Regional,USA,PA,,regional,3,2017-03-15,39,89,217.2,235,356,111.19,89.61,64.02,70.23,21.74
+2017paphi,MAR District - Springside Chestnut Hill Academy Event,USA,PA,fma,district,3,2017-03-17,32,82,241.1,245,364,109.33,95.91,64.67,76.98,21.79
+2017txho,Lone Star Central Regional,USA,TX,,regional,3,2017-03-15,41,84,192.9,190,379,135.15,83.55,59.19,62,23.72
+2017vapor,CHS District - Hampton Roads Event sponsored by Newport News Shipbuilding,USA,VA,chs,district,3,2017-03-17,28,75,195.5,195,340,110.04,77.27,42.95,63.78,21.33
+2017waell,PNW District - Central Washington University Event,USA,WA,pnw,district,3,2017-03-16,38,93,223.6,220,396,114.37,91.32,61.63,70.46,21.37
+2017wamou,PNW District - Mount Vernon Event,USA,WA,pnw,district,3,2017-03-17,28,73,231,245,387,122.98,85.45,54.32,74.81,22.45
+2017alhu,Rocket City Regional,USA,AL,,regional,4,2017-03-22,50,101,219.7,220,448,123.8,91.62,68.35,68.63,20.87
+2017cada,Sacramento Regional,USA,CA,,regional,4,2017-03-22,56,100,230.7,239,398,144.27,91.4,77.63,72.32,21.59
+2017calb,Los Angeles Regional,USA,CA,,regional,4,2017-03-23,60,107,201.9,195,451,124.51,86.33,69.09,63.33,22.8
+2017code,Colorado Regional,USA,CO,,regional,4,2017-03-22,48,102,220.1,215,415,136.8,91.03,69.49,68.89,22.92
+2017gaalb,PCH District - Albany Event,USA,GA,pch,district,4,2017-03-23,32,85,197.7,200,335,128.83,76.13,40.23,61.26,26.89
+2017iacf,Iowa Regional,USA,IA,,regional,4,2017-03-22,54,100,239.6,230,465,128.47,93.92,76.7,70.73,23.24
+2017inpmh,IN District - Perry Meridian Event,USA,IN,fin,district,4,2017-03-23,37,92,282.8,285,457,123.27,98.09,85.89,87.52,18.53
+2017iscmp,FIRST Israel District Championship,Israel,,isr,district_cmp,4,2017-03-28,45,101,292.2,288,527,144.27,103.52,89.96,90.94,15.78
+2017lake,Bayou Regional,USA,LA,,regional,4,2017-03-22,60,97,222.6,225,458,118.58,102.99,71.36,67.27,24.06
+2017mdedg,CHS District - Central Maryland Event sponsored by Leidos,USA,MD,chs,district,4,2017-03-24,40,98,208.8,210,355,98.42,90.06,62.65,67.09,20.42
+2017mibro,FIM District - Woodhaven Event,USA,MI,fim,district,4,2017-03-23,40,96,223.7,235,445,113.28,93.57,71.07,72.46,23.44
+2017milan,FIM District - Lansing Event,USA,MI,fim,district,4,2017-03-23,40,97,255.7,255,452,110.65,98.85,76.95,80.15,21.61
+2017mimid,FIM District - Midland Event,USA,MI,fim,district,4,2017-03-23,39,95,231.1,235,472,121.23,94.18,71.74,74.96,20.84
+2017miwmi,FIM District - West Michigan Event,USA,MI,fim,district,4,2017-03-23,41,100,225,215,451,112.94,101.57,58.91,68.75,26.31
+2017ncral,NC District - Raleigh Event,USA,NC,fnc,district,4,2017-03-23,33,82,225.7,230,445,112.63,91.36,55.97,69.32,22.57
+2017nhbed,NE District - Southern NH Event,USA,NH,ne,district,4,2017-03-24,41,96,238.4,236,450,113.25,96.31,72.47,75.05,23.17
+2017njtab,MAR District - Seneca Event,USA,NJ,fma,district,4,2017-03-24,37,92,256.6,260,447,125.38,96.12,74.74,81.47,19.29
+2017nysu,Hudson Valley Regional,USA,NY,,regional,4,2017-03-23,48,98,225.8,235,495,117.64,92.02,70.41,68.13,22.65
+2017okok,Oklahoma Regional ,USA,OK,,regional,4,2017-03-22,61,100,219,220,342,115.32,91.46,73.16,68.33,19.32
+2017onbar,ONT District - Georgian College Event,Canada,ON,ont,district,4,2017-03-24,34,86,212,216,440,116.94,88.24,48.72,67.31,25.08
+2017onwat,ONT District - University of Waterloo Event,Canada,ON,ont,district,4,2017-03-23,31,77,220.2,215,455,131.08,90.71,51.59,70.84,27.7
+2017orore,PNW District - Clackamas Academy of Industrial Science Event,USA,OR,pnw,district,4,2017-03-23,36,90,219,220,488,112.85,88.64,60.32,68.66,24.98
+2017qcmo,Festival de Robotique - Montreal Regional,Canada,QC,,regional,4,2017-03-22,47,86,201,201,447,103.39,88.96,61.98,63.01,22.02
+2017ripro,NE District - Rhode Island Event,USA,RI,ne,district,4,2017-03-24,41,98,252.7,255,500,126.58,92.61,77.3,78.67,19.13
+2017tnkn,Smoky Mountains Regional,USA,TN,,regional,4,2017-03-22,48,97,239.2,255,455,125.18,97.74,82.26,76.17,21.94
+2017vagle,CHS District - Central Virginia Event,USA,VA,chs,district,4,2017-03-24,37,93,240.4,241,445,125.53,94.74,68.74,77.4,20.51
+2017wasno,PNW District - Glacier Peak Event,USA,WA,pnw,district,4,2017-03-24,40,97,259.3,257,465,121.32,101.27,79.61,81.52,20.7
+2017wimi,Wisconsin Regional,USA,WI,,regional,4,2017-03-22,54,109,245,254,473,119.01,104.16,81.8,79.53,19.36
+2017cair,Orange County Regional,USA,CA,,regional,5,2017-03-29,52,104,245,245,545,128.72,97.3,76.55,74.26,22.1
+2017casj,Silicon Valley Regional,USA,CA,,regional,5,2017-03-29,60,106,254.5,253,522,170.86,99.51,82.47,76.49,24.54
+2017cthar,NE District - Hartford Event,USA,CT,ne,district,5,2017-03-31,42,99,252,250,522,150.18,94.85,79.57,78.43,22.7
+2017hiho,Hawaii Regional,USA,HI,,regional,5,2017-03-29,37,85,204.6,210,358,123.56,87.03,53.35,67.17,23.96
+2017idbo,Idaho Regional,USA,ID,,regional,5,2017-03-29,38,87,237.7,235,425,114.62,96.32,65,73.23,20.97
+2017ilch,Midwest Regional,USA,IL,,regional,5,2017-03-29,53,97,256.1,256,470,141.07,101.58,83.31,76.46,24.27
+2017melew,NE District - Pine Tree Event,USA,ME,ne,district,5,2017-03-30,40,98,257.9,257,450,121.56,104.21,72.62,79.83,22.19
+2017mihow,FIM District - Howell Event,USA,MI,fim,district,5,2017-03-30,39,92,254.6,255,498,113.72,97.53,79.85,82.94,17.71
+2017miken,FIM District - East Kentwood Event,USA,MI,fim,district,5,2017-03-30,39,96,247.8,255,471,120.17,100.13,69.56,77.33,23.65
+2017milsu,FIM District - Lake Superior State University Event,USA,MI,fim,district,5,2017-03-30,39,95,232.9,235,479,113.81,92.21,71.14,73.68,21
+2017mitry,FIM District - Troy Event,USA,MI,fim,district,5,2017-03-30,41,98,229,237,390,118.97,100.89,60.35,71.84,27.09
+2017mxto,Laguna Regional,Mexico,,,regional,5,2017-03-29,35,80,196,199,400,117.5,75.06,44,58.92,21.59
+2017nccmp,FIRST North Carolina State Championship,USA,NC,fnc,district_cmp,5,2017-03-31,32,80,284.2,285,476,119.1,99.77,81.41,89.33,16.19
+2017njski,MAR District - Montgomery Event,USA,NJ,fma,district,5,2017-03-31,38,94,270.9,266,496,130.04,101.37,77.12,83.56,20.19
+2017nyli,SBPLI Long Island Regional,USA,NY,,regional,5,2017-03-29,55,109,249.1,251,555,117.19,104.21,82.82,78.48,19.23
+2017ohcl,Buckeye Regional,USA,OH,,regional,5,2017-03-29,60,106,246.6,251,477,120.29,103.83,82.68,75.73,21.38
+2017onlon,"ONT District - Western University, Engineering Event",Canada,ON,ont,district,5,2017-03-31,35,88,216.8,206,430,115.19,84.06,56.13,67.72,22.82
+2017onwin,ONT District - Windsor Essex Great Lakes Event,Canada,ON,ont,district,5,2017-03-30,28,73,259.3,259,456,134.04,99.29,48.59,82.03,28.71
+2017orlak,PNW District - Lake Oswego Event,USA,OR,pnw,district,5,2017-03-30,30,77,223.9,230,460,108.08,88.92,52.64,71.38,20.58
+2017txwa,Brazos Valley Regional,USA,TX,,regional,5,2017-03-30,41,94,231.1,238,380,123.09,94.95,66.73,71.97,24.76
+2017txwo,Lone Star North Regional,USA,TX,,regional,5,2017-03-30,33,78,252.3,255,474,121.35,99.28,60.13,78.03,23.88
+2017waahs,PNW District - Auburn Event,USA,WA,pnw,district,5,2017-03-31,35,87,242.3,240,395,116.95,99.27,63.22,78.11,22.46
+2017abca,Western Canada Regional,Canada,AB,,regional,6,2017-04-05,48,89,208.5,205,422,131.62,88.28,64.29,64.21,23.86
+2017azpx,Arizona West Regional,USA,AZ,,regional,6,2017-04-05,42,94,228.2,230,478,122.65,98.96,66.78,70.13,26.43
+2017chcmp,FIRST Chesapeake District Championship sponsored by Booz Allen Hamilton,USA,VA,chs,district_cmp,6,2017-04-05,58,132,293.8,295,470,122.64,106.89,99.27,94.99,11.71
+2017gacmp,Peachtree State Championship,USA,GA,pch,district_cmp,6,2017-04-05,45,105,258.5,255,454,124.98,99.71,83.79,81.73,21.03
+2017incmp,Indiana State Championship,USA,IN,fin,district_cmp,6,2017-04-06,32,83,304.9,297,464,126.39,108.1,84.91,95,15.08
+2017miliv,FIM District - Livonia Event,USA,MI,fim,district,6,2017-04-06,41,98,222,231,345,108.25,93.45,63.08,69.62,21.9
+2017mimar,FIM District - Marysville Event,USA,MI,fim,district,6,2017-04-06,40,96,267.3,265,462,118.67,102.58,83.06,84.44,19.65
+2017mishe,FIM District - Shepherd Event,USA,MI,fim,district,6,2017-04-06,40,97,254.6,255,451,129.55,99.83,76.07,81.22,21.89
+2017mitvc,FIM District - Traverse City Event,USA,MI,fim,district,6,2017-04-06,39,95,240.6,245,446,110.99,91.6,72.2,76.99,20.5
+2017mnmi,Minnesota 10000 Lakes Regional,USA,MN,,regional,6,2017-04-05,63,101,220.4,231,445,121.45,93.58,78.92,69.65,21.81
+2017mnmi2,Minnesota North Star Regional,USA,MN,,regional,6,2017-04-05,60,97,242.5,240,504,122.63,99.78,81.28,72.7,23.32
+2017mrcmp,FIRST Mid-Atlantic District Championship sponsored by Johnson & Johnson,USA,PA,fma,district_cmp,6,2017-04-05,60,136,309.4,306,476,123.93,111.59,101.63,98.15,12.11
+2017necmp,New England District Championship,USA,NH,ne,district_cmp,6,2017-04-05,64,146,314.4,308,517,142.15,114.69,103.65,100.18,14.43
+2017nvlv,Las Vegas Regional,USA,NV,,regional,6,2017-04-05,47,88,282.2,270,516,151.7,104.23,78.35,85.66,23.47
+2017nyny,New York City Regional,USA,NY,,regional,6,2017-04-06,48,98,214.7,210,495,118.05,90.73,62.54,63.51,25.68
+2017onham,ONT District - McMaster University Event,Canada,ON,ont,district,6,2017-04-07,42,101,266.9,258,513,149.74,104.48,79.8,81.62,25.1
+2017onnob,ONT District - North Bay Event,Canada,ON,ont,district,6,2017-04-06,26,69,250.4,259,455,118.46,92.5,53.1,79.03,23.66
+2017pncmp,Pacific Northwest District Championship,USA,WA,pnw,district_cmp,6,2017-04-05,64,146,298.6,296,484,130.72,111.3,99.17,94.84,14.7
+2017txsa,Alamo Regional,USA,TX,,regional,6,2017-04-05,48,99,208.5,210,405,119.37,88.97,59.85,64.27,22.98
+2017micmp,Michigan State Championship,USA,MI,fim,district_cmp,7,2017-04-15,12,6,382.3,448,500,140.38,104.01,,109.68,12.53
+2017micmp1,Michigan State Championship - Consumers Energy Division,USA,MI,fim,district_cmp,7,2017-04-12,40,96,311.8,306,496,117.29,110.16,97.58,98.45,11.59
+2017micmp2,Michigan State Championship - Dow Division,USA,MI,fim,district_cmp,7,2017-04-12,40,96,319.6,312,503,140.78,114.42,95.89,100.23,14.72
+2017micmp3,Michigan State Championship - DTE Energy Foundation Division,USA,MI,fim,district_cmp,7,2017-04-12,40,99,307.5,305,481,125.34,107.67,94.76,98.02,11.23
+2017micmp4,Michigan State Championship - Ford Division,USA,MI,fim,district_cmp,7,2017-04-12,40,99,316,311,507,120.28,111.59,99.81,99.56,13.91
+2017oncmp,FIRST Ontario Provincial Championship,Canada,ON,ont,district_cmp,7,2017-04-12,60,125,321.1,315,542,156.55,118.35,104.01,100.99,16.26
+2017wila,Seven Rivers Regional,USA,WI,,regional,7,2017-04-12,51,100,272.2,269,533,163.36,102.4,86.35,84.97,21.06
+2017arc,Archimedes Division,USA,MO,,champs_div,8,2017-04-26,66,127,321.5,321,511,124.57,116.07,105.8,99.96,15.2
+2017cars,Carson Division,USA,MO,,champs_div,8,2017-04-26,68,129,326.9,325,541,146.28,124.5,106.02,101.63,17.3
+2017carv,Carver Division,USA,TX,,champs_div,8,2017-04-19,67,130,313.7,305,542,148.81,117.7,103.59,97.03,18.81
+2017cmpmo,Einstein Field (St. Louis),USA,MO,,einstein,8,2017-04-29,20,17,468.7,478,547,167.12,123.61,,122.38,20.05
+2017cmptx,Einstein Field (Houston),USA,TX,,einstein,8,2017-04-22,20,17,454.4,470,561,146.53,118.74,,114.94,20.2
+2017cur,Curie Division,USA,MO,,champs_div,8,2017-04-26,68,131,325,315,605,154.62,119.95,107.2,101.8,16.18
+2017dal,Daly Division,USA,MO,,champs_div,8,2017-04-26,68,131,335.9,345,550,162.33,119.61,112.5,106.1,14.93
+2017dar,Darwin Division,USA,MO,,champs_div,8,2017-04-26,68,130,324.4,311,540,168.99,117.2,107.11,100.83,19.1
+2017gal,Galileo Division,USA,TX,,champs_div,8,2017-04-19,67,129,284,285,522,124.66,112.75,99.46,89.45,18.5
+2017hop,Hopper Division,USA,TX,,champs_div,8,2017-04-19,67,128,288.7,287,507,131.36,116.53,98.5,88.59,21.98
+2017new,Newton Division,USA,TX,,champs_div,8,2017-04-19,67,129,306.7,301,555,151.61,113.43,103.17,94.33,21.38
+2017roe,Roebling Division,USA,TX,,champs_div,8,2017-04-19,66,126,305.4,301,531,138.02,114.73,100.02,92.99,19.61
+2017tes,Tesla Division,USA,MO,,champs_div,8,2017-04-26,68,134,308.9,306,500,128.6,114.94,103.53,94.39,19.23
+2017tur,Turing Division,USA,TX,,champs_div,8,2017-04-19,67,128,299,295,507,129.1,115.61,100.98,93.48,18.22
