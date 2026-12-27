@@ -14,6 +14,7 @@ Every chart here is drawn from real matches and real scouting, answers one quest
 
 | I want to | Go to |
 |---|---|
+| study teams, robot designs and the quality of my scouting | `strategy.html` in the gallery, and [how its numbers are made](docs/STRATEGY.md) |
 | look through all the charts | the gallery: run it as shown below, or browse [every chart by question](docs/ALL-CHARTS.md) |
 | clean, join and calculate scouting data | [Work with data](guide/README.md): 49 recipes in JavaScript and Python |
 | change a chart or make a new one | [Make a chart](docs/MAKE-A-CHART.md) |

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategy · chartsVault</title>
+<meta name="description" content="Team profiles, robot design and scouting quality for ten FRC seasons, calculated from real matches and real scouting.">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#00316e">
+<link rel="preload" href="vendor/metropolis-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="lib/vault.css">
+<link rel="stylesheet" href="site/site.css">
+<script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="chartsVault home"><img src="site/brand/emblem.svg" alt="" width="50" height="30"><img src="site/brand/wordmark.svg" alt="" width="158" height="15"></a>
+  <nav aria-label="Main">
+    <a href="index.html">Charts</a>
+    <a href="season.html">Seasons and rules</a>
+    <a href="strategy.html" aria-current="page">Strategy</a>
+    <a href="data.html">Work with data</a>
+    <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/MAKE-A-CHART.md">Make a chart</a>
+  </nav>
+  <button class="theme" type="button">Dark mode</button>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <h1 class="title"><span class="sr">Strategy</span><svg class="word" viewBox="0 -740 6432 760" aria-hidden="true"><path style="--i:0" transform="translate(0)" d="M463,-180L55,-180 55,0 624,0 704,-80 704,-373 624,-451 291,-451 271,-471 271,-528 291,-548 699,-548 699,-728 130,-728 50,-648 50,-353 130,-277 463,-277 483,-257 483,-200z"/><path style="--i:1" transform="translate(754)" d="M40,-728L40,-548 276,-548 276,0 497,0 497,-548 733,-548 733,-728 40,-728z"/><path style="--i:2" transform="translate(1527)" d="M521,0L763,0 602,-232 662,-232 762,-325 762,-648 682,-728 50,-728 50,0 271,0 271,-232 363,-232zM271,-395L271,-548 519,-548 539,-528 539,-415 519,-395z"/><path style="--i:3" transform="translate(2340)" d="M343,-257L426,-497 508,-257zM251,0L286,-96 565,-96 600,0 831,0 560,-728 291,-728 20,0z"/><path style="--i:4" transform="translate(3191)" d="M40,-728L40,-548 276,-548 276,0 497,0 497,-548 733,-548 733,-728 40,-728z"/><path style="--i:5" transform="translate(3964)" d="M271,-277L638,-277 638,-451 271,-451 271,-548 688,-548 688,-728 50,-728 50,0 688,0 688,-180 271,-180z"/><path style="--i:6" transform="translate(4702)" d="M541,-285L541,-180 291,-180 271,-200 271,-528 291,-548 719,-548 719,-728 130,-728 50,-648 50,-80 130,0 759,0 759,-456 418,-456 418,-285z"/><path style="--i:7" transform="translate(5511)" d="M901,-728L650,-728 461,-455 273,-728 20,-728 352,-257 352,0 573,0 573,-256z"/></svg></h1>
+    <p>Who is good, why, and can we trust the numbers? Choose a season, then a question. Everything is calculated in your browser from the files in this vault.</p>
+  </div>
+  <div class="tools" id="years" role="group" aria-label="Season"></div>
+  <div class="tools views" id="views" role="group" aria-label="Question"></div>
+  <div id="view" class="strategy-view"></div>
+  <p class="quiet how"><a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/STRATEGY.md">How these numbers are made, and how to add your own season</a></p>
+</main>
+<footer><div class="wrap">
+  <div class="ga" role="img" aria-label="General Angels"></div>
+  <div>
+    <p>Made by General Angels, FRC team 2230.</p>
+    <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+    <p>Not affiliated with FIRST.</p>
+  </div>
+</div></footer>
+<script type="module" src="site/strategy-page.js"></script>
+</body>
+</html>

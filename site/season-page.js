@@ -20,7 +20,7 @@ if (!s) {
   document.title = `${year} ${r.game} · chartsVault`
   const phase = { auto: 'Autonomous', teleop: 'Teleop', endgame: 'Endgame', playoff: 'Playoffs' }
   page.innerHTML = `${tabs}
-    <div class="intro"><h1 class="title"><span class="sr">${year} ${escape(r.game)}</span>${TITLES[year] ?? escape(`${year} ${r.game}`)}</h1><p>${escape(r.tagline)}</p></div>
+    <div class="intro"><h1 class="title"><span class="sr">${year} ${escape(r.game)}</span>${TITLES[year] ?? escape(`${year} ${r.game}`)}</h1><p>${escape(r.tagline)}</p><p><a href="strategy.html?year=${year}">Teams, robot designs and scouting quality in ${year}</a></p></div>
     <div class="cols">
       <section><h2>The field</h2><div id="field"></div><p class="quiet">Drawn from the shapes in <a href="seasons/${year}/season.json">season.json</a>, in metres.</p></section>
       <section><h2>What decided matches</h2><ul class="strategy">${(r.strategy ?? []).map((t) => `<li>${escape(typeof t === 'string' ? t : t.text ?? t.point ?? t.title ?? Object.values(t).join(': '))}</li>`).join('')}</ul></section>
