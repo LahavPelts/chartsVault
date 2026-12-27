@@ -11,7 +11,7 @@ export const meta = {
   data: ['season_matches.csv', 'events.csv'],
   scope: 'Every match of 2024 worldwide, official scores',
   shape: '[{ level, scores, mid, low, high, density: [{ score, share }] }] one row per level of play',
-  read: 'Each strip is one level of play, from local events at the top to the world finals (Einstein) at the bottom. The darker the strip, the more alliances finished with that score. The black mark is the median: half scored less, half scored more. Einstein has only 30 scores, so its strip is a rough picture.',
+  read: 'Each strip is one level of play, from local events at the top to the world finals (Einstein) at the bottom. The stronger the colour, the more alliances finished with that score. The upright mark is the median: half scored less, half scored more. Einstein has only 30 scores, so its strip is a rough picture.',
   adapt: 'Change LEVELS to group events in another way, for example by week or by country.',
 }
 

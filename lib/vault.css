@@ -1,52 +1,53 @@
 /* Chart colours and chrome. Charts never hard-code a colour: they use these names,
    so light mode, dark mode and your own team colours all come from this one file.
 
-   Red and blue mean ALLIANCES and nothing else.
+   The colours are General Angels navy (#00316e) and pink (#fbb4c6), stepped so they read on both backgrounds.
+   Bright red and bright blue mean ALLIANCES and nothing else.
    s1-s6  separate series, always taken in this order (checked for colour-blind safety)
-   q1-q9  low to high, one hue            o1-o9  a second low-to-high ramp
+   q1-q9  low to high, navy              o1-o9  a second low-to-high ramp, pink
    d1-d9  below / at / above a midpoint   good, warn, bad  status, always with a word or icon */
 :root {
   color-scheme: light dark;
-  --page: light-dark(#eef0f2, #0d1013);
-  --surface: light-dark(#ffffff, #15191d);
-  --ink: light-dark(#14181c, #edf0f2);
-  --ink-2: light-dark(#57616a, #9ba5ad);
-  --grid: light-dark(#e6e9ec, #272d33);
-  --axis: light-dark(#bcc4ca, #434c54);
-  --muted: light-dark(#b9c1c7, #4e5861);
-  --faint: light-dark(#eef1f3, #20262b);
+  --page: light-dark(#eef2f9, #060c1a);
+  --surface: light-dark(#ffffff, #0c1730);
+  --ink: light-dark(#0b1f42, #eef3fc);
+  --ink-2: light-dark(#51617e, #9fb0cf);
+  --grid: light-dark(#e4e9f2, #1c2a49);
+  --axis: light-dark(#b7c2d6, #3b4e78);
+  --muted: light-dark(#b5bfd1, #646c7b);
+  --faint: light-dark(#edf1f8, #152342);
 
   --red: light-dark(#e2152b, #da3838);
   --blue: light-dark(#0359d8, #1a70e0);
   --red-soft: light-dark(#fbdcdf, #42191c);
-  --blue-soft: light-dark(#d8e5fa, #122a4a);
+  --blue-soft: light-dark(#d8e5fa, #17386b);
 
-  --s1: light-dark(#009892, #16b6a6);
-  --s2: light-dark(#ed6d13, #f66b04);
-  --s3: light-dark(#6c3ca6, #a184f3);
-  --s4: light-dark(#e2ae2d, #b79944);
-  --s5: light-dark(#f05fa7, #d756a2);
-  --s6: light-dark(#33862b, #4da90e);
+  --s1: light-dark(#2c4c92, #6699f0);
+  --s2: light-dark(#e66b96, #ff92ae);
+  --s3: light-dark(#007849, #0a846e);
+  --s4: light-dark(#d6a51c, #c79006);
+  --s5: light-dark(#9a77f6, #9661cb);
+  --s6: light-dark(#a94900, #aa6433);
 
-  --q1: light-dark(#e1f5f2, #142b28);  --o1: light-dark(#ffece2, #342117);
-  --q2: light-dark(#c3e9e2, #173e39);  --o2: light-dark(#fcd7c3, #4d2e1c);
-  --q3: light-dark(#a0d9d0, #17544d);  --o3: light-dark(#f8be9e, #6a3b1f);
-  --q4: light-dark(#78c7bb, #156a61);  --o4: light-dark(#f1a071, #884922);
-  --q5: light-dark(#4ab2a5, #178378);  --o5: light-dark(#e77f3e, #aa5823);
-  --q6: light-dark(#1c9a8d, #1f9c8f);  --o6: light-dark(#cf630d, #cd6722);
-  --q7: light-dark(#008075, #2ab5a6);  --o7: light-dark(#ac5107, #eb7c33);
-  --q8: light-dark(#00655c, #4ecfc0);  --o8: light-dark(#893e01, #f79f6c);
-  --q9: light-dark(#004942, #8de8db);  --o9: light-dark(#632d08, #fbc8ac);
+  --q1: light-dark(#e8f1fe, #1b2738);  --o1: light-dark(#ffeaef, #361e25);
+  --q2: light-dark(#cee1fe, #243753);  --o2: light-dark(#ffd2dd, #502934);
+  --q3: light-dark(#aecefd, #2e4a73);  --o3: light-dark(#feb5c8, #6e3345);
+  --q4: light-dark(#8eb8f6, #385c92);  --o4: light-dark(#f892b0, #8d3e57);
+  --q5: light-dark(#6d9fe9, #4572b4);  --o5: light-dark(#ef6d97, #b0496b);
+  --q6: light-dark(#5286d3, #5488d5);  --o6: light-dark(#d64e7e, #d45480);
+  --q7: light-dark(#406eb3, #639ef6);  --o7: light-dark(#b23f68, #f36896);
+  --q8: light-dark(#31578e, #8ab9fe);  --o8: light-dark(#8e2f51, #ff90b1);
+  --q9: light-dark(#223e68, #bbd6ff);  --o9: light-dark(#67233a, #fec1d1);
 
-  --d1: light-dark(#904000, #fca676);
-  --d2: light-dark(#c85d00, #e8721c);
-  --d3: light-dark(#e88e59, #a85419);
-  --d4: light-dark(#f8c4a8, #69391c);
-  --d5: light-dark(#e9ecee, #2c3339);
-  --d6: light-dark(#a5ded5, #18524b);
-  --d7: light-dark(#5fbaae, #177f74);
-  --d8: light-dark(#089487, #1fafa0);
-  --d9: light-dark(#056960, #5dd5c6);
+  --d1: light-dark(#953155, #ff9cb7);
+  --d2: light-dark(#cf4878, #f05c8f);
+  --d3: light-dark(#ef7fa1, #b94a74);
+  --d4: light-dark(#fdbccd, #85385a);
+  --d5: light-dark(#eaecee, #2e323a);
+  --d6: light-dark(#b5d3fe, #2d4870);
+  --d7: light-dark(#7ba9ed, #436eaf);
+  --d8: light-dark(#4c80cd, #5d98f0);
+  --d9: light-dark(#345a93, #96c0fe);
 
   --good: light-dark(#0a8f1e, #0aac23);
   --warn: #fbb315;
@@ -54,9 +55,9 @@
 
   /* text that sits on top of a filled mark */
   --on-dark: #ffffff;
-  --on-light: #14181c;
-  --on-lo: light-dark(#14181c, #ffffff);
-  --on-hi: light-dark(#ffffff, #0d1013);
+  --on-light: #0a1a38;
+  --on-lo: light-dark(#0a1a38, #ffffff);
+  --on-hi: light-dark(#ffffff, #081226);
 }
 [data-theme='light'] { color-scheme: light; }
 [data-theme='dark'] { color-scheme: dark; }

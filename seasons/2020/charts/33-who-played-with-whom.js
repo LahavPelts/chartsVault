@@ -10,7 +10,7 @@ export const meta = {
   data: ['matches.csv', 'teams.csv'],
   scope: 'Israel district event 1, 2020: 32 teams, 59 qualification matches; the picture shows the first matches only',
   shape: '[{ team, name, x, y, partners, after, matches }] one row per team; x and y are 0 to 1, after = matches played when all teams are connected',
-  read: 'Each dot is a team. A line means that the two were partners in one of the first matches. Partners pull each other close and all other teams push apart, so only the lines matter, not left or right. The orange chain joins two teams that are as far apart as possible, by the shortest way between them. This matters for OPR, a rating that splits alliance scores between the robots: it can only compare teams that are linked like this, and it needs at least as many scores as there are robots.',
+  read: 'Each dot is a team. A line means that the two were partners in one of the first matches. Partners pull each other close and all other teams push apart, so only the lines matter, not left or right. The pink chain joins two teams that are as far apart as possible, by the shortest way between them. This matters for OPR, a rating that splits alliance scores between the robots: it can only compare teams that are linked like this, and it needs at least as many scores as there are robots.',
   adapt: 'Change EVENT. For another network, for example who scouted with whom, fill partners with your own lists.',
 }
 

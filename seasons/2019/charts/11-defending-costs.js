@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_4611_ohcl.csv',
   scope: 'Buckeye Regional 2019, robots that appeared in 90 qualification matches',
   shape: '[{ group, robots, mean, low, high, n, points: [12, 9, ...] }] one row per group',
-  read: 'Each dot is one robot in one match, moved sideways at random so that dots do not hide each other. The dark bar is the average and the box around it shows how far off that average could be by luck (95% range). Defenders are robots that played defense in 2 or more matches. Compare the two columns on the right: they are the same robots. Points are 2 per hatch panel and 3 per cargo, counted by scouts.',
+  read: 'Each dot is one robot in one match, moved sideways at random so that dots do not hide each other. The thick line is the average and the box around it shows how far off that average could be by luck (95% range). Defenders are robots that played defense in 2 or more matches. Compare the two columns on the right: they are the same robots. Points are 2 per hatch panel and 3 per cargo, counted by scouts.',
   adapt: 'Works for any yes or no question about a match: defended, broke down, started on Level 2. Change isDefense().',
 }
 

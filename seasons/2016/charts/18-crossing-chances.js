@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_citrus1678.csv',
   scope: 'Hopper Division 2016, 75 robots, 9 or 10 matches each',
   shape: '[{ team, crossings, matches, chance, usual }] one row per robot and number of crossings, busiest robot first',
-  read: 'A crossing means driving over a defense, and the same defense can be crossed again. Column height is the share of a robot’s matches with exactly that many crossings, so the columns add up to 100%. With 10 matches, one match is already 10%, so treat small differences as luck. The short dark lines are the shares for all robots together. Counted by scouts in the stands.',
+  read: 'A crossing means driving over a defense, and the same defense can be crossed again. Column height is the share of a robot’s matches with exactly that many crossings, so the columns add up to 100%. With 10 matches, one match is already 10%, so treat small differences as luck. The short lines are the shares for all robots together. Counted by scouts in the stands.',
   adapt: 'Pick any small count per match: cycles, climbs, notes. Set EVENT, and SHOW for how many robots are in the list.',
 }
 
@@ -38,11 +38,11 @@ export function draw(el, rows, ctx) {
   legend(f, [{ label: `Team ${state.team}`, color: C.s1 }, { label: 'All robots at the event', color: C.ink2, shape: 'line' }])
   xAxis(f, x, { label: 'Crossings in one match' })
   yAxis(f, y, { label: 'Chance', format: fmt.pct, ticks: 5 }).select('.axis-label').attr('y', -12)
-  // a number sits on its column, unless the dark line runs through that spot
+  // a number sits on its column, unless the short line runs through that spot
   const top = (d) => { const gap = y(d.chance) - y(d.usual); return gap > 0 && gap < 24 ? y(d.usual) : y(d.chance) }
   const wide = Math.min(x.bandwidth(), 40), left = (d) => x(d.crossings) + (x.bandwidth() - wide) / 2
   f.g.append('g').selectAll('path').data(show.filter((d) => d.chance)).join('path').attr('d', (d) => bar(left(d), y(d.chance), wide, f.h - y(d.chance), 'up')).attr('fill', C.s1)
-  f.g.append('g').selectAll('rect').data(show).join('rect').attr('x', (d) => left(d) - 5).attr('width', wide + 10).attr('y', (d) => y(d.usual) - 1.5).attr('height', 3).attr('fill', C.ink2)
+  f.g.append('g').selectAll('rect').data(show).join('rect').attr('x', (d) => left(d) - 5).attr('width', wide + 10).attr('y', (d) => y(d.usual) - 1.5).attr('height', 3).attr('fill', C.ink).attr('stroke', C.surface).attr('stroke-width', 1.5)
   f.g.append('g').selectAll('text').data(show.filter((d) => d.chance)).join('text').attr('class', 'strong halo').attr('text-anchor', 'middle')
     .attr('x', (d) => x(d.crossings) + x.bandwidth() / 2).attr('y', (d) => top(d) - 7).style('font-size', '12px').text((d) => fmt.pct(d.chance))
   const hits = f.g.append('g').selectAll('rect').data(show).join('rect').attr('x', (d) => x(d.crossings) - x.step() * 0.15).attr('width', x.step()).attr('height', f.h).attr('fill', 'transparent')

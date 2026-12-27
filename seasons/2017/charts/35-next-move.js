@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, bar, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, bar, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, sortBy } from '../../../lib/data.js'
 import { rateInterval } from '../../../lib/stats.js'
 
@@ -46,7 +46,7 @@ export function draw(el, rows) {
 
   const g = f.g.append('g').selectAll('g').data(rows).join('g')
   const marks = g.append('path').attr('d', (d, i) => bar(0, y(i), Math.max(2, x(d.value)), thick)).attr('fill', (d, i) => (i ? C.muted : C.s1))
-  g.append('path').attr('fill', 'none').attr('stroke', C.ink).attr('stroke-width', 1.5).attr('d', (d, i) => { const m = y(i) + thick / 2; return `M${x(d.low)},${m - 4}v8m0,-4H${x(d.high)}m0,-4v8` })
+  cased(g.append('path').attr('fill', 'none').attr('stroke', C.ink).attr('stroke-width', 1.5).attr('d', (d, i) => { const m = y(i) + thick / 2; return `M${x(d.low)},${m - 4}v8m0,-4H${x(d.high)}m0,-4v8` }))
 
   const name = g.append('text').attr('class', 'strong').style('font-size', '12px')
   if (phone) {

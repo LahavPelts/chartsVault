@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, legend, bar, tip, cat, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, legend, bar, tip, cat, C, fmt, cased } from '../../../lib/vault.js'
 import { median } from '../../../lib/stats.js'
 
 export const meta = {
@@ -41,8 +41,8 @@ export function draw(el, rows) {
   const marks = f.g.append('g').selectAll('path').data(sides).join('path')
     .attr('d', (d) => bar(d.side === 'winners' ? x(0) + 1 : x(0) - 1 - long(d), y(d.high) + 1, long(d), h, d.end)).attr('fill', (d) => color(d.side))
 
-  f.g.append('g').selectAll('line').data([[middleWin, x(0), f.w], [middleLoss, 0, x(0)]]).join('line').attr('class', 'ref').style('stroke', C.ink)
-    .attr('x1', (d) => d[1]).attr('x2', (d) => d[2]).attr('y1', (d) => y(d[0])).attr('y2', (d) => y(d[0]))
+  cased(f.g.append('g').selectAll('line').data([[middleWin, x(0), f.w], [middleLoss, 0, x(0)]]).join('line').attr('class', 'ref').style('stroke', C.ink)
+    .attr('x1', (d) => d[1]).attr('x2', (d) => d[2]).attr('y1', (d) => y(d[0])).attr('y2', (d) => y(d[0])))
   f.g.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y2', f.h).attr('stroke', C.axis)
   tip(marks, (d) => ({ title: `${d.low} to ${d.high - 1} points`, rows: [['Won with it', fmt.int(d.winners), color('winners')], ['Lost with it', fmt.int(d.losers), color('losers')], ['Chance to win', fmt.pct(d.winRate)]] }))
 }

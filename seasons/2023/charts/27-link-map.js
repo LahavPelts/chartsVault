@@ -42,7 +42,7 @@ export function draw(el, [data]) {
   const x = d3.scaleBand(COLUMNS, [0, f.w]), y = d3.scaleBand(names, [0, f.h]).paddingInner(0.12)
   const cx = (c) => x(c) + x.bandwidth() / 2, cy = (row) => y(row) + y.bandwidth() / 2, r = Math.min(x.bandwidth(), y.bandwidth()) * 0.27
   // the real pieces were yellow cones and purple cubes
-  const color = { cone: C.s4, cube: C.s3 }, shape = { cone: d3.symbolTriangle, cube: d3.symbolSquare }, high = y.bandwidth() * 0.78
+  const color = { cone: C.s4, cube: C.s5 }, shape = { cone: d3.symbolTriangle, cube: d3.symbolSquare }, high = y.bandwidth() * 0.78
 
   legend(f, [
     { label: 'Cone', color: color.cone }, { label: 'Cube', color: color.cube },

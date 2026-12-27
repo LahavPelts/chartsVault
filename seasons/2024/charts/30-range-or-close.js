@@ -11,7 +11,7 @@ export const meta = {
   data: ['cycles_wildstang.csv', 'scouting_wildstang.csv'],
   scope: 'Newton division 2024, teleop speaker shots in 125 qualification matches',
   shape: '[{ who, note, matches, zones: [{ zone, shots, made, perMatch, rate }] }] one row per map, the event first',
-  read: 'Each map is one half of the field with the speaker on the left wall. A bigger circle means more shots per robot in a match; a darker one means more of them went in. Scouts recorded only two zones: touching the subwoofer (the ramp below the speaker) or anywhere else. So the right circle stands for the whole rest of the field, not for one spot. A grey circle means fewer than 10 shots: too few for a fair percentage, so the count is written instead.',
+  read: 'Each map is one half of the field with the speaker on the left wall. A bigger circle means more shots per robot in a match; a stronger colour means more of them went in. Scouts recorded only two zones: touching the subwoofer (the ramp below the speaker) or anywhere else. So the right circle stands for the whole rest of the field, not for one spot. A grey circle means fewer than 10 shots: too few for a fair percentage, so the count is written instead.',
   adapt: 'Put your next opponents in ROBOTS. With exact shot positions, replace SPOTS by the average position of each zone.',
 }
 

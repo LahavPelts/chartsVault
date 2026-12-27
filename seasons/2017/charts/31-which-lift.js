@@ -10,7 +10,7 @@ export const meta = {
   data: 'scouting_calb4201.csv',
   scope: 'Los Angeles Regional 2017, matches 1 to 56, 317 scouted robot starts',
   shape: '[{ start, label, lift, starts, gears, low, high }] one row per starting spot',
-  read: 'The airship seen from above, with your driver station wall at the bottom. Each pale arrow is as wide as the number of robots that started there; the dark core is the part that delivered an auto gear. Robots that did not try count as no gear. Scouts wrote down the start, not the lift, so each arrow points to the closest lift. Red and blue robots are counted together.',
+  read: 'The airship seen from above, with your driver station wall at the bottom. Each wide arrow is as wide as the number of robots that started there; the coloured core is the part that delivered an auto gear. Robots that did not try count as no gear. Scouts wrote down the start, not the lift, so each arrow points to the closest lift. Red and blue robots are counted together.',
   adapt: 'Change SPOTS to next season’s starting places and the field element each one aims at.',
 }
 

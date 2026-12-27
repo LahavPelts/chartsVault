@@ -11,7 +11,7 @@ export const meta = {
   data: ['teams.csv', 'matches.csv'],
   scope: 'Pacific Northwest district championship 2025, all 50 robots',
   shape: '[{ team, name, value, group, playoffs }] one row per robot, best first',
-  read: 'Every block is one robot, stacked over its rating. The rating is EPA, the points a robot adds in one match. A tall column means many robots are alike. Teal robots played in the playoffs, grey ones did not. Blocks have a team number only in the better half of the event, and the best robot of a column is at its top.',
+  read: 'Every block is one robot, stacked over its rating. The rating is EPA, the points a robot adds in one match. A tall column means many robots are alike. Blue robots played in the playoffs, grey ones did not. Blocks have a team number only in the better half of the event, and the best robot of a column is at its top.',
   adapt: 'Works for any one number per robot. Change STEP so that the tallest column has 8 to 15 blocks.',
 }
 

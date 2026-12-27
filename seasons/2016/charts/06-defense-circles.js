@@ -48,7 +48,7 @@ export function draw(el, rows) {
   })
   marks.append('circle').attr('cy', -size / 2 + 3).attr('r', (d) => radius(d.value)).attr('fill', C.s1)
   marks.append('text').attr('class', 'strong').attr('y', -size / 2 + 8).attr('text-anchor', 'middle')
-    .style('font-size', wide ? '14px' : '11px').style('fill', 'var(--on-light)').text((d) => fmt.one(d.value))
+    .style('font-size', wide ? '14px' : '11px').style('fill', 'var(--on-hi)').text((d) => fmt.one(d.value))
   marks.each(function (d) {   // long names take two lines
     const words = d.defense.split(' '), lines = wide || words.length === 1 ? [d.defense] : [words.slice(0, -1).join(' '), words.at(-1)]
     d3.select(this).selectAll('.name').data(lines).join('text').attr('class', 'name').attr('text-anchor', 'middle')

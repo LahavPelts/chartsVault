@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_spartronics.csv',
   scope: 'Pacific Northwest district championship 2025, the 8 most reliable scorers, 10 or 11 scouted matches each',
   shape: '[{ team, matches, reached, steps: [{ coral, share }] }] one row per robot, most reliable first',
-  read: 'Each robot has its own strip. The height at a number is the share of its matches with at least that much coral, auto included. Every strip starts at 100% and comes down like stairs. A strip that stays tall and then drops at once is a reliable robot; long low stairs mean a few lucky matches. The dark part starts at the number we need. Coral was counted by scouts, who see about 9 of 10 pieces.',
+  read: 'Each robot has its own strip. The height at a number is the share of its matches with at least that much coral, auto included. Every strip starts at 100% and comes down like stairs. A strip that stays tall and then drops at once is a reliable robot; long low stairs mean a few lucky matches. The strong blue part starts at the number we need. Coral was counted by scouts, who see about 9 of 10 pieces.',
   adapt: 'Set NEED to the number of pieces your plan needs from one robot. Works for any count per match.',
 }
 

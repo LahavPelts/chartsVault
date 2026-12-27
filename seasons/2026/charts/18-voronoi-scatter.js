@@ -9,7 +9,7 @@ export const meta = {
   data: 'teams.csv',
   scope: 'Archimedes division 2026, all 75 robots at the end of the event',
   shape: '[{ team, name, auto, teleop, picked, rival, gap }] one row per robot, most room first; rival is the closest robot, gap the distance to it in widths of the map',
-  read: 'Right means more points in auto, up means more points in teleop. Both are EPA, a rating that says how many points a robot adds per match, calculated from official scores. Each robot owns the part of the map that is closer to it than to any other robot. A dot with much empty space around it has no close rival. In the crowd the cells are tiny, because many robots are alike and one can replace another. Cells at the edge run on to the frame, so there look at the distance to the next dot and not at the size of the cell. The black line joins the robot with the most room to its closest rival. Point anywhere: the owner of that place answers.',
+  read: 'Right means more points in auto, up means more points in teleop. Both are EPA, a rating that says how many points a robot adds per match, calculated from official scores. Each robot owns the part of the map that is closer to it than to any other robot. A dot with much empty space around it has no close rival. In the crowd the cells are tiny, because many robots are alike and one can replace another. Cells at the edge run on to the frame, so there look at the distance to the next dot and not at the size of the cell. The line between two dots joins the robot with the most room to its closest rival. Point anywhere: the owner of that place answers.',
   adapt: 'Works for any two numbers per robot. Set EVENT; only events with pick data have colours.',
 }
 

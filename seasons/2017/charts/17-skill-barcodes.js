@@ -10,7 +10,7 @@ export const meta = {
   data: 'teams.csv',
   scope: 'Carson division 2017, all 68 robots',
   shape: '[{ team, name, skill, value, rank, of }] one row per robot and skill',
-  read: 'Every thin line is one robot, and further right is better. Dark areas are where many robots are alike. The orange line is the robot you picked. Values are ratings (EPA: points a robot adds per match), so a robot that adds nothing can fall just below zero.',
+  read: 'Every thin line is one robot, and further right is better. Crowded areas are where many robots are alike. The pink line is the robot you picked. Values are ratings (EPA: points a robot adds per match), so a robot that adds nothing can fall just below zero.',
   adapt: 'List next season’s skills in SKILLS as name and column. TEAM is the robot shown first.',
 }
 

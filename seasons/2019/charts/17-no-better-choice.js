@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_4611_ohcl.csv',
   scope: 'Buckeye Regional 2019, averages of all 60 robots over 90 qualification matches',
   shape: '[{ team, matches, panels, cargo, unbeaten }] one row per robot, most cargo first',
-  read: 'Further right means more hatch panels, higher means more cargo. The orange robots at the corners of the stepped line are unbeaten: no other robot is at least as good in both. Every grey robot has a better alternative for scoring pieces, though it may still climb or defend better. The choice along the line depends on what your alliance needs. Counted by scouts.',
+  read: 'Further right means more hatch panels, higher means more cargo. The pink robots at the corners of the stepped line are unbeaten: no other robot is at least as good in both. Every grey robot has a better alternative for scoring pieces, though it may still climb or defend better. The choice along the line depends on what your alliance needs. Counted by scouts.',
   adapt: 'Works for any two numbers where more is better. Change panels and cargo in prepare(); for a number where less is better, put a minus in front.',
 }
 

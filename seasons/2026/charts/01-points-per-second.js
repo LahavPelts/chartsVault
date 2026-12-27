@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, legend, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, legend, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { mean, sum } from '../../../lib/stats.js'
 
 export const meta = {
@@ -50,8 +50,8 @@ export function draw(el, rows) {
   const write = (text, at, cls, fill = C.ink) => f.g.append('g').style('pointer-events', 'none').selectAll('text').data(columns).join('text')
     .attr('class', cls).attr('x', middle).attr('y', at).attr('text-anchor', 'middle').style('fill', fill).text(text)
   write((d) => (d.on ? fmt.one(d.rate) : '0'), (d) => (d.on ? y(d.rate) : f.h - 4) - 6, 'strong')
-  write((d) => (d.on ? fmt.int(d.fuel) : ''), (d) => (y(d.rate) + f.h) / 2, 'strong', 'var(--on-light)')
-  if (!narrow) write((d) => (d.on ? 'fuel' : ''), (d) => (y(d.rate) + f.h) / 2 + 14, '', 'var(--on-light)')
+  write((d) => (d.on ? fmt.int(d.fuel) : ''), (d) => (y(d.rate) + f.h) / 2, 'strong', (d) => inkOn(fast(d) ? C.s2 : C.s1))
+  if (!narrow) write((d) => (d.on ? 'fuel' : ''), (d) => (y(d.rate) + f.h) / 2 + 14, '', (d) => inkOn(fast(d) ? C.s2 : C.s1))
   write((d) => (narrow ? d.short : d.part), f.h + 17, '')
   write((d) => `${d.seconds} s`, f.h + 32, 'soft')
   tip(marks, (d) => ({ title: d.part, rows: [['Fuel per second', fmt.one(d.rate)], ['Length', `${d.seconds} s`], ['Fuel in this part', fmt.int(d.fuel)]] }))

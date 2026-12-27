@@ -60,4 +60,6 @@ The points, ranking points and field shapes in every `season.json` were read fro
 
 ## Software and map
 
-D3, its plugins, the Barlow Condensed font and the world outline are in `vendor/`, with their licences in [vendor/LICENSES.txt](../vendor/LICENSES.txt).
+D3, its plugins, the Metropolis font and the world outline are in `vendor/`, with their licences in [vendor/LICENSES.txt](../vendor/LICENSES.txt).
+
+The General Angels name, logo and team lettering in `site/brand/` and `site/titles.js` belong to FRC team 2230. If you copy this project for your own team, put your own there. The lettering is drawn from Galactic Vanguardian by The Fontry, whose free version is for non-commercial use.

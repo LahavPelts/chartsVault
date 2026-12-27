@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6328_chezy2021.csv',
   scope: 'Chezy Champs, an off-season event in 2021: 36 robots that tried to climb, 283 tries; the robots above the event average to choose from',
   shape: '[{ team, tries, before }] one row per robot; tries like [1, 1, 0] in match order, before = [a, b] of the starting curve',
-  read: 'A curve is high where the real climb rate probably is. Grey is what we believe before the first try: this robot is like the others at the event (statisticians call it the prior). Orange is what its own tries say alone. Teal joins both (the posterior). Move the slider to add tries. The number is the average of the teal curve.',
+  read: 'A curve is high where the real climb rate probably is. Grey is what we believe before the first try: this robot is like the others at the event (statisticians call it the prior). Pink is what its own tries say alone. Blue joins both (the posterior). Move the slider to add tries. The number is the average of the blue curve.',
   adapt: 'Works for every yes or no question: climbs, autonomous routines, broken robots. The starting curve is calculated from the other robots, so it fits any event.',
 }
 

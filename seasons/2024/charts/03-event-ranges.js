@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, legend, roomFor, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, legend, roomFor, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, sortBy } from '../../../lib/data.js'
 import { quantile } from '../../../lib/stats.js'
 
@@ -43,8 +43,8 @@ export function draw(el, rows) {
   const bars = f.g.append('g').selectAll('rect').data(rows).join('rect')
     .attr('x', (d) => x(d.low)).attr('width', (d) => x(d.high) - x(d.low)).attr('y', (d) => y(d.name)).attr('height', y.bandwidth()).attr('rx', 3)
     .attr('fill', C.s1)
-  f.g.append('g').style('pointer-events', 'none').selectAll('line').data(rows).join('line')
-    .attr('x1', (d) => x(d.mid)).attr('x2', (d) => x(d.mid)).attr('y1', (d) => y(d.name) - 2).attr('y2', (d) => y(d.name) + y.bandwidth() + 2).attr('stroke', C.ink).attr('stroke-width', 2.5)
+  cased(f.g.append('g').style('pointer-events', 'none').selectAll('line').data(rows).join('line')
+    .attr('x1', (d) => x(d.mid)).attr('x2', (d) => x(d.mid)).attr('y1', (d) => y(d.name) - 2).attr('y2', (d) => y(d.name) + y.bandwidth() + 2).attr('stroke', C.ink).attr('stroke-width', 2.5))
   f.g.append('text').attr('class', 'soft').attr('x', f.w + 44).attr('y', -8).attr('text-anchor', 'end').text('Range')
   f.g.append('g').selectAll('text').data(rows).join('text').attr('class', 'strong').attr('text-anchor', 'end')
     .attr('x', f.w + 44).attr('y', (d) => y(d.name) + y.bandwidth() / 2 + 4).text((d) => fmt.int(d.high - d.low))

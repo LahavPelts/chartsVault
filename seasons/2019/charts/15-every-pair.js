@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6135_ontario.csv',
   scope: 'Ontario championship 2019, Science division, averages of all 40 robots over 80 qualification matches',
   shape: '[{ team, matches, "Hatch panels": 5.3, Cargo: 6.4, ... }] one row per robot, one column per skill',
-  read: 'Each small box compares two skills: the one named in its column (left to right) and the one named in its row (bottom to top). Every robot is one dot in every box. The boxes with the names count how many robots have each value. The orange robot is the same one everywhere; point at any dot to follow another robot. Counted by scouts; defense is stopwatch time on the other side of the field.',
+  read: 'Each small box compares two skills: the one named in its column (left to right) and the one named in its row (bottom to top). Every robot is one dot in every box. The boxes with the names count how many robots have each value. The pink robot is the same one everywhere; point at any dot to follow another robot. Counted by scouts; defense is stopwatch time on the other side of the field.',
   adapt: 'List three to five skills in SKILLS as [name, value for one match], and your own team in FOLLOW.',
 }
 

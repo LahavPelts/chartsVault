@@ -11,7 +11,7 @@ export const meta = {
   data: 'season_matches.csv',
   scope: 'All of 2017, every official qualification match, by week',
   shape: '[{ week, scores, p10, p25, p50, p75, p90 }] one row per week, in order',
-  read: 'The line is the median: half of all alliance scores are above it. The dark band holds the middle half of the scores, the pale band the middle 80%. The two upright lines measure from the middle to the top 10% and to the lowest 10%. Weeks 7 and 8 are almost all championships, where only strong teams play; a few district championships already fall in weeks 5 and 6.',
+  read: 'The line is the median: half of all alliance scores are above it. The inner band holds the middle half of the scores, the outer band the middle 80%. The two upright lines measure from the middle to the top 10% and to the lowest 10%. Weeks 7 and 8 are almost all championships, where only strong teams play; a few district championships already fall in weeks 5 and 6.',
   adapt: 'Any number with many values per week works. Change LEVELS for other bands, and CHAMPIONSHIPS to the week your championships start.',
 }
 

@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, legend, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, legend, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, top, sortBy } from '../../../lib/data.js'
 import { boxStats, mean } from '../../../lib/stats.js'
 
@@ -41,7 +41,7 @@ export function draw(el, rows) {
   const row = f.g.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(0,${y(d.team)})`)
   row.append('path').attr('d', (d) => `M${x(d.low)},${mid}H${x(d.q1)}M${x(d.q3)},${mid}H${x(d.high)}M${x(d.low)},${mid - 5}v10M${x(d.high)},${mid - 5}v10`).attr('stroke', C.ink2).attr('stroke-width', 1.5)
   row.append('rect').attr('x', (d) => x(d.q1)).attr('width', (d) => Math.max(2, x(d.q3) - x(d.q1))).attr('height', y.bandwidth()).attr('rx', 2).attr('fill', color)
-  row.append('line').attr('x1', (d) => x(d.median)).attr('x2', (d) => x(d.median)).attr('y1', -2).attr('y2', y.bandwidth() + 2).attr('stroke', C.ink).attr('stroke-width', 3)
+  cased(row.append('line').attr('x1', (d) => x(d.median)).attr('x2', (d) => x(d.median)).attr('y1', -2).attr('y2', y.bandwidth() + 2).attr('stroke', C.ink).attr('stroke-width', 3))
   row.selectAll('circle').data((d) => [...new Set(d.outliers)]).join('circle').attr('cx', (v) => x(v)).attr('cy', mid).attr('r', 4).attr('fill', C.surface).attr('stroke', C.ink2).attr('stroke-width', 1.5)
   const cover = f.g.append('g').selectAll('rect').data(rows).join('rect').attr('y', (d) => y(d.team) - 5).attr('width', f.w).attr('height', y.bandwidth() + 10).attr('fill', 'transparent')
   tip(cover, (d) => ({ title: `Team ${d.team}, ${d.matches} matches`, rows: [['Median', fmt.auto(d.median)], ['Middle half', `${fmt.auto(d.q1)} to ${fmt.auto(d.q3)}`], ['Usual range', `${d.low} to ${d.high}`], ['Unusual matches', d.outliers.length ? d.outliers.join(', ') : 'none']] }))

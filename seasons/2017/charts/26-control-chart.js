@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Team 1574 in 2017, 34 matches at one district event and the Israel district championship (two more events are not in the file)',
   shape: '[{ game, event, match, score, center, low, high, base, signal }] one row per match in the order played',
-  read: 'The first 10 matches show what is normal for this team. The grey band is the range where luck alone should keep the alliance score (the average plus or minus 3 sigma; sigma is the normal size of random ups and downs, worked out from the jumps between matches). A score outside the band is a signal: look for the reason. Playoff bonus points are left out.',
+  read: 'The first 10 matches show what is normal for this team. The shaded band is the range where luck alone should keep the alliance score (the average plus or minus 3 sigma; sigma is the normal size of random ups and downs, worked out from the jumps between matches). A score outside the band is a signal: look for the reason. Playoff bonus points are left out.',
   adapt: 'Use it for your own robot: cycle time, shots missed, battery voltage. Set BASE to the matches played before you changed something.',
 }
 

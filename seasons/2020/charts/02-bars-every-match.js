@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6328_ctnct.csv',
   scope: 'Northern Connecticut 2020 (week 1), 76 qualification matches, the 9 robots that scored most',
   shape: '[{ team, average, without, matches: [{ match, value }] }] one row per robot, best first. without = average without its best match',
-  read: 'The pale bar is a robot’s average number of power cells (foam balls) per match, counted by scouts. Every dot is one match; the orange dot is the best one. Dots close to the top of the bar mean you can trust the average. An orange dot far above the others means one match did a lot of the work.',
+  read: 'The pale bar is a robot’s average number of power cells (foam balls) per match, counted by scouts. Every dot is one match; the pink dot is the best one. Dots close to the top of the bar mean you can trust the average. A pink dot far above the others means one match did a lot of the work.',
   adapt: 'Good for any number you write down in every match. Change VALUE and SHOW.',
 }
 

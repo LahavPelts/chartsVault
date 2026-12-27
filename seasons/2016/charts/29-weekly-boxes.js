@@ -11,7 +11,7 @@ export const meta = {
   data: 'season_matches.csv',
   scope: 'Every official event of 2016, all qualification matches (scores of 0, given to disqualified alliances, are left out)',
   shape: '[{ week, label, n, q1, median, q3, low, high, outliers }] one row per week',
-  read: 'Each box holds the middle half of that week’s alliance scores. The line across it is the median: half of the scores are above it. The thin whiskers reach the last normal scores and dots are unusual ones. Teal weeks are regional and district events. In the orange weeks only teams that had qualified could play: the district championships in week 7, then the Championship. Week 0 is a single event.',
+  read: 'Each box holds the middle half of that week’s alliance scores. The line across it is the median: half of the scores are above it. The thin whiskers reach the last normal scores and dots are unusual ones. Blue weeks are regional and district events. In the pink weeks only teams that had qualified could play: the district championships in week 7, then the Championship. Week 0 is a single event.',
   adapt: 'Works for any score with a week or a date. Keep to one level of play: playoff scores include extra bonus points in most seasons.',
 }
 

@@ -10,7 +10,7 @@ export const meta = {
   data: 'pit_1676.csv',
   scope: 'FIRST Championship 2024, all 8 divisions, the 204 teams that answered both questions and at least 10 of the 20 in total',
   shape: '[{ division, n, cells: [{ range, pass, count, share }] }] one row per division',
-  read: 'One small table per division. Rows: how far away the robot can score in the speaker. Columns: whether it can pass notes over the stage, both over and under it, or something else (only under it, or no passing). The darker the cell, the bigger that share of the division’s robots. Teams described themselves before the event, and only the n robots with enough answers count, so one robot moves a share by about 3 to 6 percentage points.',
+  read: 'One small table per division. Rows: how far away the robot can score in the speaker. Columns: whether it can pass notes over the stage, both over and under it, or something else (only under it, or no passing). The stronger the colour, the bigger that share of the division’s robots. Teams described themselves before the event, and only the n robots with enough answers count, so one robot moves a share by about 3 to 6 percentage points.',
   adapt: 'Any two questions with a few fixed answers work. Change RANGES and PASSES, and use one panel per event or per week.',
 }
 

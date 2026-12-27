@@ -12,7 +12,7 @@ export const meta = {
   scope: 'Newton division 2022, 67 robots with at least 20 shots at the upper hub in teleop',
   shape: '[{ team, cycles, accuracy, points, shots, best }] one row per robot, best scorer first; team is empty below the middle',
   read: 'Each dot is a robot. To the right: more cycles, a cycle is one trip to collect and shoot balls. Up: more of its upper hub shots go in. '
-    + 'The bars on top and on the right count the robots in each strip, so you can see what is normal. Orange robots scored the most teleop ball points. Scouts counted everything.',
+    + 'The bars on top and on the right count the robots in each strip, so you can see what is normal. Pink robots scored the most teleop ball points. Scouts counted everything.',
   adapt: 'Works for any two numbers per robot. Set BEST to the number of robots to highlight and MIN_SHOTS so that one lucky shot does not count as 100%.',
 }
 

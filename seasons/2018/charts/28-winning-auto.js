@@ -34,7 +34,7 @@ export function draw(el, rows) {
   const size = d3.scaleSqrt([0, d3.max(rows, (d) => d.matches)], [0, f.w < 420 ? 9 : 14])
   const curve = d3.line((d) => x(d.lead), (d) => y(d.curve)).curve(d3.curveMonotoneX)
 
-  legend(f, [{ label: 'Matches with this lead', color: C.s1, shape: 'dot' }, { label: '95% range', color: C.s1, shape: 'line' }, { label: 'Logistic curve', color: C.ink, shape: 'line' }])
+  legend(f, [{ label: 'Matches with this lead', color: C.s1, shape: 'dot' }, { label: '95% range', color: C.s1, shape: 'line' }, { label: 'Logistic curve', color: C.s2, shape: 'line' }])
   xAxis(f, x, { label: 'Lead of the red alliance after autonomous (points)', format: (v) => fmt.signed(v, 0) })
   yAxis(f, y, { label: 'Matches won by red', values: [0, 0.25, 0.5, 0.75, 1], format: fmt.pct })
   refLine(f, { y: 0.5, scale: y, label: 'even chance', anchor: 'start' })
@@ -42,7 +42,7 @@ export function draw(el, rows) {
     .attr('x1', (d) => x(d.lead)).attr('x2', (d) => x(d.lead)).attr('y1', (d) => y(d.low)).attr('y2', (d) => y(d.high))
   const dots = f.g.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (d) => x(d.lead)).attr('cy', (d) => y(d.share)).attr('r', (d) => Math.max(4, size(d.matches)))
     .attr('fill', C.s1).attr('stroke', C.surface).attr('stroke-width', 1.5)
-  f.g.append('path').attr('d', curve(rows)).attr('fill', 'none').attr('stroke', C.ink).attr('stroke-width', 2.5).style('pointer-events', 'none')
+  f.g.append('path').attr('d', curve(rows)).attr('fill', 'none').attr('stroke', C.s2).attr('stroke-width', 2.5).style('pointer-events', 'none')
 
   const named = rows.filter((d) => d.lead === 10 || d.lead === 20)
   f.g.append('g').style('pointer-events', 'none').selectAll('text').data(named).join('text').attr('class', 'strong halo').attr('x', (d) => x(d.lead) - 14).attr('y', (d) => y(d.curve) - 8).attr('text-anchor', 'end')

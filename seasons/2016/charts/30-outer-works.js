@@ -1,4 +1,4 @@
-import { d3, frame, bar, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, bar, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, sortBy } from '../../../lib/data.js'
 import { rateInterval } from '../../../lib/stats.js'
 
@@ -49,7 +49,7 @@ export function draw(el, rows) {
   g.append('text').attr('class', 'strong').attr('y', 17).style('font-size', '12px').text((d) => d.defense)
   g.append('text').attr('class', 'soft').attr('x', f.w + 40).attr('y', 17).attr('text-anchor', 'end').text((d) => `${fmt.int(d.tries)} tries`)
   g.append('path').attr('d', (d) => bar(0, 24, x(d.rate), 15, 'right')).attr('fill', (d) => (d.rate === most ? C.s2 : C.s1))
-  g.append('line').attr('x1', (d) => x(d.low)).attr('x2', (d) => x(d.high)).attr('y1', 31.5).attr('y2', 31.5).attr('stroke', C.ink).attr('stroke-width', 1.5)
+  cased(g.append('line').attr('x1', (d) => x(d.low)).attr('x2', (d) => x(d.high)).attr('y1', 31.5).attr('y2', 31.5).attr('stroke', C.ink).attr('stroke-width', 1.5))
   g.append('text').attr('class', 'strong').attr('x', (d) => x(d.high) + 7).attr('y', 36).style('font-size', '12px').text((d) => fmt.pct(d.rate))
   g.append('rect').attr('x', -80).attr('width', f.w + 122).attr('height', step - 5).attr('fill', 'transparent')
   tip(g, (d) => ({ title: d.defense, rows: [['Stopped', fmt.pct1(d.rate)], ['95% range', `${fmt.pct(d.low)} to ${fmt.pct(d.high)}`], ['Failed attempts', fmt.int(d.stopped)], ['All attempts', fmt.int(d.tries)]] }))

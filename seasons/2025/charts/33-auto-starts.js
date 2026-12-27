@@ -1,4 +1,4 @@
-import { d3, legend, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, legend, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { field } from '../../../lib/field.js'
 import { groupBy } from '../../../lib/data.js'
 import { mean } from '../../../lib/stats.js'
@@ -47,7 +47,7 @@ export function draw(el, rows, { season }) {
   const marks = f.g.append('g').selectAll('circle').data(rows).join('circle').attr('cx', x).attr('cy', (d) => f.Y(d.y)).attr('r', r).attr('fill', fill)
     .attr('stroke', C.surface).attr('stroke-width', 2)
   f.g.append('g').style('pointer-events', 'none').selectAll('text').data(rows).join('text').attr('class', 'strong').attr('text-anchor', 'middle')
-    .attr('x', x).attr('y', (d) => f.Y(d.y) + 5).style('font-size', wide ? '15px' : '11px').style('fill', 'var(--on-light)').text((d) => fmt.two(d.coral))
+    .attr('x', x).attr('y', (d) => f.Y(d.y) + 5).style('font-size', wide ? '15px' : '11px').style('fill', (d) => inkOn(fill(d))).text((d) => fmt.two(d.coral))
   if (wide) {
     const side = f.g.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(${f.w + 48},${f.Y(d.y)})`)
     side.append('text').attr('class', 'strong').attr('y', -8).style('font-size', '13px').text((d) => d.name)

@@ -10,7 +10,7 @@ export const meta = {
   data: 'scouting_spartronics4915.csv',
   scope: 'Mount Vernon and Glacier Peak 2018, robots scouted in two or more matches',
   shape: '[{ from, to, times, chance }] one row per arrow',
-  read: 'Each circle is how a robot ended a match. An arrow shows how often one ending was followed by another in the next scouted match of the same robot at the same event. A loop means the same ending twice. Neither means it kept playing on the floor. Scouts wrote down the endings. The number under the orange circle’s name says how many failed climbs this is based on.',
+  read: 'Each circle is how a robot ended a match. An arrow shows how often one ending was followed by another in the next scouted match of the same robot at the same event. A loop means the same ending twice. Neither means it kept playing on the floor. Scouts wrote down the endings. The number under the pink circle’s name says how many failed climbs this is based on.',
   adapt: 'Works for any list of states per robot per match. Rename STATES and set FOCUS to the state you ask about.',
 }
 

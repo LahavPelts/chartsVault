@@ -10,7 +10,7 @@ export const meta = {
   data: ['matches.csv', 'teams.csv'],
   scope: 'Team 5951 at Israel District Event 1 of 2024, all 12 qualification matches',
   shape: '[{ match, rest, expected, actual, result, partners, opponents }] one row per match in the order played; rest is minutes since the match before',
-  read: 'Read the boxes like lines of text. The big number is the expected margin: the OPR of the team’s alliance minus the OPR of the other side. OPR (offensive power rating) is a robot’s share of its alliance scores. Teal is a match to win, orange a hard one. The minutes run from the start of one match to the start of the next. OPR here comes from the whole event, so it already knows these results; before an event use ratings from earlier ones.',
+  read: 'Read the boxes like lines of text. The big number is the expected margin: the OPR of the team’s alliance minus the OPR of the other side. OPR (offensive power rating) is a robot’s share of its alliance scores. Blue is a match to win, pink a hard one (not the alliance colours). The minutes run from the start of one match to the start of the next. OPR here comes from the whole event, so it already knows these results; before an event use ratings from earlier ones.',
   adapt: 'Set EVENT and TEAM. Swap opr for your own rating, and hang the strip in the pit on the first morning.',
 }
 

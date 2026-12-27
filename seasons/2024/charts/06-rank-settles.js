@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Israel district event 1, 2024, all 31 teams, qualification matches, official results',
   shape: '[{ place, team, ranks: [5, 3, ...] }] one row per team in final order; ranks after its 1st, 2nd, ... match',
-  read: 'One line is one team, in the final order. Each cell is its rank after that many matches, dark for the top. A line that keeps one colour settled early. Ranks are calculated from ranking points per match; ties go to the higher average score without fouls.',
+  read: 'One line is one team, in the final order. Each cell is its rank after that many matches, with the strongest colour for the top. A line that keeps one colour settled early. Ranks are calculated from ranking points per match; ties go to the higher average score without fouls.',
   adapt: 'Change EVENT and the ranking points in POINTS. If your event publishes more tie-breakers, add them to better().',
 }
 

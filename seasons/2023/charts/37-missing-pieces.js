@@ -10,7 +10,7 @@ export const meta = {
   data: ['scouting_wildstang.csv', 'grid_nodes_wildstang.csv'],
   scope: 'Midwest Regional 2023, 170 alliances with all three robots scouted, compared with the official grid',
   shape: '[{ kind, row, pieces, placed, value, from, to }] one row per step; value, from and to are per 100 official pieces',
-  read: 'Start at the top with every 100 pieces that were really on the grid at the end of the match. Each orange step takes away pieces the scouts missed, the teal step adds pieces they wrote down but that were not there. What is left is the scouting. A piece written in the wrong row counts as missed in one row and extra in the other.',
+  read: 'Start at the top with every 100 pieces that were really on the grid at the end of the match. Each pink step takes away pieces the scouts missed, the blue step adds pieces they wrote down but that were not there. What is left is the scouting. A piece written in the wrong row counts as missed in one row and extra in the other.',
   adapt: 'Compare any scouted count with an official one: change the levels in ROWS and how scouted() adds them up. Set EVENT to another event in the file.',
 }
 

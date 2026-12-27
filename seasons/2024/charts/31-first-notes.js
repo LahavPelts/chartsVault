@@ -35,8 +35,8 @@ export function prepare({ scouting_wildstang }) {
 
 export function draw(el, rows, { season }) {
   const f = field(el, season), small = f.w < 500
-  legend(f, [{ label: 'Blue notes', color: C.blue, shape: 'dot' }, { label: 'Red notes', color: C.red, shape: 'dot' }, { label: 'Free for both', color: C.s1, shape: 'dot' }, { label: 'Not recorded', color: C.ink2, shape: 'ring' }])
-  const r = d3.scaleSqrt([0, d3.max(rows, (d) => d.share)], [0, 0.68 * f.k]), fill = (d) => (d.side === 'both' ? C.s1 : alliance(d.side))
+  legend(f, [{ label: 'Blue notes', color: C.blue, shape: 'dot' }, { label: 'Red notes', color: C.red, shape: 'dot' }, { label: 'Free for both', color: C.s4, shape: 'dot' }, { label: 'Not recorded', color: C.ink2, shape: 'ring' }])
+  const r = d3.scaleSqrt([0, d3.max(rows, (d) => d.share)], [0, 0.68 * f.k]), fill = (d) => (d.side === 'both' ? C.s4 : alliance(d.side))
   const px = (d) => f.X(f.at(d.key).x), py = (d) => f.Y(f.at(d.key).y), known = rows.filter((d) => d.share !== null), unknown = rows.filter((d) => d.share === null)
 
   const rings = f.g.append('g').selectAll('circle').data(unknown).join('circle').attr('cx', px).attr('cy', py).attr('r', small ? 6 : 11).attr('fill', C.surface).attr('stroke', C.ink2).attr('stroke-width', 1.5).attr('stroke-dasharray', '3 2')

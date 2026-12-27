@@ -1,4 +1,4 @@
-import { d3, frame, legend, tip, C, fmt, roomFor } from '../../../lib/vault.js'
+import { d3, frame, legend, tip, C, fmt, roomFor, cased } from '../../../lib/vault.js'
 import { sortBy } from '../../../lib/data.js'
 
 export const meta = {
@@ -36,8 +36,8 @@ export function draw(el, rows) {
   const marks = f.g.append('g').selectAll('rect').data(cells).join('rect')
     .attr('x', (d) => at(d.column)).attr('y', (d) => at(d.row)).attr('width', cell).attr('height', cell).attr('rx', 2).attr('fill', (d) => (d.matches.length ? C.s1 : C.faint))
   f.g.append('g').selectAll('rect').data(teams).join('rect').attr('x', (t) => at(t)).attr('y', (t) => at(t)).attr('width', cell).attr('height', cell).attr('rx', 2).attr('fill', C.axis)
-  f.g.append('g').style('pointer-events', 'none').selectAll('rect').data(cells.filter((d) => d.allies)).join('rect')
-    .attr('x', (d) => at(d.column)).attr('y', (d) => at(d.row)).attr('width', cell).attr('height', cell).attr('rx', 2).attr('fill', 'none').attr('stroke', C.ink).attr('stroke-width', phone ? 2 : 2.5)
+  cased(f.g.append('g').style('pointer-events', 'none').selectAll('rect').data(cells.filter((d) => d.allies)).join('rect')
+    .attr('x', (d) => at(d.column)).attr('y', (d) => at(d.row)).attr('width', cell).attr('height', cell).attr('rx', 2).attr('fill', 'none').attr('stroke', C.ink).attr('stroke-width', phone ? 2 : 2.5))
 
   const names = f.g.append('g'), middle = (t) => at(t) + cell / 2, font = phone ? '10px' : '11px'
   names.selectAll('text.row').data(teams).join('text').attr('x', -8).attr('y', (t) => middle(t) + 4).attr('text-anchor', 'end').style('font-size', font).text((t) => t)

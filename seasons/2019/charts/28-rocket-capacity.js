@@ -10,7 +10,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Curie division 2019, 228 alliance scores from 114 qualification matches, with the Einstein field in Houston for comparison',
   shape: '[{ piece, target, spots, used, best }] one row per target and piece; best is the average on Einstein',
-  read: 'Each small box is one spot, and a row has as many boxes as an alliance has spots. The coloured length is the average number that scored. The black mark is the average on Einstein, the last stage of the championship. The rocket rows count both rockets together. On the cargo ship, the official count leaves out bays that were closed with a plain cover before the match, so eight scoring panels are often impossible. Some of its cargo was already inside before the match and scores once a panel closes the bay. Official scores.',
+  read: 'Each small box is one spot, and a row has as many boxes as an alliance has spots. The coloured length is the average number that scored. The upright mark is the average on Einstein, the last stage of the championship. The rocket rows count both rockets together. On the cargo ship, the official count leaves out bays that were closed with a plain cover before the match, so eight scoring panels are often impossible. Some of its cargo was already inside before the match and scores once a panel closes the bay. Official scores.',
   adapt: 'List your targets in TARGETS as [piece, target, number of spots, column]. Works for any game with a limited number of places.',
 }
 

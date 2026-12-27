@@ -63,7 +63,7 @@ export function draw(el, rows) {
   const row = f.g.append('g').selectAll('g').data(sides).join('g').attr('transform', (s) => `translate(${left(s.d)},${top(s.d) + s.i * rh})`)
   row.append('rect').attr('width', (s) => width(s.d)).attr('height', rh).attr('fill', (s) => (s.won ? C.surface : C.faint))
   row.append('rect').attr('width', tag).attr('height', rh).attr('fill', (s) => (s.hero ? C.s1 : s.won ? C.muted : C.faint))
-  row.append('text').attr('x', tag / 2).attr('y', 14).attr('text-anchor', 'middle').style('fill', (s) => (s.hero ? 'var(--on-light)' : null)).text((s) => s.seed)
+  row.append('text').attr('x', tag / 2).attr('y', 14).attr('text-anchor', 'middle').style('fill', (s) => (s.hero ? 'var(--on-hi)' : null)).text((s) => s.seed)
   if (wide) row.append('text').attr('class', (s) => (s.won ? 'strong' : 'soft')).attr('x', tag + 5).attr('y', 14).text((s) => s.captain)
   row.append('text').attr('class', (s) => (s.won ? 'strong' : 'soft')).attr('x', (s) => width(s.d) - 4).attr('y', 14).attr('text-anchor', 'end')
     .text((s) => (wide || s.d.id !== 'final' ? s.scores.join(', ') : `${s.wins} won`))

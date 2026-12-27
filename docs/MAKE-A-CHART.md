@@ -68,6 +68,7 @@ draw(document.querySelector('#here'), [{ team: 1690, name: 'Orbit', value: 102 }
 | `crosshair(f, { xs, x, dots }, content)` | Tooltip for lines and areas. |
 | `bar(x, y, w, h, end)` | Bar path, rounded at the data end only (`right`, `left`, `up`, `down`). |
 | `labelPoints(f, points, { x, y, text, r, max })` | Names dots without overlaps, most important first. |
+| `cased(lines)` | Gives a line an edge in the background colour, for lines that cross filled marks. |
 | `endLabels(f, lines, { y, text, color })`, `spread(items, { pos, gap })` | Names at the end of lines, pushed apart. |
 | `swarm(items, { pos, r })` | Beeswarm positions: adds `.offset`. |
 | `roomFor(labels)`, `textWidth(text)` | Margins that fit the longest name. |
@@ -84,7 +85,9 @@ They are why 400 charts look like one family. The checker enforces most of them.
 **Say one thing.** A chart answers the question in its title. If it answers two, make two charts.
 
 **Colour has a job.**
-- Red and blue are alliances. Never use them for anything else.
+- Bright red (`C.red`) and bright blue (`C.blue`) are alliances. Never use them for anything else.
+- Everything else is General Angels navy and pink: `C.s1` is navy, `C.s2` is pink. If a chart shows alliances as well, take `C.s3` to `C.s5` instead, so nobody mixes them up.
+- Your own team colours? Change the values in `lib/vault.css`; all 400 charts follow.
 - Different things get `cat([...])`, always in the same order. Three colours at most on a scatter plot or map, six anywhere.
 - More and less get `seq()`: one hue, light to dark.
 - Above and below a middle get `diverge()`.

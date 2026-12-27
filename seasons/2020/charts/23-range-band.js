@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Israel district event 2, 2020, 59 qualification matches, official scores',
   shape: '[{ from, to, n, low, q1, average, q3, high }] one row per block of matches',
-  read: 'The matches are put into blocks of five, which is ten alliance scores. The pale band goes from the lowest to the highest score of the block. The darker band holds the middle half: a quarter of the scores are above it and a quarter below. The line is the average.',
+  read: 'The matches are put into blocks of five, which is ten alliance scores. The faint wide band goes from the lowest to the highest score of the block. The stronger band inside it holds the middle half: a quarter of the scores are above it and a quarter below. The line is the average.',
   adapt: 'Change EVENT, or BLOCK for wider or narrower steps. One team’s cells per match works too.',
 }
 

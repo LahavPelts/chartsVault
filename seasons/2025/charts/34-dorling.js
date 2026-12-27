@@ -10,7 +10,7 @@ export const meta = {
   data: 'season_teams.csv',
   scope: 'All of 2025: teams of the United States, Canada, Mexico and the six largest other countries',
   shape: '[{ code, name, teams, young, x, y, r, far }] one row per state, province or country; x, y and r are places on a map 720 wide',
-  read: 'Every state is a circle, and its area shows how many teams played. The circles sit as close as possible to their real place on the map without covering each other; only Hawaii is moved closer. A darker circle has more young teams: teams whose first season was 2021 or later. Circles without colour have fewer than ten teams, too few for a percent. The row below the map holds the largest countries that lie far away; smaller ones are left out.',
+  read: 'Every state is a circle, and its area shows how many teams played. The circles sit as close as possible to their real place on the map without covering each other; only Hawaii is moved closer. A stronger colour means more young teams: teams whose first season was 2021 or later. Circles without colour have fewer than ten teams, too few for a percent. The row below the map holds the largest countries that lie far away; smaller ones are left out.',
   adapt: 'Works for anything you can count per place. Add places to PLACES as code, longitude, latitude; list far countries in FAR.',
 }
 

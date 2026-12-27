@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_3176.csv',
   scope: 'Mishawaka district event 2023 (week 1), scouted robots in 66 qualification matches',
   shape: '[{ x, y, starts, points, pieces, balanced }] one row per box of the start map, in metres',
-  read: 'Each square is a box that scouts tapped on a small field picture. A bigger square means more starts, a darker one more points in auto (the first 15 seconds): pieces, leaving the community and balancing on the charge station. The list adds up the boxes of each lane. Red robots are mirrored to the blue side. The boxes are 1.4 m wide, so this is a rough map, and scouts at this event wrote down about 85% of the pieces.',
+  read: 'Each square is a box that scouts tapped on a small field picture. A bigger square means more starts, a stronger colour more points in auto (the first 15 seconds): pieces, leaving the community and balancing on the charge station. The list adds up the boxes of each lane. Red robots are mirrored to the blue side. The boxes are 1.4 m wide, so this is a rough map, and scouts at this event wrote down about 85% of the pieces.',
   adapt: 'Use the centre of any box or zone your scouts can tap. Put next season’s auto actions and their points in autoPoints().',
 }
 

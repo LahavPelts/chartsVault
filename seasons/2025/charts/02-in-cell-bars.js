@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_195.csv',
   scope: 'Hartford district event 2025, the 14 highest-scoring robots, 11 or 12 qualification matches each',
   shape: '[{ team, matches, points, jobs: { "L4": 5.4, ... } }] one row per robot, best first',
-  read: 'Read across for one robot, down for one job. Each column has its own scale: the longest bar is the best of these robots at that job, and it is orange. Coral and algae are pieces per match, L1 to L4 are the four levels of the reef in the driver period, and deep climb is the share of matches with a climb on the low cage. The last column is everything the robot scored, climbing and parking included. The numbers were counted by scouts, who missed about one teleop point in eleven.',
+  read: 'Read across for one robot, down for one job. Each column has its own scale: the longest bar is the best of these robots at that job, and it is pink. Coral and algae are pieces per match, L1 to L4 are the four levels of the reef in the driver period, and deep climb is the share of matches with a climb on the low cage. The last column is everything the robot scored, climbing and parking included. The numbers were counted by scouts, who missed about one teleop point in eleven.',
   adapt: 'List next season’s jobs in JOBS, each with a function that gives one number per match. Six columns fit on a phone.',
 }
 

@@ -9,7 +9,7 @@ export const meta = {
   data: ['epa_history.csv', 'events.csv'],
   scope: 'Team 1690 in 2016: Israel Regional, Tesla division and Einstein',
   shape: '[{ n, event, match, value, note }] one row per match in the order played; note is empty for most rows',
-  read: 'The line is the team’s rating after each match. The rating (EPA) says how many points the robot is expected to add to its alliance. Every shaded or white strip is one event. The written notes mark the biggest fall, the best five matches in a row and the highest point.',
+  read: 'The line is the team’s rating after each match. The rating (EPA) says how many points the robot is expected to add to its alliance. Every strip, shaded or not, is one event. The written notes mark the biggest fall, the best five matches in a row and the highest point.',
   adapt: 'Set TEAM to your own number. The code finds the notes itself: it looks for the biggest fall, the best RUN matches in a row and the peak.',
 }
 

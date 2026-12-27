@@ -11,7 +11,7 @@ export const meta = {
   data: 'cycles_cpr3663.csv',
   scope: 'Glacier Peak district event 2016, 70 of 76 qualification matches',
   shape: '[{ zone, name, shots, made, rate, x, y }] one row per zone, busiest first',
-  read: 'The courtyard is the area in front of the tower. Darker zones had more shots, at the high and low goals together. The numbers are shots and the small letters are zone names. Zones are approximate: scouts wrote one letter for the area where a robot shot most in that part of the match, so this is not an exact position.',
+  read: 'The courtyard is the area in front of the tower. Zones with a stronger colour had more shots, at the high and low goals together. The numbers are shots and the small letters are zone names. Zones are approximate: scouts wrote one letter for the area where a robot shot most in that part of the match, so this is not an exact position.',
   adapt: 'Give each zone a centre in metres, or the key of a shape in season.json (see RAMPS). A grid of 5 by 3 is enough for people to fill in by hand.',
 }
 

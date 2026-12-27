@@ -41,7 +41,7 @@ export function prepare({ scouting_6328_chezy2021 }) {
 export function draw(el, rows, { season }) {
   const blueOnly = { ...season, field: { ...season.field, elements: season.field.elements.filter((e) => e.alliance !== 'red') } }
   const f = field(el, blueOnly, { margin: { bottom: 44, left: 16, right: 16 }, maxHeight: 480 }), small = f.w < 500
-  const goal = { x: season.field.lengthM, y: f.at(GOAL).y }, color = seq([0.7, 0.95])
+  const goal = { x: season.field.lengthM, y: f.at(GOAL).y }, color = seq([0.7, 0.95], 'o')
   const cx = f.X(goal.x), cy = f.Y(goal.y)
 
   rampLegend(f, color, { label: 'High shots that went in', format: fmt.pct })

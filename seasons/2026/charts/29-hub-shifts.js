@@ -1,4 +1,4 @@
-import { d3, frame, legend, bar, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, legend, bar, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { groupBy } from '../../../lib/data.js'
 import { mean } from '../../../lib/stats.js'
 
@@ -51,7 +51,7 @@ export function draw(el, rows) {
     .attr('y', (d) => (d.up ? clock[0] : clock[1] - lamp)).attr('height', lamp).attr('fill', (d) => (d.on ? d.color : C.faint))
   const write = (data, cls, at, text, fill) => f.g.append('g').attr('text-anchor', 'middle').style('pointer-events', 'none').selectAll('text').data(data).join('text')
     .attr('class', cls).attr('x', (d) => x(d.start + d.seconds / 2)).attr('y', at).style('fill', fill ?? null).text(text)
-  write(cells, 'strong', (d) => (d.up ? clock[0] : clock[1] - lamp) + 15, (d) => (d.on ? 'on' : 'off'), (d) => (d.on ? 'var(--on-light)' : 'var(--ink-2)'))
+  write(cells, 'strong', (d) => (d.up ? clock[0] : clock[1] - lamp) + 15, (d) => (d.on ? 'on' : 'off'), (d) => (d.on ? inkOn(d.color) : C.ink2))
   write(cells.filter((d) => d.on), 'strong', (d) => (d.up ? clock[0] - size(d.rate) - 8 : clock[1] + size(d.rate) + 16), (d) => fmt.one(d.rate))
   write(rows, 'strong', clock[0] + lamp + 17, (d) => (small ? d.short : d.part))
   write(rows, 'soft', clock[0] + lamp + 31, (d) => `${d.seconds} s`)

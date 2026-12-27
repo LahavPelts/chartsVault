@@ -38,7 +38,7 @@ export function draw(el, rows) {
   const g = f.g.append('g').selectAll('g').data(columns).join('g').attr('transform', (d) => `translate(${d.x},0)`)
   g.append('rect').attr('width', (d) => d.w).attr('height', (d) => y(d.share) - 1).attr('fill', C.muted).attr('opacity', 0.5)
   g.append('rect').attr('width', (d) => d.w).attr('y', (d) => y(d.share) + 1).attr('height', (d) => f.h - y(d.share) - 1).attr('fill', C.s1)
-  g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', (d) => d.w / 2).attr('y', (d) => y(d.share / 2) + 5).style('font-size', f.w < 500 ? '12px' : '15px').style('fill', 'var(--on-light)').text((d) => fmt.pct(d.share))
+  g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', (d) => d.w / 2).attr('y', (d) => y(d.share / 2) + 5).style('font-size', f.w < 500 ? '12px' : '15px').style('fill', 'var(--on-hi)').text((d) => fmt.pct(d.share))
   g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', (d) => d.w / 2).attr('y', f.h + 17).text((d) => (d.from === d.to ? d.from : `${d.from} to ${d.to}`))
   g.append('text').attr('class', 'soft').attr('text-anchor', 'middle').attr('x', (d) => d.w / 2).attr('y', f.h + 33).text((d) => (f.w < 500 ? d.alliances : `${d.alliances} alliances`))
   f.g.append('text').attr('class', 'axis-label').attr('x', f.w).attr('y', f.h + 52).attr('text-anchor', 'end').text(f.w < 500 ? 'Amp notes, and number of alliances' : 'Amp notes scored by the alliance')

@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, refLine, legend, bar, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, refLine, legend, bar, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, sortBy } from '../../../lib/data.js'
 import { mean } from '../../../lib/stats.js'
 
@@ -47,7 +47,7 @@ export function draw(el, rows) {
     xAxis(p, x)
     const marks = g.append('g').selectAll('path').data(group).join('path')
       .attr('d', (d) => bar(x(d.alliance), y(d.value), x.bandwidth(), h - y(d.value), 'up')).attr('fill', (d) => (reach(d) ? C.s1 : C.muted))
-    refLine(p, { y: TARGET, scale: y }).select('line').style('stroke', C.ink)
+    cased(refLine(p, { y: TARGET, scale: y }).select('line').style('stroke', C.ink))
     // short columns carry their number inside, clear of the target line
     g.append('g').selectAll('text').data(group).join('text').attr('text-anchor', 'middle').attr('class', (d) => (reach(d) ? 'strong halo' : null))
       .attr('x', (d) => x(d.alliance) + x.bandwidth() / 2).attr('y', (d) => y(d.value) + (reach(d) ? -6 : 14)).text((d) => fmt.one(d.value))

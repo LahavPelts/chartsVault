@@ -11,7 +11,7 @@ export const meta = {
   data: 'teams.csv',
   scope: 'Mount Vernon district event 2018, all 39 robots',
   shape: '[{ team, name, role, rating }] one row per robot',
-  read: 'Each dot is a robot, higher is stronger. The black line is the median of the group: half of the dots are above it, half below. The rating (EPA) is the points a robot adds per match, from official results after the event.',
+  read: 'Each dot is a robot, higher is stronger. The long line is the median of the group: half of the dots are above it, half below. The rating (EPA) is the points a robot adds per match, from official results after the event.',
   adapt: 'Change EVENT, or change ROLES to compare other groups, such as rookies and veterans.',
 }
 

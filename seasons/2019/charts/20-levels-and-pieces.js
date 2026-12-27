@@ -9,7 +9,7 @@ export const meta = {
   data: 'cycles_4611_ohcl.csv',
   scope: 'Buckeye Regional 2019, every piece placed by a robot in 90 qualification matches',
   shape: '[{ target, phase, piece, count }] one row per target, phase and piece',
-  read: 'Each box counts the pieces placed on one target (row) in one part of the match (column); darker means more. The bars on the edges are the totals of the rows and columns. The sandstorm is the first 15 seconds, when the drivers could not see the field. The front bays of the cargo ship start with cargo already inside, so nobody puts cargo there early. Cargo that was in the ship before the match is not counted. Counted by scouts.',
+  read: 'Each box counts the pieces placed on one target (row) in one part of the match (column); a stronger colour means more. The bars on the edges are the totals of the rows and columns. The sandstorm is the first 15 seconds, when the drivers could not see the field. The front bays of the cargo ship start with cargo already inside, so nobody puts cargo there early. Cargo that was in the ship before the match is not counted. Counted by scouts.',
   adapt: 'Change TARGETS and COLUMNS to your own places, pieces and match phases. Works for any two lists that make a table of counts.',
 }
 

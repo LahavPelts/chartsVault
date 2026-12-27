@@ -10,7 +10,7 @@ export const meta = {
   data: ['matches.csv', 'teams.csv'],
   scope: 'Israel Regional 2016, the 10 highest-ranked teams, all their matches',
   shape: '[{ team, name, rank, match, playoff, result, streak }] one row per team per match, in the order played',
-  read: 'Each row is one team, best rank first, and time runs from left to right. A mark above the line is a win, below the line a loss, and a dot on the line a tie. The dark marks are that team’s longest run of wins. Playoff matches start after the gap.',
+  read: 'Each row is one team, best rank first, and time runs from left to right. A mark above the line is a win, below the line a loss, and a dot on the line a tie. The strongly coloured marks are that team’s longest run of wins. Playoff matches start after the gap.',
   adapt: 'Works for any yes/no result in order: climbed or not, breached or not. Set EVENT and SHOW.',
 }
 

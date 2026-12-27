@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_calb4201.csv',
   scope: 'Los Angeles Regional 2017, qualification matches 1 to 56, the 14 best all-round robots of 60',
   shape: '[{ team, skill, rank, value, average, robots }] one row per robot and skill',
-  read: 'The number is the robot’s place among all robots at the event: dark cells are near the top. Robots with equal results share a place. A dash means scouts never saw the robot do it; those robots share the place after the last one that did. The best average place is at the top. Scouts saw each robot in only 4 to 6 matches.',
+  read: 'The number is the robot’s place among all robots at the event: the strongest colour is near the top. Robots with equal results share a place. A dash means scouts never saw the robot do it; those robots share the place after the last one that did. The best average place is at the top. Scouts saw each robot in only 4 to 6 matches.',
   adapt: 'Add or remove measures in SKILLS. Ranks let you compare things with different units, but they hide how big the gaps are.',
 }
 

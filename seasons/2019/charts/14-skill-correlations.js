@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_4611_ohcl.csv',
   scope: 'Buckeye Regional 2019, averages of all 60 robots over 90 qualification matches',
   shape: '[{ a, b, r, robots }] one row per pair of skills',
-  read: 'The number is the correlation: +1 means two skills always rise together, 0 means they have nothing to do with each other, −1 means one falls when the other rises. Green pairs live in the same robot, orange pairs in different robots. Opening points are for leaving the start platform. Pieces on the rocket or in the first 15 seconds are also counted as cargo or hatch panels, so those pairs rise together partly by definition. With 60 robots, anything between −0.25 and +0.25 can be luck.',
+  read: 'The number is the correlation: +1 means two skills always rise together, 0 means they have nothing to do with each other, −1 means one falls when the other rises. Blue pairs live in the same robot, pink pairs in different robots. Opening points are for leaving the start platform. Pieces on the rocket or in the first 15 seconds are also counted as cargo or hatch panels, so those pairs rise together partly by definition. With 60 robots, anything between −0.25 and +0.25 can be luck.',
   adapt: 'List your own columns in SKILLS as [name, value for one match]. Eight or nine skills still fit on a phone.',
 }
 

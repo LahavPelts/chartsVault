@@ -50,7 +50,7 @@ export function draw(el, rows) {
   const box = f.g.append('g').selectAll('g').data(sides).join('g').attr('transform', (s) => `translate(${left(s.d)},${top(s.d) + s.i * rh})`)
   box.append('rect').attr('width', bw).attr('height', rh).attr('fill', (s) => (s.won ? C.surface : C.faint))
   box.append('rect').attr('width', small ? 18 : 24).attr('height', rh).attr('fill', (s) => (s.won && s.best ? C.s1 : s.won ? C.muted : C.faint))
-  box.append('text').attr('x', small ? 9 : 12).attr('y', rh / 2 + 4).attr('text-anchor', 'middle').style('fill', (s) => (s.won && s.best ? 'var(--on-light)' : s.won ? C.ink : C.ink2)).text((s) => s.seed)
+  box.append('text').attr('x', small ? 9 : 12).attr('y', rh / 2 + 4).attr('text-anchor', 'middle').style('fill', (s) => (s.won && s.best ? 'var(--on-hi)' : s.won ? C.ink : C.ink2)).text((s) => s.seed)
   box.append('text').attr('class', (s) => (s.won ? 'strong' : 'soft')).attr('x', small ? 23 : 33).attr('y', rh / 2 + 5).style('font-size', small ? '12px' : '14px').text((s) => s.captain)
   if (small) box.append('text').attr('class', (s) => (s.won ? 'strong' : 'soft')).attr('x', bw - 8).attr('y', rh / 2 + 4).attr('text-anchor', 'end').text((s) => s.wins)
   else box.selectAll('.score').data((s) => { const other = s.i ? s.d.a : s.d.b; return s.scores.map((v, i) => ({ v, won: v > other.scores[i], x: bw - 9 - (s.scores.length - 1 - i) * 31 })) }).join('text')

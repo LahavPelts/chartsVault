@@ -48,7 +48,7 @@ export function draw(el, rows, context) {
   const track = line.append('div').style('position', 'relative').style('height', '18px').style('background', C.faint).style('border-radius', '3px')
     .style('grid-row', phone ? '2' : null).style('grid-column', phone ? '1 / 3' : null)
   track.append('div').style('height', '100%').style('width', (d) => `${100 * d.share}%`).style('background', C.s1).style('border-radius', '3px')
-  track.append('div').style('position', 'absolute').style('top', '-4px').style('height', '26px').style('width', '2px').style('background', C.ink).style('left', (d) => `calc(${100 * d.average}% - 1px)`)
+  track.append('div').style('position', 'absolute').style('top', '-4px').style('height', '26px').style('width', '2px').style('background', C.ink).style('box-shadow', '0 0 0 1.5px var(--surface)').style('left', (d) => `calc(${100 * d.average}% - 1px)`)
   line.append('b').style('font-size', '14px').style('text-align', 'right').text((d, i) => JOBS[i].text(d.value))
   tip(line, (d) => { const { text } = JOBS.find((j) => j.job === d.job); return { title: `${robot.team}: ${d.job.toLowerCase()}`, rows: [['This robot', text(d.value), C.s1], ['Best robot', text(d.best)], ['Event average', text(d.average * d.best)]] } })
 

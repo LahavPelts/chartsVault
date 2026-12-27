@@ -10,7 +10,7 @@ export const meta = {
   data: 'season_matches.csv',
   scope: 'All events of 2026, every alliance score from 8 points up',
   shape: '[{ from, to, count, inside, low, middle, high, all }] one row per bar; low and high hold the middle 80% of scores',
-  read: 'Each number on the axis is twice the one before it. This is a log scale. The bars get wider in points as you go right, but each one covers the same growth: three bars make one doubling. On a normal axis these scores would pile up on the left with a long tail to the right. Here the longer tail is on the low side. The dark lines mark the middle 80%: one score in ten is below the left line and one in ten is above the right one. A few scores under 8 points do not fit on the axis.',
+  read: 'Each number on the axis is twice the one before it. This is a log scale. The bars get wider in points as you go right, but each one covers the same growth: three bars make one doubling. On a normal axis these scores would pile up on the left with a long tail to the right. Here the longer tail is on the low side. The two upright lines mark the middle 80%: one score in ten is below the left line and one in ten is above the right one. A few scores under 8 points do not fit on the axis.',
   adapt: 'Good for numbers that grow by multiplying: scores over a season, views, prices. Change PER_DOUBLE for finer or wider bars.',
 }
 

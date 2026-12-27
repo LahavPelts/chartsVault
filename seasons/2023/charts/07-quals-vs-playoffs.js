@@ -1,4 +1,4 @@
-import { d3, frame, yAxis, legend, tip, cat, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, yAxis, legend, tip, cat, C, fmt, inkOn } from '../../../lib/vault.js'
 import { kde, mean, median } from '../../../lib/stats.js'
 
 export const meta = {
@@ -41,9 +41,9 @@ export function draw(el, rows) {
   const v = f.g.append('g').selectAll('g').data(rows).join('g').attr('transform', (d) => `translate(${x(d.type) + x.bandwidth() / 2 + side(d)},0)`)
   v.append('path').attr('fill', (d) => color(d.level)).attr('d', (d) => d3.area().y((p) => y(p.score)).x0(0).x1((p) => side(d) * half(p.density))(d.curve))
   const wide = (d) => half(d.curve[d3.leastIndex(d.curve, (p) => Math.abs(p.score - d.median))].density)
-  v.append('line').attr('x2', (d) => side(d) * wide(d)).attr('y1', (d) => y(d.median)).attr('y2', (d) => y(d.median)).attr('stroke', 'var(--on-light)').attr('stroke-width', 2)
+  v.append('line').attr('x2', (d) => side(d) * wide(d)).attr('y1', (d) => y(d.median)).attr('y2', (d) => y(d.median)).attr('stroke', (d) => inkOn(color(d.level))).attr('stroke-width', 2)
   v.append('text').attr('class', narrow ? 'halo' : null).attr('x', (d) => side(d) * (narrow ? 3 : 7)).attr('y', (d) => y(d.median) - 5).attr('text-anchor', (d) => (side(d) < 0 ? 'end' : 'start'))
-    .style('font-size', narrow ? '11px' : '14px').style('font-weight', 700).style('fill', narrow ? C.ink : 'var(--on-light)').text((d) => fmt.int(d.median))
+    .style('font-size', narrow ? '11px' : '14px').style('font-weight', 700).style('fill', (d) => (narrow ? C.ink : inkOn(color(d.level)))).text((d) => fmt.int(d.median))
   tip(v, (d) => ({ title: `${d.type}, ${d.level.toLowerCase()}`, rows: [['Median score', fmt.int(d.median), color(d.level)], ['Highest score', fmt.int(d.high)], ['Scores counted', fmt.int(d.scores)]] }))
 
   const foot = f.g.append('g').selectAll('text').data(names).join('text').attr('text-anchor', 'middle').attr('transform', (n) => `translate(${x(n) + x.bandwidth() / 2},${f.h + 18})`)

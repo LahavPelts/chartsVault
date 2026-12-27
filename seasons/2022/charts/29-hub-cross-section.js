@@ -10,7 +10,7 @@ export const meta = {
   data: 'cycles_wildstang.csv',
   scope: 'Newton division 2022, 8,908 shots in 127 qualification matches; team 111 alone took 243 of them',
   shape: '[{ who, shots, upper, lower, missed }] one row per picture; the last three are shares that add up to 1',
-  read: 'The hub cut in half and seen from the side, with the rings and the balls at true size. Every ball stands for 1 of 20 shots: teal ones went into the upper hub, orange ones into the lower hub, and grey ones missed and lie on the floor. After autonomous, an upper ball is worth 2 points and a lower ball 1. Counted by scouts of team 111. They lost about one ball in ten, mostly lower ones.',
+  read: 'The hub cut in half and seen from the side, with the rings and the balls at true size. Every ball stands for 1 of 20 shots: blue ones went into the upper hub, pink ones into the lower hub, and grey ones missed and lie on the floor. After autonomous, an upper ball is worth 2 points and a lower ball 1. Counted by scouts of team 111. They lost about one ball in ten, mostly lower ones.',
   adapt: 'Set EVENT and SHOOTER. For another goal, change the sizes in HUB and the outline in hub().',
 }
 

@@ -28,7 +28,7 @@ export function prepare({ matches }) {
 }
 
 export function draw(el, rows) {
-  const wide = el.clientWidth > 500, per = wide ? 5 : 3, step = wide ? 20 : 14, r = step / 2 - 1.5, block = per * step, middle = wide ? 14 : 6
+  const wide = el.clientWidth > 680, per = wide ? 5 : 3, step = wide ? 20 : 14, r = step / 2 - 1.5, block = per * step, middle = wide ? 14 : 6
   let y = 44
   const zones = Object.keys(GOALS).map((goal) => {   // each band is as tall as its longest stack
     const most = d3.max(rows.filter((d) => d.goal === goal), (d) => d.boulders), zone = { goal, top: y + 22 }

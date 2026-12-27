@@ -10,7 +10,7 @@ export const meta = {
   data: ['epa_history.csv', 'season_teams.csv'],
   scope: 'The 12 highest-rated teams in the 2018 file, from match 21 of their season on',
   shape: '[{ team, name, points: [{ match, change }] }] one row per team, highest final rating first',
-  read: 'The number behind each strip is how much a team’s rating (EPA, points it adds per match) changed over its last 10 matches. When a hill is too tall for its strip, the top is cut off and laid over it in a stronger colour. Teal is a rise and orange is a drop. The first 20 matches are left out: a rating starts as a guess and always moves fast at first.',
+  read: 'The number behind each strip is how much a team’s rating (EPA, points it adds per match) changed over its last 10 matches. When a hill is too tall for its strip, the top is cut off and laid over it in a stronger colour. Blue is a rise and pink is a drop. The first 20 matches are left out: a rating starts as a guess and always moves fast at first.',
   adapt: 'Works for any number with a natural zero. LOOKBACK is how many matches back you compare; SETTLE is how many early matches to ignore; TEAMS is the number of strips.',
 }
 

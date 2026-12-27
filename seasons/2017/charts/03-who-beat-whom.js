@@ -10,7 +10,7 @@ export const meta = {
   data: ['matches.csv', 'teams.csv'],
   scope: 'Israel district event 1, 2017, the 10 highest seeds, qualification and playoff matches',
   shape: '[{ team, name, seed, rival, rivalSeed, wins, losses, ties }] one row per ordered pair of teams',
-  read: 'Read along a row: 2-1 means that team won two matches and lost one against the team in the column. Teal is a winning record, orange a losing one, pale cells never met. Seed is the place after qualification. Robots play in threes, so a win belongs to the whole alliance, and one match counts once for every opponent in it. Total adds up the row. These are official results.',
+  read: 'Read along a row: 2-1 means that team won two matches and lost one against the team in the column. Blue is a winning record, pink a losing one, pale cells never met. Seed is the place after qualification. Robots play in threes, so a win belongs to the whole alliance, and one match counts once for every opponent in it. Total adds up the row. These are official results.',
   adapt: 'Change EVENT and SEEDS. Any season works, because it needs only the teams and the result of each match.',
 }
 

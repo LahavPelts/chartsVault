@@ -11,12 +11,12 @@ export const meta = {
   data: ['scouting_calb4201.csv', 'pit_calb4201.csv'],
   scope: 'Los Angeles Regional 2017, scouted in qualification matches 1 to 56, robots with at least one gear per match',
   shape: '[{ team, matches, gears, climb, opr, both }] one row per robot',
-  read: 'Right means more gears, up means more climbs, both counted by scouts in 4 to 6 matches per robot. A bigger bubble means a higher OPR: the points a robot adds to its alliance, calculated from official scores. Orange robots are in the best third for gears and for climbing. Bubbles on the same spot are pushed apart a little.',
+  read: 'Right means more gears, up means more climbs, both counted by scouts in 4 to 6 matches per robot. A bigger bubble means a higher OPR: the points a robot adds to its alliance, calculated from official scores. Pink robots are in the best third for gears and for climbing. Bubbles on the same spot are pushed apart a little.',
   adapt: 'Any three numbers per robot work. Put the two you care about most on the axes; people compare sizes badly, so the bubble is only for the third.',
 }
 
 const MIN_GEARS = 1
-const BEST = 2 / 3        // orange = above this share of the robots shown, on both axes
+const BEST = 2 / 3        // pink = above this share of the robots shown, on both axes
 
 export function prepare({ scouting_calb4201, pit_calb4201 }) {
   const robots = summarise(scouting_calb4201, 'team', {

@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_4089.csv',
   scope: 'Pacific Northwest championship 2026, 87 qualification matches, one count per robot and match',
   shape: '[{ route, stuck, count, expected, surprise, rowTotal, robots }] one row per cell of the table; robots is how many different robots used that route',
-  read: 'The field has two ways to the middle: over a bump, or through a low tunnel (the trench). Each row is a way of crossing, each column is what happened. The big number counts robots in a match. The small number is what we would expect if the route made no difference. Teal means more than expected, orange means fewer. Strong colours are surprises: chance alone rarely gives them. Pale cells can be luck. The same robot is counted once for every match it played, so a row with few different robots says less than its total suggests. Several scouts watched each robot, so an answer counts when at least half of them gave it.',
+  read: 'The field has two ways to the middle: over a bump, or through a low tunnel (the trench). Each row is a way of crossing, each column is what happened. The big number counts robots in a match. The small number is what we would expect if the route made no difference. Blue means more than expected, pink means fewer. Strong colours are surprises: chance alone rarely gives them. Pale cells can be luck. The same robot is counted once for every match it played, so a row with few different robots says less than its total suggests. Several scouts watched each robot, so an answer counts when at least half of them gave it.',
   adapt: 'Works for any two yes/no or multiple-choice columns. Change ROUTES and STUCK. Join rare answers together, because expected counts below about 5 are not reliable.',
 }
 

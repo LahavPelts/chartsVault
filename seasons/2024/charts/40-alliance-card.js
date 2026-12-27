@@ -64,7 +64,7 @@ export function draw(el, rows) {
   line.append('span').text((s) => s.label)
   const track = line.append('div').style('position', 'relative').style('height', '10px').style('background', 'var(--faint)').style('border-radius', '2px')
   track.append('div').attr('class', 'mark').style('width', (s) => `${(100 * s.value) / s.most}%`).style('height', '100%').style('background', C.s1).style('border-radius', '2px')
-  track.append('div').attr('class', 'mark').style('position', 'absolute').style('top', '-3px').style('bottom', '-3px').style('left', (s) => `${(100 * s.average) / s.most}%`).style('width', '2px').style('background', C.ink)
+  track.append('div').attr('class', 'mark').style('position', 'absolute').style('top', '-3px').style('bottom', '-3px').style('left', (s) => `${(100 * s.average) / s.most}%`).style('width', '2px').style('background', C.ink).style('box-shadow', '0 0 0 1.5px var(--surface)')
   line.append('strong').style('text-align', 'right').text((s) => fmt.one(s.value))
   tip(line, (s) => ({ title: `${s.team}: ${s.label.toLowerCase()} per match`, rows: [['This robot', fmt.one(s.value), C.s1], ['Average robot', fmt.one(s.average)], ['Best robot at the event', fmt.one(s.most)]] }))
 

@@ -10,7 +10,7 @@ export const meta = {
   data: 'events.csv',
   scope: 'All 135 official events in the world, 2016',
   shape: '[{ date, weekday, week, events, teams }] one row per day, Monday first',
-  read: 'Read it like a wall calendar: one row per week, named after its Monday. The small number is the day of the month, the big number is how many events started that day, and darker means more. The first day is often only for setup, with matches on the days after.',
+  read: 'Read it like a wall calendar: one row per week, named after its Monday. The small number is the day of the month, the big number is how many events started that day, and a stronger colour means more. The first day is often only for setup, with matches on the days after.',
   adapt: 'Any list with a date works: practice sessions, parts deliveries, scouting reports per day.',
 }
 

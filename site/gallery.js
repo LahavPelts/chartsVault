@@ -1,5 +1,6 @@
 import { FAMILIES } from '../lib/families.js'
 import { catalog, part, escape } from './common.js'
+import { reveal, smoothly, wings } from './motion.js'
 
 const $ = (id) => document.getElementById(id)
 const { charts, seasons } = await catalog()
@@ -8,7 +9,10 @@ for (const c of charts) c.words = [c.id, c.title, c.question, c.form, c.data.joi
 const start = new URLSearchParams(location.search)
 const state = { q: start.get('q') ?? '', family: start.get('family') ?? '', season: start.get('season') ?? '' }
 $('q').value = state.q
-$('total').textContent = charts.length
+if (+$('total').textContent !== charts.length) { // the number in the title is a drawing; write it as text when it has changed
+  $('total').textContent = charts.length
+  document.querySelector('.hero .accent').outerHTML = `<span class="number" aria-hidden="true">${charts.length}</span>`
+}
 
 const matches = (c, skip) => (skip === 'family' || !state.family || c.family === state.family) && (skip === 'season' || !state.season || String(c.season) === state.season)
   && state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => c.words.includes(w))
@@ -35,8 +39,10 @@ function draw() {
 for (const [box, key] of [['families', 'family'], ['seasons', 'season']]) $(box).addEventListener('click', (e) => {
   const b = e.target.closest('.pick'); if (!b) return
   state[key] = state[key] === b.dataset.value ? '' : b.dataset.value
-  draw(); $(box).querySelector(`[data-value="${b.dataset.value}"]`)?.focus()
+  smoothly(() => { draw(); $(box).querySelector(`[data-value="${b.dataset.value}"]`)?.focus({ preventScroll: true }) })
 })
 $('q').addEventListener('input', () => { state.q = $('q').value.trim(); draw() })
-$('clear').addEventListener('click', () => { Object.assign(state, { q: '', family: '', season: '' }); $('q').value = ''; draw() })
+$('clear').addEventListener('click', () => { Object.assign(state, { q: '', family: '', season: '' }); $('q').value = ''; smoothly(() => { draw(); $('q').focus({ preventScroll: true }) }) })
 draw()
+reveal(document.querySelectorAll('.part'))
+wings(document.querySelector('.hero'))

@@ -10,7 +10,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Five regional and district events 2016, 419 qualification matches',
   shape: '[{ crossings, boulders, alliances, winRate }] one row per combination',
-  read: 'Find an alliance’s boulders along the bottom and its crossings on the left (each of the five defenses counts twice, so 10 is the most, and 8 are needed for a breach). Teal cells win more than half of their matches, orange cells win fewer. The small number is how many alliances are behind the cell. Cells with fewer than 5 alliances stay empty. A tie counts as half a win.',
+  read: 'Find an alliance’s boulders along the bottom and its crossings on the left (each of the five defenses counts twice, so 10 is the most, and 8 are needed for a breach). Blue cells win more than half of their matches, pink cells win fewer. The small number is how many alliances are behind the cell. Cells with fewer than 5 alliances stay empty. A tie counts as half a win.',
   adapt: 'Use the two things your alliances argue about most. Change the bins in BOULDERS and CROSSINGS so that most cells have 5 or more rows.',
 }
 

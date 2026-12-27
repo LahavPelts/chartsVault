@@ -10,7 +10,7 @@ export const meta = {
   data: ['epa_history.csv', 'teams.csv'],
   scope: 'Season 2020, teams from three district events that played a second event before the season stopped',
   shape: '[{ team, name, start, between, end, shown }] one row per team, highest final rating first',
-  read: 'Every panel is one team and all panels use the same scale. The three dots are its EPA (the points a team is expected to add per match) before its first event, between the two events, and after the second. Green lines go up, orange lines go down, and the number in the corner is the change over both events. The first rating of a year comes from last season, so a drop at the first event is common. When scores grow during a season, ratings rise for most teams.',
+  read: 'Every panel is one team and all panels use the same scale. The three dots are its EPA (the points a team is expected to add per match) before its first event, between the two events, and after the second. Blue lines go up, pink lines go down, and the number in the corner is the change over both events. The first rating of a year comes from last season, so a drop at the first event is common. When scores grow during a season, ratings rise for most teams.',
   adapt: 'Works for any team with two or more events. SHOW sets the number of panels.',
 }
 

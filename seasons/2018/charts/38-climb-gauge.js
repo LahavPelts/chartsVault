@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_spartronics4915.csv',
   scope: 'Mount Vernon and Glacier Peak 2018, robots with 3 or more climbs',
   shape: '[{ team, climbs, matches, rate, low, high, average }] one row per robot, best rate first',
-  read: 'The thick arc is the share of scouted matches in which the robot climbed. The pale arc is the range the true rate probably lies in (95%); fewer matches make it wider. The tick is the average of all robots.',
+  read: 'The thick arc is the share of scouted matches in which the robot climbed. The faint arc is the range the true rate probably lies in (95%); fewer matches make it wider. The tick is the average of all robots.',
   adapt: 'Any success rate fits: shots, autos, defence. Change what counts as a climb in prepare().',
 }
 
@@ -44,7 +44,7 @@ export function draw(el, rows, ctx) {
   g.append('g').selectAll('text').data([0, 1]).join('text').attr('class', 'soft').attr('x', (p) => spot(p, R - thick / 2)[0]).attr('y', 18).attr('text-anchor', 'middle').text(fmt.pct)
   g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', line - 14 - R * 0.09).style('font-size', `${Math.round(R * 0.3)}px`).text(fmt.pct(d.rate))
   g.append('text').attr('text-anchor', 'middle').attr('y', line).style('font-size', '13px').text(`${d.climbs} climbs in ${d.matches} matches`)
-  g.append('text').attr('class', 'soft').attr('text-anchor', 'middle').attr('y', line + 19).text(`pale arc: probably ${fmt.pct(d.low)} to ${fmt.pct(d.high)}`)
+  g.append('text').attr('class', 'soft').attr('text-anchor', 'middle').attr('y', line + 19).text(`faint arc: probably ${fmt.pct(d.low)} to ${fmt.pct(d.high)}`)
 }
 
 export function takeaway(rows) {

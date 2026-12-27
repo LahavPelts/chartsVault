@@ -9,7 +9,7 @@ export const meta = {
   data: 'epa_history.csv',
   scope: 'Team 1690 Orbit, its last 40 matches of 2018, the final 10 hidden from the forecast',
   shape: '[{ match, known, real, spread }] one row per match; spread is null before the forecast starts',
-  read: 'The line is the team’s rating: points it adds in a match (EPA). The bands show where it could go next: half of the futures stay in the darkest band, 80% in the middle one, 95% in the widest. Their width comes from how much this team’s own rating moved over 1 to 10 matches. The middle stays flat on purpose, because for most teams a rise slows down late in the season. Dots show what really happened.',
+  read: 'The line is the team’s rating: points it adds in a match (EPA). The bands show where it could go next: half of the futures stay in the strongest band, 80% in the middle one, 95% in the widest. Their width comes from how much this team’s own rating moved over 1 to 10 matches. The middle stays flat on purpose, because for most teams a rise slows down late in the season. Dots show what really happened.',
   adapt: 'Set TEAM. To forecast matches nobody has played yet, set HIDE to 0 and the dots disappear.',
 }
 

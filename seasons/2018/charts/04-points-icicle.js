@@ -1,4 +1,4 @@
-import { d3, frame, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { mean } from '../../../lib/stats.js'
 
 export const meta = {
@@ -46,12 +46,12 @@ export function draw(el, rows) {
 
   const marks = f.g.append('g').selectAll('rect').data(cells).join('rect')
     .attr('x', (d) => d.x + 1).attr('y', (d) => d.y + 1).attr('width', (d) => Math.max(1, d.w - 2)).attr('height', (d) => d.h - 2).attr('rx', 2)
-    .attr('fill', (d) => (d.depth ? COLORS[d.period] : C.faint)).attr('fill-opacity', (d) => [1, 0.75, 0.38][d.depth])
+    .attr('fill', (d) => (d.depth ? COLORS[d.period] : C.faint)).attr('fill-opacity', (d) => [1, 1, 0.38][d.depth])
   tip(marks, (d) => ({ title: d.depth === 2 ? `${d.period}: ${d.name.toLowerCase()}` : d.name, rows: [['Points', fmt.one(d.points), COLORS[d.period]], ['Share of the score', fmt.pct1(d.points / total)]] }))
 
   // wide blocks: name with the points underneath; narrow blocks: one line turned upright; the thinnest only answer to the tooltip
   const label = f.g.append('g').style('pointer-events', 'none').selectAll('text').data(cells.filter((d) => d.w >= 15)).join('text')
-    .attr('text-anchor', 'middle').attr('transform', (d) => `translate(${d.x + d.w / 2},${d.y + d.h / 2})${d.w < 62 ? 'rotate(-90)' : ''}`)
+    .attr('text-anchor', 'middle').attr('transform', (d) => `translate(${d.x + d.w / 2},${d.y + d.h / 2})${d.w < 62 ? 'rotate(-90)' : ''}`).style('fill', (d) => (d.depth === 1 ? inkOn(COLORS[d.period]) : null))
   label.append('tspan').attr('x', 0).attr('y', (d) => (d.w < 62 ? 4 : -4)).text((d) => d.name)
   label.append('tspan').attr('class', 'strong').style('font-weight', 650).style('font-size', (d) => (d.w < 62 ? null : d.depth ? '14px' : '18px'))
     .attr('x', (d) => (d.w < 62 ? null : 0)).attr('y', (d) => (d.w < 62 ? null : 15)).attr('dx', (d) => (d.w < 62 ? 5 : null)).text((d) => fmt.int(d.points))

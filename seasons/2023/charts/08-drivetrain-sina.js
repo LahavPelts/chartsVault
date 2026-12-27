@@ -11,7 +11,7 @@ export const meta = {
   data: ['scouting_wildstang.csv', 'pit_wildstang.csv'],
   scope: 'Midwest Regional and Seven Rivers Regional 2023, 46 and 54 robots',
   shape: '[{ team, event, drivetrain, value, matches, offset }] one row per robot and event; offset is -1 to 1, the place across the group',
-  read: 'Each dot is one robot at one regional: its average number of cones and cubes per match. Each group spreads wide where many robots have about the same average. The black line is the median, the middle robot. Swerve wheels can turn in any direction; tank robots steer like a tank. This shows a link, not a cause: teams that build swerve often have more experience. Scouts counted the pieces.',
+  read: 'Each dot is one robot at one regional: its average number of cones and cubes per match. Each group spreads wide where many robots have about the same average. The long line is the median, the middle robot. Swerve wheels can turn in any direction; tank robots steer like a tank. This shows a link, not a cause: teams that build swerve often have more experience. Scouts counted the pieces.',
   adapt: 'Group by any fact from pit scouting: intake type, robot weight, rookie or not. Groups smaller than MIN_GROUP are put together as Other.',
 }
 

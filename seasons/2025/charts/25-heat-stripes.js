@@ -10,7 +10,7 @@ export const meta = {
   data: 'events.csv',
   scope: 'All 203 official events of 2025, in order of their first day',
   shape: '[{ event, name, start, week, value, matches }] one row per event, oldest first',
-  read: 'One stripe is one event, from the first of the season on the left to the final on the right. The stronger the orange, the higher the scores. The colour is the median score of an alliance: half of the scores were higher, half were lower. Events that began on the same day are next to each other, lowest first.',
+  read: 'One stripe is one event, from the first of the season on the left to the final on the right. The stronger the pink, the higher the scores. The colour is the median score of an alliance: half of the scores were higher, half were lower. Events that began on the same day are next to each other, lowest first.',
   adapt: 'Works for any long series: matches of one event, or years of one team. Leave the axes away, the colours are the message.',
 }
 

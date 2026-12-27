@@ -1,4 +1,4 @@
-import { d3, frame, legend, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, legend, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy } from '../../../lib/data.js'
 
 export const meta = {
@@ -46,7 +46,7 @@ export function draw(el, rows) {
   const cage = (s) => { const low = up(CAGE[s.state]), top = up(CAGE[s.state] + 0.61); return `M0,${up(2.55) + 9}V${top}M-5,${top}H5V${low}H-5ZM-5,${(top + low) / 2}H5` }
   spot.filter((s) => s.state !== 'none').append('rect').attr('x', -size / 2).attr('y', (s) => up(FLOOR[s.state] + 0.5)).attr('width', size)
     .attr('height', 0.5 * m - 1).attr('rx', 4).attr('fill', (s) => color(s.d))
-  spot.append('path').attr('d', cage).attr('fill', 'none').attr('stroke', (s) => (/deep|shallow/.test(s.state) ? C.ink : C.axis)).attr('stroke-width', 1.5)
+  cased(spot.append('path').attr('d', cage).attr('fill', 'none').attr('stroke', (s) => (/deep|shallow/.test(s.state) ? C.ink : C.axis)).attr('stroke-width', 1.5))
   spot.append('text').attr('class', (s) => (s.state === 'none' ? 'soft' : '')).attr('y', ground + 16).attr('text-anchor', 'middle')
     .text((s) => `${NAMES[s.state]}${s.state === 'none' ? '' : ` ${POINTS[s.state]}`}`)
   const hit = scene.append('rect').attr('width', w).attr('height', high).attr('fill', 'transparent')

@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6328_chezy2021.csv',
   scope: 'Chezy Champs, an off-season event in October 2021 with the 2020 game: 65 qualification matches, the 8 robots that scored most power cells',
   shape: '[{ team, climbs, matches, share, cells }] one row per robot, most climbs first',
-  read: 'Every ring is a robot. It starts at the top and runs clockwise; the grey end of a ring is what is missing to a climb in every match. Compare how far around each ring goes, not how long it is: outer rings are longer for the same number. That is why straight bars are easier to compare, and this form is best for a poster.',
+  read: 'Every ring is a robot. It starts at the top and runs clockwise; the empty end of a ring is what is missing to a climb in every match. Compare how far around each ring goes, not how long it is: outer rings are longer for the same number. That is why straight bars are easier to compare, and this form is best for a poster.',
   adapt: 'Works for any share from 0 to 100%. Eight rings are the limit. Change the yes or no column in prepare().',
 }
 

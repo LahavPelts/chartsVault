@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Four events in 2017 (Los Angeles, Carson, two in Israel), every qualification match, official scores',
   shape: '[{ bin, alliances, margin, low, high, fuel, wins }] one row per pressure group',
-  read: 'Fuel shot into the boiler builds pressure, measured in kPa, and every kPa is one point. The dot is the average winning or losing margin of alliances in that group; the thin line is the 95% range, long when there are few alliances. The orange mark is what the fuel alone was worth.',
+  read: 'Fuel shot into the boiler builds pressure, measured in kPa, and every kPa is one point. The dot is the average winning or losing margin of alliances in that group; the thin line is the 95% range, long when there are few alliances. The pink mark is what the fuel alone was worth.',
   adapt: 'Use any amount on the bottom axis: gears, cones, notes. Change EDGES so that every group keeps at least 20 alliances.',
 }
 

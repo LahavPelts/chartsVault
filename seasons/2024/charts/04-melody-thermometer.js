@@ -1,4 +1,4 @@
-import { d3, frame, yAxis, legend, tip, C } from '../../../lib/vault.js'
+import { d3, frame, yAxis, legend, tip, C, inkOn, cased } from '../../../lib/vault.js'
 
 export const meta = {
   id: '2024-04',
@@ -9,7 +9,7 @@ export const meta = {
   data: 'official_breakdowns_wildstang.csv',
   scope: 'Central Illinois Regional 2024, team 111, the 9 matches among qualifications 1 to 54, official counts',
   shape: '[{ match, notes, target, auto, speaker, amp }] one row per match, in order',
-  read: 'Each thermometer is one match and fills up with the notes of the whole alliance. The black mark is the target: 18 notes, or only 15 when both alliances worked together early in the match (called coopertition). The number in the bulb is the count; the scale starts above it.',
+  read: 'Each thermometer is one match and fills up with the notes of the whole alliance. The line across the tube is the target: 18 notes, or only 15 when both alliances worked together early in the match (called coopertition). The number in the bulb is the count; the scale starts above it.',
   adapt: 'Any bonus with a target works. Change TEAM, and give each match its value and its target.',
 }
 
@@ -40,8 +40,8 @@ export function draw(el, rows) {
   g.append('path').attr('d', glass(tube + 6, 3)).attr('fill', C.surface).attr('stroke', C.muted).attr('stroke-width', 1.5)
   g.append('circle').attr('cy', bulb).attr('r', R - 0.5).attr('fill', color)
   g.append('rect').attr('x', -tube / 2).attr('width', tube).attr('y', (d) => y(d.notes)).attr('height', (d) => bulb - y(d.notes)).attr('fill', color)
-  g.append('line').attr('x1', -tube / 2 - 8).attr('x2', tube / 2 + 8).attr('y1', (d) => y(d.target)).attr('y2', (d) => y(d.target)).attr('stroke', C.ink).attr('stroke-width', 2.5)
-  g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', bulb + 4.5).style('font-size', wide ? '14px' : '12px').style('fill', 'var(--on-light)').text((d) => d.notes)
+  cased(g.append('line').attr('x1', -tube / 2 - 8).attr('x2', tube / 2 + 8).attr('y1', (d) => y(d.target)).attr('y2', (d) => y(d.target)).attr('stroke', C.ink).attr('stroke-width', 2.5))
+  g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', bulb + 4.5).style('font-size', wide ? '14px' : '12px').style('fill', (d) => inkOn(color(d))).text((d) => d.notes)
 
   const say = (d) => (d.notes >= d.target ? 'reached' : wide ? `${d.target - d.notes} missing` : `−${d.target - d.notes}`)
   g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', f.h + 52).text((d) => (wide || d.notes < d.target ? say(d) : 'yes'))

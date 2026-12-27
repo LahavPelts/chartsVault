@@ -11,7 +11,7 @@ export const meta = {
   data: ['scouting_4611_ohcl_practice.csv', 'scouting_4611_ohcl.csv'],
   scope: 'Buckeye Regional 2019, 30 practice and 90 qualification matches, robots with 2 or more practice matches',
   shape: '[{ team, practice, real, practiceMatches, realMatches }] one row per robot, highest average of both days first',
-  read: 'The wide pale bar is practice day, the narrow dark bar is qualification. When the dark bar sticks out, the robot did better in real matches. Numbers are hatch panels and cargo placed per match, counted by scouts. Practice averages come from only 2 or 3 matches, so they jump around a lot.',
+  read: 'The wide grey bar is practice day, the narrow blue bar is qualification. When the blue bar sticks out, the robot did better in real matches. Numbers are hatch panels and cargo placed per match, counted by scouts. Practice averages come from only 2 or 3 matches, so they jump around a lot.',
   adapt: 'Any before and after pair works: practice and qualification, first and second event, auto and teleop.',
 }
 

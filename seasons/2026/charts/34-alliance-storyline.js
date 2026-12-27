@@ -32,9 +32,9 @@ export function draw(el, rows) {
   // partners sit close together; the rest of the height is shared by the gaps between groups
   const at = rows.map((d) => { const gap = (f.h - 20 - (all.length - d.order.length) * tight) / Math.max(1, d.order.length - 1), y = new Map(); let p = 10; for (const g of d.order) { g.forEach((t, i) => y.set(t, p + i * tight)); p += (g.length - 1) * tight + (d.playoff ? 110 : gap) } return y })
   const shift = rows.map((d, i) => (f.h - 20 - (d3.max(at[i].values()) - 10)) / 2), y = (t, i) => at[i].get(t) + shift[i]
-  legend(f, [{ label: `Alliance ${FINALISTS[0]}, winner`, color: C.s1, shape: 'line' }, { label: `Alliance ${FINALISTS[1]}, finalist`, color: C.s2, shape: 'line' }, { label: 'played on red', color: C.red, shape: 'ring' }, { label: 'played on blue', color: C.blue, shape: 'ring' }])
+  legend(f, [{ label: `Alliance ${FINALISTS[0]}, winner`, color: C.s3, shape: 'line' }, { label: `Alliance ${FINALISTS[1]}, finalist`, color: C.s5, shape: 'line' }, { label: 'played on red', color: C.red, shape: 'ring' }, { label: 'played on blue', color: C.blue, shape: 'ring' }])
 
-  const line = x((split - 0.5)), color = (t) => (squads[0].includes(t) ? C.s1 : C.s2)
+  const line = x((split - 0.5)), color = (t) => (squads[0].includes(t) ? C.s3 : C.s5)
   f.g.append('line').attr('class', 'ref').attr('x1', line).attr('x2', line).attr('y1', -4).attr('y2', f.h)
   for (const [px, anchor, text] of [[line - 8, 'end', 'Qualification'], [line + 8, 'start', 'Playoffs']]) f.g.append('text').attr('class', 'strong').attr('x', px).attr('y', -14).attr('text-anchor', anchor).text(text)
   const pills = rows.flatMap((d, i) => d.sides.map((s) => ({ ...s, i, match: d.match, top: y(s.teams[0], i), end: y(s.teams.at(-1), i) })))

@@ -38,7 +38,7 @@ export function prepare({ scouting_4611_ohcl, teams }) {
   return d3.sort(rows, (d) => d.team !== START, (d) => d.team)
 }
 
-const THIRDS = [{ from: 67, word: 'Strong', color: C.s1 }, { from: 33, word: 'Usual', color: diverge([0, 50, 100])(65) }, { from: 0, word: 'Not its job', color: C.muted }]
+const THIRDS = [{ from: 67, word: 'Strong', color: C.s1 }, { from: 33, word: 'Usual', color: diverge([0, 50, 100])(75) }, { from: 0, word: 'Not its job', color: C.muted }]
 const third = (d) => THIRDS.find((t) => d.percentile >= t.from)
 
 export function draw(el, all) {

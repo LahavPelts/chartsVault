@@ -12,7 +12,7 @@ export const meta = {
   scope: 'Newton division 2022, the 12 robots that scored the most points, 10 matches each',
   shape: '[{ row, col, share, average }] one row per pair of robots; share is how often row beats col, average is row against all the others',
   read: 'Take one match of the robot on the left and one match of the robot on top, and see who scored more points. The number is the percent of all such pairs that the robot on the left wins; a tie counts as half. '
-    + 'Green means it wins more often, orange means it loses more often, grey is a coin flip. Points are balls and climb of that one robot, counted by scouts.',
+    + 'Blue means it wins more often, pink means it loses more often, grey is a coin flip. Points are balls and climb of that one robot, counted by scouts.',
   adapt: 'Any number per robot and match works. Change points and SHOW; more than 14 robots gets hard to read.',
 }
 

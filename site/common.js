@@ -1,4 +1,5 @@
 // Things every page of the gallery needs.
+import { smoothly } from './motion.js'
 const root = document.documentElement, dark = matchMedia('(prefers-color-scheme: dark)')
 export const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : dark.matches)
 
@@ -7,7 +8,7 @@ const paint = () => {
   button.textContent = isDark() ? 'Light mode' : 'Dark mode'
   for (const img of document.querySelectorAll('img[data-id]')) img.src = thumb(img.dataset.id)
 }
-button.addEventListener('click', () => { root.dataset.theme = isDark() ? 'light' : 'dark'; localStorage.setItem('theme', root.dataset.theme); paint() })
+button.addEventListener('click', () => smoothly(() => { root.dataset.theme = isDark() ? 'light' : 'dark'; localStorage.setItem('theme', root.dataset.theme); paint() }, { from: button, name: 'turning' }))
 dark.addEventListener('change', paint)
 
 export const thumb = (id) => `thumbs/${id}${isDark() ? '-dark' : ''}.webp`

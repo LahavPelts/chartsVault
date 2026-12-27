@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6328_chezy2021.csv',
   scope: 'Chezy Champs, off-season event in October 2021, every robot that shot in 65 qualification matches',
   shape: '[{ match, shots, scored, accuracy, curve }] one row per robot per match, fewest shots first',
-  read: 'Each pale dot is one robot in one match; darker spots are several dots on top of each other. The curve (LOESS) is a kind of moving average: at every point it fits a short straight line to the closest half of the dots, and the nearest dots count most. It shows what goes together, not why: the best shooters also shoot the most. Shots were counted by people.',
+  read: 'Each faint dot is one robot in one match; stronger spots are several dots on top of each other. The curve (LOESS) is a kind of moving average: at every point it fits a short straight line to the closest half of the dots, and the nearest dots count most. It shows what goes together, not why: the best shooters also shoot the most. Shots were counted by people.',
   adapt: 'Works for any two numbers. A smaller SPAN follows the dots more closely, a larger one is calmer.',
 }
 

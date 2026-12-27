@@ -11,7 +11,7 @@ export const meta = {
   data: 'auto_paths_3128.csv',
   scope: 'Curie division 2026, 673 auto runs (one robot in one match) drawn by scouts in 124 qualification matches',
   shape: '[{ share, area, paths, peak, exits }] one row per contour level, lowest first; area is GeoJSON in grid steps, peak is the share at the busiest spot, exits counts the way out of the zone',
-  read: 'Read it like a map of hills: each line joins places with the same traffic, and the darker the colour, the more robots drove within 30 cm of that place. Red robots are turned around so that everybody starts on the left. The trench is the low tunnel along each wall; the bump is the ramp beside the hub. The big percentages are something else: of all runs that left the zone, how many went out through that opening first. Scouts drew the paths by hand, so expect errors of 20 to 30 cm, and the paths have no times.',
+  read: 'Read it like a map of hills: each line joins places with the same traffic, and the stronger the pink, the more robots drove within 30 cm of that place. Red robots are turned around so that everybody starts on the left. The trench is the low tunnel along each wall; the bump is the ramp beside the hub. The big percentages are something else: of all runs that left the zone, how many went out through that opening first. Scouts drew the paths by hand, so expect errors of 20 to 30 cm, and the paths have no times.',
   adapt: 'Works for any drawn paths or positions in metres. Set LEVELS to the shares you want lines for, and GATES to the openings robots choose between.',
 }
 
@@ -52,7 +52,7 @@ const startSide = (season) => ({ ...season, field: { ...season.field, lengthM: 2
 
 export function draw(el, rows, { season }) {
   const f = field(el, startSide(season), { half: 'blue', maxHeight: 560, margin: { bottom: 28 }, labels: { blue_hub: 'Hub', blue_tower: 'Tower' } }), small = f.w < 420
-  const color = seq([0, LEVELS.at(-1) + 0.05]), path = d3.geoPath(d3.geoTransform({ point(x, y) { this.stream.point(f.X(x * CELL), f.Y(y * CELL)) } }))
+  const color = seq([0, LEVELS.at(-1) + 0.05], 'o'), path = d3.geoPath(d3.geoTransform({ point(x, y) { this.stream.point(f.X(x * CELL), f.Y(y * CELL)) } }))
   rampLegend(f, color, { label: 'Robots that drove here', format: fmt.pct })
   f.defs.append('clipPath').attr('id', 'v2026-31').append('rect').attr('width', f.w).attr('height', f.h)
   const hills = f.base.append('g').style('pointer-events', 'auto').attr('clip-path', 'url(#v2026-31)').selectAll('path').data(rows).join('path').attr('d', (d) => path(d.area))

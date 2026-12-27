@@ -10,12 +10,12 @@ export const meta = {
   data: 'scouting_6328_chezy2021.csv',
   scope: 'Chezy Champs, an off-season event in October 2021 with the 2020 game: every successful climb with a time',
   shape: '[{ team, match, seconds }] one row per successful climb',
-  read: 'Where the hill is high, many climbs took that long. Every small line under it is one real climb, moved a little to the side so that equal times do not hide each other. The dark part holds the middle 80% of the climbs. Scouts used a stopwatch, from entering the area under the bar until the robot stopped rising, in whole seconds. Failed climbs have no time, and a few times of 1 to 3 seconds look too short to be true.',
+  read: 'Where the hill is high, many climbs took that long. Every small line under it is one real climb, moved a little to the side so that equal times do not hide each other. The strongly coloured part holds the middle 80% of the climbs. Scouts used a stopwatch, from entering the area under the bar until the robot stopped rising, in whole seconds. Failed climbs have no time, and a few times of 1 to 3 seconds look too short to be true.',
   adapt: 'Any time or distance works: cycle times, time to first shot. Change SECONDS and the filter in prepare().',
 }
 
 const SECONDS = 'climb_seconds'
-const MIDDLE = [0.1, 0.9]   // the dark part of the hill
+const MIDDLE = [0.1, 0.9]   // the strong part of the hill
 
 export function prepare({ scouting_6328_chezy2021: scouting }) {
   return scouting.filter((r) => r.climbed && r[SECONDS] !== null).map((r) => ({ team: r.team, match: r.match, seconds: r[SECONDS] }))

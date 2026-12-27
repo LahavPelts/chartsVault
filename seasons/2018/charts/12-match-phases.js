@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, tip, C, cat, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, tip, C, cat, fmt, inkOn } from '../../../lib/vault.js'
 import { mean } from '../../../lib/stats.js'
 
 export const meta = {
@@ -53,7 +53,7 @@ export function draw(el, rows) {
   tip(marks, (d) => ({ title: `${d.action} (${d.phase.toLowerCase()})`, rows: [['Scores', d.rule], ['Average points', fmt.one(d.points), color(d.phase)], ['From second', d.from], ['To second', d.to]] }))
 
   const on = f.g.append('g').style('pointer-events', 'none').selectAll('text').data(rows).join('text').attr('y', (d) => y(d.action) + 41)
-    .attr('x', (d) => x(d.from) + (d.phase === 'Teleop' ? 10 : (x(d.to) - x(d.from)) / 2)).attr('text-anchor', (d) => (d.phase === 'Teleop' ? 'start' : 'middle')).style('fill', (d) => (d.phase === 'Endgame' ? 'var(--on-hi)' : 'var(--on-light)'))
+    .attr('x', (d) => x(d.from) + (d.phase === 'Teleop' ? 10 : (x(d.to) - x(d.from)) / 2)).attr('text-anchor', (d) => (d.phase === 'Teleop' ? 'start' : 'middle')).style('fill', (d) => inkOn(color(d.phase)))
   on.append('tspan').style('font-weight', 700).style('font-size', '14px').text((d) => fmt.int(d.points))
   on.filter((d) => d === rows.find((r) => r.phase === 'Teleop')).append('tspan').attr('dx', 6).text('points in an average match')
 }

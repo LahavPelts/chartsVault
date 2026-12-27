@@ -11,7 +11,7 @@ export const meta = {
   data: ['scouting_6135_ontario.csv', 'teams.csv'],
   scope: 'Ontario championship 2019, Science division, 40 robots, 9 to 12 scouted matches each',
   shape: '[{ team, name, total, skills: { Cargo: 4.8, ... } }] one row per robot, best total first',
-  read: 'Each corner is one skill. Opening points are for leaving the start platform. The outer ring is the best robot of the division at that skill and the centre is zero. The grey shape is the average robot. Look at where the green shape leaves the grey one. Do not compare areas: they change with the order of the corners. Numbers were counted by scouts.',
+  read: 'Each corner is one skill. Opening points are for leaving the start platform. The outer ring is the best robot of the division at that skill and the centre is zero. The grey shape is the average robot. Look at where the blue shape leaves the grey one. Do not compare areas: they change with the order of the corners. Numbers were counted by scouts.',
   adapt: 'List five to seven skills in SKILLS and put related skills next to each other. The list offers the SHOW best robots.',
 }
 

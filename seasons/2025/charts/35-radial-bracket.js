@@ -1,4 +1,4 @@
-import { d3, frame, legend, tip, C } from '../../../lib/vault.js'
+import { d3, frame, legend, tip, C, inkOn } from '../../../lib/vault.js'
 import { groupBy, sortBy, matchOrder } from '../../../lib/data.js'
 
 export const meta = {
@@ -71,10 +71,10 @@ export function draw(el, rows) {
 
   const dot = f.g.append('g').selectAll('g').data(slots).join('g').attr('transform', (d) => `translate(${at(d.angle, far(d))})`)
   dot.append('circle').attr('r', r).attr('fill', (d) => (d.won ? color(d.seed) : C.surface)).attr('stroke', (d) => color(d.seed)).attr('stroke-width', 2)
-  dot.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', 4).style('fill', (d) => (d.won && star(d) ? 'var(--on-light)' : null)).text((d) => d.seed)
+  dot.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', 4).style('fill', (d) => (d.won && star(d) ? inkOn(color(d.seed)) : null)).text((d) => d.seed)
   const cup = f.g.append('g').attr('transform', `translate(${R},${R})`)
   cup.append('circle').attr('r', R * 0.1).attr('fill', C.s1).attr('stroke', C.surface).attr('stroke-width', 2)
-  cup.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', 6).style('font-size', '18px').style('fill', 'var(--on-light)').text(champion.seed)
+  cup.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('y', 6).style('font-size', '18px').style('fill', 'var(--on-hi)').text(champion.seed)
   const halves = f.g.append('g').selectAll('text').data(wide ? [['Upper half:', 'no loss yet', 0], ['Lower half:', 'one loss', 2 * R - 14]] : []).join('text')
     .attr('class', 'soft').attr('x', -12)
   halves.selectAll('tspan').data((d) => [[d[0], d[2]], [d[1], d[2] + 15]]).join('tspan').attr('x', -12).attr('y', (d) => d[1]).text((d) => d[0])
@@ -85,7 +85,7 @@ export function draw(el, rows) {
     .attr('transform', (d, i) => (wide ? `translate(0,${i * 56})` : `translate(${(i % 2) * (f.w / 2)},${Math.floor(i / 2) * 40})`))
   list.append('circle').attr('cx', 10).attr('r', 10).attr('fill', (d) => (star(d) ? color(d.seed) : C.faint))
   list.append('text').attr('class', 'strong').attr('x', 10).attr('y', 4).attr('text-anchor', 'middle')
-    .style('fill', (d) => (star(d) ? 'var(--on-light)' : null)).text((d) => d.seed)
+    .style('fill', (d) => (star(d) ? inkOn(color(d.seed)) : null)).text((d) => d.seed)
   list.append('text').attr('x', 27).attr('y', -1).style('font-size', wide ? '13px' : '11px').attr('class', (d) => (star(d) ? 'strong' : '')).text((d) => d.teams.join(', '))
   list.append('text').attr('class', 'soft').attr('x', 27).attr('y', 14).text(end)
   tip(dot, (d) => ({ title: `Alliance ${d.seed}: ${d.teams.join(', ')}`,

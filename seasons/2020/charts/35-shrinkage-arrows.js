@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_6328_chezy2021.csv',
   scope: 'Chezy Champs, an off-season event in 2021: 39 robots, power cells per match',
   shape: '[{ team, early, belief, later, middle, weight }] one row per robot, best start first',
-  read: 'One line per robot. The ring is its average after three matches. The arrow pulls that number a little toward the average of all robots, because a very good or very bad start is partly luck. The orange dot is what the robot really scored on average in the rest of its matches. How hard to pull is calculated from the first three matches only: the more robots jump up and down, the harder.',
+  read: 'One line per robot. The ring is its average after three matches. The arrow pulls that number a little toward the average of all robots, because a very good or very bad start is partly luck. The pink dot is what the robot really scored on average in the rest of its matches. How hard to pull is calculated from the first three matches only: the more robots jump up and down, the harder.',
   adapt: 'Works for any number per match. Change value() and EARLY (at least 2). The gain depends on the number: for scouted points per match it was almost nothing at this event.',
 }
 

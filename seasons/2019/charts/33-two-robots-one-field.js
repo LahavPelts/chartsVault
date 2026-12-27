@@ -1,4 +1,4 @@
-import { d3, panel, legend, choose, memory, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, panel, legend, choose, memory, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { groupBy } from '../../../lib/data.js'
 import { mean } from '../../../lib/stats.js'
 import { field } from '../../../lib/field.js'
@@ -59,7 +59,7 @@ export function draw(el, rows, { season }) {
       .attr('stroke-width', 1.5)
     f.g.append('g').style('pointer-events', 'none').selectAll('text').data(circles.filter((d) => r(d.value) > 11)).join('text').attr('class', 'strong')
       .attr('text-anchor', 'middle')
-      .attr('x', x).attr('y', (d) => y(d) + 4).style('fill', 'var(--on-light)').text((d) => fmt.one(d.value))
+      .attr('x', x).attr('y', (d) => y(d) + 4).style('fill', (d) => inkOn(PIECES[d.piece].color)).text((d) => fmt.one(d.value))
     tip(marks, (d) => ({ title: `Team ${d.team}: ${d.place.toLowerCase()}`,
         rows: [[`${PIECES[d.piece].name} per match`, fmt.one(d.value), PIECES[d.piece].color], ['Matches scouted', d.matches]] }))
   })

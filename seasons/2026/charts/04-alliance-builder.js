@@ -1,4 +1,4 @@
-import { d3, frame, legend, bar, tip, choose, memory, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, legend, bar, tip, choose, memory, C, fmt, cased } from '../../../lib/vault.js'
 import { summarise, sortBy } from '../../../lib/data.js'
 import { mean, sum } from '../../../lib/stats.js'
 
@@ -62,7 +62,7 @@ export function draw(el, rows) {
     const outer = d3.max(blocks.filter((b) => x(b.value) > 3), (b) => b.j)
     const marks = g.append('g').selectAll('path').data(blocks.filter((b) => x(b.value) >= 1)).join('path').attr('fill', (b) => COLORS[b.j])
       .attr('d', (b) => bar(x(b.from), y, Math.max(1, x(b.value) - 2), h, 'right', b.j === outer ? 3 : 0))
-    g.append('line').attr('class', 'ref').attr('x1', x(d.usual)).attr('x2', x(d.usual)).attr('y1', y - 5).attr('y2', y + h + 5).style('stroke-dasharray', '4 3')
+    cased(g.append('line').attr('class', 'ref').attr('x1', x(d.usual)).attr('x2', x(d.usual)).attr('y1', y - 5).attr('y2', y + h + 5).style('stroke-dasharray', '4 3'))
     g.append('line').attr('x1', x(d.best)).attr('x2', x(d.best)).attr('y1', y - 5).attr('y2', y + h + 5).attr('stroke', C.ink).attr('stroke-width', 2.5)
     g.append('text').attr('class', 'strong').attr('x', f.w + 10).attr('y', y + 4).style('font-size', '15px').text(fmt.int(d.total))
     g.append('text').attr('class', 'soft').attr('x', f.w + 10).attr('y', y + 18).text(`average ${fmt.int(d.usual)}`)

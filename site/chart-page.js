@@ -1,6 +1,7 @@
 import { show } from '../lib/chart.js'
 import { FAMILIES } from '../lib/families.js'
 import { catalog, part, escape, tableOf, highlight, copy } from './common.js'
+import { calm, drawIn, reveal } from './motion.js'
 
 const $ = (id) => document.getElementById(id)
 const { charts, seasons } = await catalog()
@@ -24,6 +25,9 @@ if (at < 0) {
 
   try {
     const { chart, rows, season: rules } = await show($('chart'), c.path), m = chart.meta
+    drawIn($('chart'))
+    $('again').hidden = calm.matches
+    $('again').addEventListener('click', () => { $('chart').scrollIntoView({ block: 'nearest' }); drawIn($('chart')) })
     $('takeaway').textContent = chart.takeaway?.(rows, rules) ?? ''
     const cells = [['Part', c.id], ['Technique', m.form], ['Question', family.name], ['Season', `${c.season} ${season.short}`], ['Drawn from', m.scope]]
     $('block').innerHTML = cells.map(([k, v]) => `<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')
@@ -44,4 +48,5 @@ if (at < 0) {
   const same = charts.filter((o) => o.family === c.family && o.id !== c.id), from = same.findIndex((o) => o.id > c.id), near = [...same.slice(Math.max(0, from)), ...same].slice(0, 6)
   $('more-title').textContent = `More ways to ${family.name.toLowerCase()}`
   $('more').innerHTML = near.map((o) => part(o)).join('')
+  reveal($('more').children)
 }

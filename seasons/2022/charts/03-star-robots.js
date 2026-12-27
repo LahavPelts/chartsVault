@@ -54,7 +54,7 @@ export function draw(el, rows) {
   star(key, 50, C.ink2)
   key.append('g').selectAll('text').data(names).join('text').attr('class', 'strong').attr('x', (n, i) => at(i, 60)[0]).attr('y', (n, i) => at(i, 60)[1] + (i ? 5 : 0))
     .attr('text-anchor', (n, i) => (i === 0 ? 'middle' : at(i, 1)[0] > 0 ? 'start' : 'end')).text((n) => n)
-  const notes = W < 520 ? ['Outer edge: best robot', 'Inner circle: middle', 'Orange: most alike'] : ['Spoke to the outer edge: best robot of the division', 'Spoke to the inner circle: exactly in the middle', 'Orange: the two robots that are most alike']
+  const notes = W < 520 ? ['Outer edge: best robot', 'Inner circle: middle', 'Pink: most alike'] : ['Spoke to the outer edge: best robot of the division', 'Spoke to the inner circle: exactly in the middle', 'Pink: the two robots that are most alike']
   key.append('g').selectAll('text').data(notes).join('text').attr('class', 'soft').attr('x', W < 520 ? 122 : 150).attr('y', (d, i) => (i - 1) * 20 + 4).text((d) => d)
 
   const robots = f.g.append('g').selectAll('g').data(rows).join('g')

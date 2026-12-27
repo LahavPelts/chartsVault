@@ -41,7 +41,7 @@ export function draw(el, rows) {
   // each label sits below the lowest point of the line above it
   const near = Math.ceil((100 / f.w) * rows.length), ends = [rows.slice(0, near), rows.slice(-near)].map((part, i) => ({ share: part.at(-i).shares.climbed, top: d3.min(part, (d) => d.shares.climbed) }))
   f.g.append('g').selectAll('text').data(ends).join('text').attr('class', 'strong').attr('x', (d, i) => (i ? f.w - 8 : 8)).attr('text-anchor', (d, i) => (i ? 'end' : 'start'))
-    .attr('y', (d) => y(d.top) + 20).style('font-size', '13px').style('fill', 'var(--on-light)').text((d) => `${fmt.pct(d.share)} climbed`)
+    .attr('y', (d) => y(d.top) + 20).style('font-size', '13px').style('fill', 'var(--on-hi)').text((d) => `${fmt.pct(d.share)} climbed`)
 
   const counts = rows.filter((d) => d.matches !== null), h = d3.scaleLinear([0, d3.max(counts, (d) => d.matches)], [0, COUNT]), base = f.h + 10 + COUNT, w = 8
   f.g.append('g').selectAll('rect').data(counts).join('rect').attr('fill', C.muted).attr('height', (d) => h(d.matches)).attr('y', (d) => base - h(d.matches))

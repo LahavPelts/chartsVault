@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_calb4201.csv',
   scope: 'Los Angeles Regional 2017, qualification matches 1 to 56, the 24 best gear robots of 60',
   shape: '[{ team, gears, matches, lower, middle, upper, robots }] one row per robot; the last four describe the whole event',
-  read: 'The bar is the robot’s average number of gears per match, auto included, counted by scouts. The black tick is the target of 4. The grey bands cut all robots at the event into four equal groups, so you see how good “good” is. Each robot was watched in only 4 to 6 matches.',
+  read: 'The bar is the robot’s average number of gears per match, auto included, counted by scouts. The upright tick is the target of 4. The grey bands cut all robots at the event into four equal groups, so you see how good “good” is. Each robot was watched in only 4 to 6 matches.',
   adapt: 'Set TARGET to what one robot must do in your game: a third of what the alliance needs for its ranking point.',
 }
 

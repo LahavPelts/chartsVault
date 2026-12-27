@@ -15,7 +15,7 @@ export const meta = {
 }
 
 const TEAM = 4414, EVENTS = { '2026dal': 'Daly', '2026cmptx': 'Einstein' }, UTC_OFFSET = -5
-const COLORS = [C.s1, C.s4, C.s3], DAY = d3.utcFormat('%a %-d %b')
+const COLORS = [C.s1, C.s4, C.s5], DAY = d3.utcFormat('%a %-d %b')
 
 export function prepare({ matches }) {
   const own = matches.filter((m) => EVENTS[m.event] && m.score >= 0 && [m.team1, m.team2, m.team3].includes(TEAM))   // a score of -1 marks a match that was not needed

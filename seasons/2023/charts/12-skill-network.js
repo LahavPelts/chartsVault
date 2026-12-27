@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_phoenix5654.csv',
   scope: 'Israel district championship 2023, averages of 45 robots',
   shape: '[{ a, b, r, x1, y1, x2, y2 }] one row per pair of skills; positions are 0 to 1',
-  read: 'Each circle is a skill. A line means that the two skills are linked across the 45 robots, and a thicker line means a stronger link. Solid green: robots that do more of one also do more of the other. Dashed orange: more of one goes with less of the other. The number is the correlation, from -1 to 1. Links weaker than 0.35 are not drawn. A link is not a cause: a good scorer may simply have no time left to balance.',
+  read: 'Each circle is a skill. A line means that the two skills are linked across the 45 robots, and a thicker line means a stronger link. Solid blue: robots that do more of one also do more of the other. Dashed pink: more of one goes with less of the other. The number is the correlation, from -1 to 1. Links weaker than 0.35 are not drawn. A link is not a cause: a good scorer may simply have no time left to balance.',
   adapt: 'Put your own columns in SKILLS. Leave out skills that count the same piece twice, or you will find links that mean nothing. With fewer than about 30 robots raise STRONG.',
 }
 

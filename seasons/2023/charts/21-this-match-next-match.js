@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_wildstang.csv',
   scope: 'Archimedes division 2023, 77 robots, 697 pairs of matches in a row',
   shape: '[{ now, next, count }] one row per combination: pieces in a match, pieces in the same robot’s next match, how often',
-  read: 'A bigger dot means it happened more often. Dots on the diagonal line are robots that repeated their match exactly. The orange line is the average next match. Where it is below the diagonal, the next match is usually worse; where it is above, better. r says how strong the link is, from 0 to 1. Teleop pieces, counted by scouts.',
+  read: 'A bigger dot means it happened more often. Dots on the diagonal line are robots that repeated their match exactly. The pink line is the average next match. Where it is below the diagonal, the next match is usually worse; where it is above, better. r says how strong the link is, from 0 to 1. Teleop pieces, counted by scouts.',
   adapt: 'Works for any whole number per robot per match. Change EVENT and VALUE.',
 }
 

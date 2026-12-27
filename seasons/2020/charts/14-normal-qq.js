@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Israel district events 1 and 2, 2020, both alliances in all 147 matches',
   shape: '[{ match, event, error, expected, low, high, z }] one row per alliance and match, from worst surprise to best',
-  read: 'Each dot is one alliance in one match. Up and down is the error: the official score minus the score that was predicted from the robots’ ratings. Left to right is the error it would have if errors followed the bell curve (normal distribution). On the line, reality and bell curve agree. The band shows how far a dot can stray by luck: about 1 in 20 leaves it even when the bell curve is right. Orange dots are outside it.',
+  read: 'Each dot is one alliance in one match. Up and down is the error: the official score minus the score that was predicted from the robots’ ratings. Left to right is the error it would have if errors followed the bell curve (normal distribution). On the line, reality and bell curve agree. The band shows how far a dot can stray by luck: about 1 in 20 leaves it even when the bell curve is right. Pink dots are outside it.',
   adapt: 'Works for any list of numbers you want to test. Change error in prepare().',
 }
 

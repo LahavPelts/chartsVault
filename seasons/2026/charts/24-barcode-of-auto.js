@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_3128.csv',
   scope: 'Curie division 2026, 126 autos for which a scout wrote down line crossings',
   shape: '[{ crossing, second }] one row per crossing; crossing 1 is the first of that robot in that auto',
-  read: 'Auto lasts 20 seconds, from left to right. Every thin line is one robot crossing a line on the floor. The rows count the crossings of a robot: its first, its second and so on. A dark block means many robots crossed at the same moment. The orange mark is the median: half crossed earlier, half later. Scouts nearly always wrote whole seconds, so lines of the same second are drawn side by side inside that second. They did not write which line it was, and only about one auto in six has these times, so read it as a rhythm and not as exact numbers.',
+  read: 'Auto lasts 20 seconds, from left to right. Every thin line is one robot crossing a line on the floor. The rows count the crossings of a robot: its first, its second and so on. A solid block means many robots crossed at the same moment. The pink mark is the median: half crossed earlier, half later. Scouts nearly always wrote whole seconds, so lines of the same second are drawn side by side inside that second. They did not write which line it was, and only about one auto in six has these times, so read it as a rhythm and not as exact numbers.',
   adapt: 'Works for any list of times: shots, cycles, climbs. The times must be joined by | in one column. Set LENGTH to the length of the part you watch.',
 }
 

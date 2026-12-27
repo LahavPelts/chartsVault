@@ -42,8 +42,8 @@ export function draw(el, rows) {
 
   const [first, ...rest] = dots
   const big = f.g.append('g').attr('transform', `translate(${first.x},${first.y})`).attr('text-anchor', 'middle').style('pointer-events', 'none')
-  big.append('text').attr('class', 'strong').attr('y', small ? 4 : -1).style('font-size', small ? '10px' : '13px').style('fill', 'var(--on-light)').text(first.country)
-  if (!small) big.append('text').attr('y', 14).style('font-size', '12px').style('fill', 'var(--on-light)').text(fmt.int(first.teams))
+  big.append('text').attr('class', 'strong').attr('y', small ? 4 : -1).style('font-size', small ? '10px' : '13px').style('fill', 'var(--on-hi)').text(first.country)
+  if (!small) big.append('text').attr('y', 14).style('font-size', '12px').style('fill', 'var(--on-hi)').text(fmt.int(first.teams))
   labelPoints(f, rest.filter((d) => d.teams >= (small ? 50 : FEW)), { x: (d) => d.x, y: (d) => d.y, r: small ? 5 : 8, size: small ? 10 : 12, avoid: dots, text: (d) => `${d.country} ${d.teams}` })
 }
 

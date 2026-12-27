@@ -1,4 +1,4 @@
-import { d3, frame, xAxis, yAxis, refLine, bar, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, xAxis, yAxis, refLine, bar, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { median, quantile } from '../../../lib/stats.js'
 
 export const meta = {
@@ -33,7 +33,7 @@ export function draw(el, rows) {
   yAxis(f, y, { label: 'Number of scores' })
   const marks = f.g.append('g').selectAll('path').data(bins).join('path')
     .attr('d', (b) => bar(x(b.x0) + 1, y(b.length), x(b.x1) - x(b.x0) - 2, f.h - y(b.length), 'up', 2)).attr('fill', C.s1)
-  refLine(f, { x: middle, scale: x }).select('line').attr('y1', -14).style('stroke', C.ink).style('stroke-width', 2)
+  cased(refLine(f, { x: middle, scale: x }).select('line').attr('y1', -14).style('stroke', C.ink).style('stroke-width', 2))
   f.g.append('path').attr('fill', 'none').attr('stroke', C.ink2).attr('stroke-width', 1.5).attr('d', `M${x(low)},-7v-7H${x(high)}v7`)
   f.g.append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', x(middle)).attr('y', -21).style('font-size', '13px').text(`median ${fmt.int(middle)}`)
   f.g.append('text').attr('x', x(high) + 8).attr('y', -9).text(`half of all scores: ${fmt.int(low)} to ${fmt.int(high)}`)

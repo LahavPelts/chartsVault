@@ -1,4 +1,4 @@
-import { d3, frame, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, frame, tip, C, fmt, inkOn } from '../../../lib/vault.js'
 import { groupBy, sortBy, uniqueBy } from '../../../lib/data.js'
 import { mean } from '../../../lib/stats.js'
 
@@ -53,7 +53,7 @@ export function draw(el, rows) {
   const chip = step.append('g').attr('transform', `translate(${left},${title})`).selectAll('g')
     .data((s) => s.robots.map((d) => ({ ...d, step: s, stays: d.passed > s.test }))).join('g').attr('transform', (d, i) => `translate(${(i % perRow) * (w + gap)},${Math.floor(i / perRow) * (h + gap)})`)
   chip.append('rect').attr('width', w).attr('height', h).attr('rx', 3).attr('fill', (d) => (d.stays ? (d.step.test === TESTS.length - 1 ? C.s2 : C.s1) : C.faint))
-  chip.filter((d) => d.stays && d.step.test >= 0).append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', w / 2).attr('y', 13.5).style('fill', 'var(--on-light)').text((d) => d.team)
+  chip.filter((d) => d.stays && d.step.test >= 0).append('text').attr('class', 'strong').attr('text-anchor', 'middle').attr('x', w / 2).attr('y', 13.5).style('fill', (d) => inkOn(d.step.test === TESTS.length - 1 ? C.s2 : C.s1)).text((d) => d.team)
   tip(chip, (d) => (d.stays
     ? { title: `${d.team} ${d.name}`, rows: TESTS.map((t) => [t.short, t.show(d.values)]) }
     : { title: 'Leaves the list here', rows: [[TESTS[d.step.test].short, TESTS[d.step.test].show(d.values)]] }), { focus: false })

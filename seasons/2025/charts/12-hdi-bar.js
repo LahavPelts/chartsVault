@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_195.csv',
   scope: 'Hartford district event 2025, 10 of the best scorers, 11 or 12 qualification matches each',
   shape: '[{ team, average, mode, half: [low, high], most: [low, high], values }] one row per robot',
-  read: 'Points are what a robot scored in auto and teleop, without the climb, counted by scouts. The small lines are the real matches. The thick bar is the shortest range that holds at least half of them, so it sits where matches pile up. The pale bar holds at least 90%, so one strange match can stay outside. The dot is the most likely score, the highest point of a smooth curve through all matches, looked for inside the thick bar. With 11 matches all of this is rough.',
+  read: 'Points are what a robot scored in auto and teleop, without the climb, counted by scouts. The small lines are the real matches. The thick bar is the shortest range that holds at least half of them, so it sits where matches pile up. The thin bar holds at least 90%, so one strange match can stay outside. The dot is the most likely score, the highest point of a smooth curve through all matches, looked for inside the thick bar. With 11 matches all of this is rough.',
   adapt: 'Any number you have for every match works. Change VALUE. Use at least 8 matches per robot.',
 }
 

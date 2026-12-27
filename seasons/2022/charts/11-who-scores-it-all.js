@@ -12,7 +12,7 @@ export const meta = {
   scope: 'Midwest Regional (47 robots) and Newton division (76 robots) 2022, all balls scored in auto and teleop',
   shape: '[{ event, gini, top, robots: [{ robots, balls }] }] one row per event; robots and balls are running shares from 0 to 1',
   read: 'Line up all robots from the lowest scorer to the highest and walk to the right, adding up their balls. If all robots scored the same, you would walk along the dashed line. '
-    + 'The deeper a curve hangs below it, the more the event depends on a few robots. The Gini number measures this: 0 means all robots are equal, 1 means one robot scores everything. The grey area is the best 20% of robots, with their share of the balls. Scouts counted the balls.',
+    + 'The deeper a curve hangs below it, the more the event depends on a few robots. The Gini number measures this: 0 means all robots are equal, 1 means one robot scores everything. The shaded area is the best 20% of robots, with their share of the balls. Scouts counted the balls.',
   adapt: 'Use it for any total that robots share: climbs, cycles, points. Change EVENTS and balls.',
 }
 

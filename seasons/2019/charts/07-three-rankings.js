@@ -11,7 +11,7 @@ export const meta = {
   data: ['teams.csv', 'scouting_4611_ohcl.csv'],
   scope: 'Buckeye Regional 2019, all 60 robots, 90 qualification matches',
   shape: '[{ team, name, ranks: { \'Official ranking\': 1, OPR: 11, ... } }] one row per robot, in the official order',
-  read: 'Every line is one robot and place 1 is at the top. Flat lines mean the lists agree. The official ranking counts wins and bonus points of the whole alliance. OPR and EPA are ratings calculated from alliance scores: how many points a robot adds to its alliance. Scouted points are what people saw the robot score itself. The orange robot climbs most from the official ranking to the scouting.',
+  read: 'Every line is one robot and place 1 is at the top. Flat lines mean the lists agree. The official ranking counts wins and bonus points of the whole alliance. OPR and EPA are ratings calculated from alliance scores: how many points a robot adds to its alliance. Scouted points are what people saw the robot score itself. The pink robot climbs most from the official ranking to the scouting.',
   adapt: 'Put any lists of the same robots in LISTS, for example your pick list and a friend’s. The order of the columns is up to you.',
 }
 

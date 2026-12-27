@@ -10,7 +10,7 @@ export const meta = {
   data: 'grid_nodes_wildstang.csv',
   scope: 'Archimedes division (258 alliance grids) against two regionals, Midwest and Seven Rivers (350 grids), 2023, qualification matches, official data',
   shape: '[{ row, column, piece, regional, championship, change }] one row per node, shares from 0 to 1',
-  read: 'This is the grid as you see it when you stand on the field and face it. A node is one place for a cone or a cube. The small numbers say in how many of 100 grids the node was full at the end of the match, first at the regionals, then at championship. The large number is the change: darker teal means a bigger rise, orange would mean a fall. All numbers are rounded, so a change can look one off.',
+  read: 'This is the grid as you see it when you stand on the field and face it. A node is one place for a cone or a cube. The small numbers say in how many of 100 grids the node was full at the end of the match, first at the regionals, then at championship. The large number is the change: stronger blue means a bigger rise, pink would mean a fall. All numbers are rounded, so a change can look one off.',
   adapt: 'Compare any two groups of matches: early and late, winners and losers. Change BEFORE and AFTER. For another game replace ROWS and the columns with its scoring places.',
 }
 

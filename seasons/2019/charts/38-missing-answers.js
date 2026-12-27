@@ -10,8 +10,8 @@ export const meta = {
   data: 'scouting_4915_pnw.csv',
   scope: 'Glacier Peak district event 2019, 316 scouting reports',
   shape: '[{ match, scout, blanks, "Climb level": 0, ... }] one row per report; 1 means the answer is missing',
-  read: 'Every thin row is one scouting report and every column one question. Dark means the answer is missing. Reports from the same scout stand together, the scouts with the most gaps on top. The percentages say how often each question was skipped. A skipped number may have been saved as 0, and that cannot be seen here.',
-  adapt: 'List your own form in QUESTIONS, in the order scouts see it. Whole dark blocks mean a page was missed; single marks mean a question was unclear.',
+  read: 'Every thin row is one scouting report and every column one question. Blue means the answer is missing. Reports from the same scout stand together, the scouts with the most gaps on top. The percentages say how often each question was skipped. A skipped number may have been saved as 0, and that cannot be seen here.',
+  adapt: 'List your own form in QUESTIONS, in the order scouts see it. Whole blue blocks mean a page was missed; single marks mean a question was unclear.',
 }
 
 const EVENT = '2019wasno', NAMED = 3

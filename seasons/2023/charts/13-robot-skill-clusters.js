@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_wildstang.csv',
   scope: 'Archimedes division 2023, 77 robots in 129 qualification matches',
   shape: '[{ order, team, values: [...], scores: [...], group, tree }] one row per robot in tree order; scores are distances from the average',
-  read: 'Each thin line across is one robot and each column is one skill. Green is more than the average robot, orange is less. Robots that play alike are placed next to each other. The tree on the left shows how: branches that join close to the colours are almost the same robot, branches that join far to the left are very different. Groups of fewer than 5 robots have no name. Point at a cell to see the team. Numbers were counted by scouts.',
+  read: 'Each thin line across is one robot and each column is one skill. Blue is more than the average robot, pink is less. Robots that play alike are placed next to each other. The tree on the left shows how: branches that join close to the colours are almost the same robot, branches that join far to the left are very different. Groups of fewer than 5 robots have no name. Point at a cell to see the team. Numbers were counted by scouts.',
   adapt: 'Use five to eight skills in SKILLS. CUT decides how many groups get a name: a lower number gives more and smaller groups.',
 }
 

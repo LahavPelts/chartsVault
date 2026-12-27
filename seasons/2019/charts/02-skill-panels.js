@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_4915_pnw.csv',
   scope: 'Auburn Mountainview district event 2019, 76 qualification matches, the 12 robots with the most points',
   shape: '[{ team, matches, total, skills: { Cargo: 4.0, ... } }] one row per robot, best total first',
-  read: 'Every panel lists the same robots in the same order, the best total at the top. Each panel has its own scale, so compare bars inside a panel. The orange bar is the best of these robots at that skill. Opening points are for leaving the start platform in the first 15 seconds. All numbers are averages per match, counted by scouts.',
+  read: 'Every panel lists the same robots in the same order, the best total at the top. Each panel has its own scale, so compare bars inside a panel. The pink bar is the best of these robots at that skill. Opening points are for leaving the start platform in the first 15 seconds. All numbers are averages per match, counted by scouts.',
   adapt: 'List next season’s skills in SKILLS as [name, value for one match]. Four panels fit well.',
 }
 

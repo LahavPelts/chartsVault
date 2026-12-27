@@ -11,7 +11,7 @@ export const meta = {
   data: ['matches.csv', 'scouting_6328_ctnct.csv'],
   scope: 'Northern Connecticut 2020 (week 1), 152 alliances in 76 qualification matches',
   shape: '[{ match, alliance, official, scouted, miss, around }] one row per alliance, lowest official score first',
-  read: 'Each dot is one alliance. The dashed line means the scouts counted exactly right; dots above it were counted too high, dots below too low. The orange line is the average miss of the 25 alliances around that score: if it stays near the dashed line, mistakes go both ways. Only auto and teleop points are compared, because fouls and the level bonus were not scouted.',
+  read: 'Each dot is one alliance. The dashed line means the scouts counted exactly right; dots above it were counted too high, dots below too low. The pink line is the average miss of the 25 alliances around that score: if it stays near the dashed line, mistakes go both ways. Only auto and teleop points are compared, because fouls and the level bonus were not scouted.',
   adapt: 'List your scouted point columns in POINTS and the official ones they should match in OFFICIAL.',
 }
 

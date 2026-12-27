@@ -11,7 +11,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Israel Regional 2016, 95 qualification matches',
   shape: '[{ score, result, match, alliance }] one row per alliance per match, lowest score first',
-  read: 'Read the number on the left, then one small digit: 6 and 8 means 68 points. Every digit is one real official score, so a long row is a common score. Green squares are wins. Below the dashed line, at least 9 of 10 alliances won.',
+  read: 'Read the number on the left, then one small digit: 6 and 8 means 68 points. Every digit is one real official score, so a long row is a common score. Blue squares are wins. Below the dashed line, at least 9 of 10 alliances won.',
   adapt: 'Works for any whole numbers from 10 to about 300. Set EVENT. The digits are sorted, so you can find the median by counting.',
 }
 

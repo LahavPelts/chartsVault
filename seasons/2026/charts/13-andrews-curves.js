@@ -11,7 +11,7 @@ export const meta = {
   data: 'scouting_3128.csv',
   scope: 'Curie division 2026, 124 qualification matches, 73 robots that shot at the hub',
   shape: '[{ team, group, skills: { "Teleop fuel": 190 }, z: [...] }] one row per robot; z holds the skills on one common scale',
-  read: 'Every robot is one curve. Its five skills are turned into one wave: each skill sets the height of one part of the wave. The height at one place means nothing by itself. What counts is the distance: curves that run together belong to robots that are alike in all five skills, and curves far apart belong to different robots. The computer sorted the robots into three groups of similar ones (k-means). The black curve is one chosen robot and the dashed one is the robot most like it.',
+  read: 'Every robot is one curve. Its five skills are turned into one wave: each skill sets the height of one part of the wave. The height at one place means nothing by itself. What counts is the distance: curves that run together belong to robots that are alike in all five skills, and curves far apart belong to different robots. The computer sorted the robots into three groups of similar ones (k-means). The thick curve is one chosen robot and the dashed one is the robot most like it.',
   adapt: 'Set TEAM to your own number. Put the most important skill first in SKILLS, because the first ones make the slow waves, which are the easiest to see.',
 }
 

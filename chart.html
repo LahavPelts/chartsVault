@@ -6,13 +6,15 @@
 <title>Chart · chartsVault</title>
 <meta name="description" content="One chart from the vault, with its data and code.">
 <link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#00316e">
+<link rel="preload" href="vendor/metropolis-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="lib/vault.css">
 <link rel="stylesheet" href="site/site.css">
 <script>const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t</script>
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <a class="logo" href="index.html" aria-label="chartsVault home">charts<span>Vault</span></a>
+  <a class="logo" href="index.html" aria-label="chartsVault home"><img src="site/brand/emblem.svg" alt="" width="50" height="30"><img src="site/brand/wordmark.svg" alt="" width="158" height="15"></a>
   <nav aria-label="Main">
     <a href="index.html" aria-current="page">Charts</a>
     <a href="season.html">Seasons and rules</a>
@@ -33,6 +35,7 @@
   </div>
   <div class="tools">
     <button class="btn main" id="copy" type="button">Copy the code</button>
+    <button class="btn" id="again" type="button" hidden>Draw it again</button>
     <button class="btn" id="table" type="button" aria-pressed="false">Show the data</button>
     <a class="btn" id="alone">Open on its own</a>
     <span class="right"><a class="btn" id="prev">Previous</a><a class="btn" id="next">Next</a></span>
@@ -47,8 +50,12 @@
   <section class="part-of"><h2 id="more-title"></h2><div class="parts" id="more"></div></section>
 </main>
 <footer><div class="wrap">
-  <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
-  <p>Not affiliated with FIRST.</p>
+  <div class="ga" role="img" aria-label="General Angels"></div>
+  <div>
+    <p>Made by General Angels, FRC team 2230.</p>
+    <p>Match results and scouting come from FRC teams and open archives. See <a href="https://github.com/LahavPelts/chartsVault/blob/main/docs/DATA-SOURCES.md">where the data comes from</a>.</p>
+    <p>Not affiliated with FIRST.</p>
+  </div>
 </div></footer>
 <script type="module" src="site/chart-page.js"></script>
 </body>

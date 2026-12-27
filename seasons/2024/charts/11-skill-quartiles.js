@@ -1,4 +1,4 @@
-import { d3, panel, tip, C, fmt } from '../../../lib/vault.js'
+import { d3, panel, tip, C, fmt, cased } from '../../../lib/vault.js'
 import { groupBy, uniqueBy } from '../../../lib/data.js'
 import { mean, quantile, sum } from '../../../lib/stats.js'
 
@@ -56,7 +56,7 @@ export function draw(el, rows) {
   glyph.append('line').attr('x1', (d) => x(d, d.min)).attr('x2', (d) => x(d, d.best)).attr('y1', H / 2).attr('y2', H / 2).attr('stroke', C.axis).attr('stroke-width', 2)
   glyph.append('line').attr('x1', (d) => x(d, d.best)).attr('x2', (d) => x(d, d.best)).attr('y1', 6).attr('y2', H - 6).attr('stroke', C.axis).attr('stroke-width', 2)
   glyph.append('rect').attr('x', (d) => x(d, d.q1)).attr('width', (d) => x(d, d.q3) - x(d, d.q1)).attr('y', 4).attr('height', H - 8).attr('rx', 2).attr('fill', C.s1)
-  glyph.append('line').attr('x1', (d) => x(d, d.mid)).attr('x2', (d) => x(d, d.mid)).attr('y1', 2).attr('y2', H - 2).attr('stroke', C.ink).attr('stroke-width', 2.5)
+  cased(glyph.append('line').attr('x1', (d) => x(d, d.mid)).attr('x2', (d) => x(d, d.mid)).attr('y1', 2).attr('y2', H - 2).attr('stroke', C.ink).attr('stroke-width', 2.5))
   tip(line, (d) => ({ title: d.skill, rows: [['Middle half of the robots', `${show(d, d.q1)} to ${show(d, d.q3)}`], ['Best', show(d, d.best)], d.leaders > 1 ? ['Robots that reached it', d.leaders] : ['Reached by', `${d.team} ${d.name}`], ['Robots compared', d.robots]] }))
 }
 

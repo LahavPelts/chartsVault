@@ -10,7 +10,7 @@ export const meta = {
   data: 'matches.csv',
   scope: 'Three events of 2019 at three stages of the season, 251 qualification matches',
   shape: '[{ event, stage, alliances, level, piece, filled }] one row per event, rocket level and piece; filled is a share from 0 to 1',
-  read: 'A rocket has three levels. Each level has a hatch on both sides for a panel and a port in the middle for two pieces of cargo. The number says how often those places were filled when the match ended; darker is more often. The official count joins the left and right side and both rockets of an alliance.',
+  read: 'A rocket has three levels. Each level has a hatch on both sides for a panel and a port in the middle for two pieces of cargo. The number says how often those places were filled when the match ended; a stronger colour is more often. The official count joins the left and right side and both rockets of an alliance.',
   adapt: 'For another tall target, change LEVELS, PIECES and PLACES, then move the openings in draw().',
 }
 

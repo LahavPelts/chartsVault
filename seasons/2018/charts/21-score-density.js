@@ -10,7 +10,7 @@ export const meta = {
   data: 'season_matches.csv',
   scope: 'All of 2018, every match in the world, 33,860 alliance scores',
   shape: '[{ score, density, below }] density = share of scores within one point, below = share of scores up to here',
-  read: 'The curve is high where scores are common and low where they are rare. The dark part holds the middle half of all scores: a quarter of them are lower and a quarter are higher. Official final scores, with penalty points included.',
+  read: 'The curve is high where scores are common and low where they are rare. The blue part holds the middle half of all scores: a quarter of them are lower and a quarter are higher. Official final scores, with penalty points included.',
   adapt: 'Works for any long list of numbers: scores, cycle times, ratings. Change values in prepare(); END cuts off a few freak results.',
 }
 
@@ -41,7 +41,7 @@ export function draw(el, rows) {
 
   f.g.append('g').selectAll('line').data([low, high]).join('line').attr('x1', x).attr('x2', x).attr('y1', height).attr('y2', f.h).attr('stroke', C.surface).attr('stroke-width', 1.5)
   f.g.append('g').selectAll('text').data([low, high]).join('text').attr('class', 'strong').attr('x', (v, i) => x(v) + (i ? 10 : -10)).attr('y', (v) => height(v) - 2).attr('text-anchor', (v, i) => (i ? 'start' : 'end')).text(fmt.int)
-  f.g.append('text').attr('x', x((low + high) / 2)).attr('y', f.h * 0.72).attr('text-anchor', 'middle').style('font-weight', 650).style('font-size', '13px').style('fill', 'var(--on-light)').text('middle half')
+  f.g.append('text').attr('x', x((low + high) / 2)).attr('y', f.h * 0.72).attr('text-anchor', 'middle').style('font-weight', 650).style('font-size', '13px').style('fill', 'var(--on-hi)').text('middle half')
   f.g.append('circle').attr('cx', x(peak.score)).attr('cy', y(peak.density)).attr('r', 4.5).attr('fill', C.ink).attr('stroke', C.surface).attr('stroke-width', 2)
   f.g.append('text').attr('class', 'strong').attr('x', x(peak.score)).attr('y', -12).attr('text-anchor', 'middle').text(`Most common: about ${fmt.int(peak.score)}`)
   crosshair(f, { xs: rows.map((d) => d.score), x, dots: (v, i) => [{ y: y(rows[i].density), color: C.s1 }] },
