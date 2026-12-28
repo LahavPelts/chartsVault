@@ -27,11 +27,13 @@ export const matchesOf = (d, event) => d.matches.filter((m) => m.event === event
 export const sheetsOf = (d, event, source) => d.sheets.filter((r) => r.event === event && (!source || r.source === source))
 
 export const state = Object.fromEntries(new URLSearchParams(location.search))
-/** Changes a choice and writes it into the address, so a page can be shared. */
-export function set(changes) {
+/** Changes a choice and writes it into the address, so a page can be shared. page: true makes it a step for the Back button. */
+export function set(changes, { page = false } = {}) {
   for (const [k, v] of Object.entries(changes)) if (v === null || v === undefined || v === '') delete state[k]; else state[k] = String(v)
-  history.replaceState(null, '', `?${new URLSearchParams(state)}`)
+  history[page ? 'pushState' : 'replaceState'](null, '', `?${new URLSearchParams(state)}`)
 }
+/** Reads the choices from the address again, after Back or Forward. */
+export function reread() { for (const k of Object.keys(state)) delete state[k]; Object.assign(state, Object.fromEntries(new URLSearchParams(location.search))) }
 
 export const f1 = (v) => (M.known(v) ? (Number.isInteger(v) ? v.toLocaleString('en') : v.toFixed(1)).replace(/^-(?!0\.0$)/, '−').replace('-0.0', '0.0') : '–')
 export const signed = (v) => { if (!M.known(v)) return '–'; const t = Math.abs(v).toFixed(1); return (t === '0.0' ? '' : v > 0 ? '+' : '−') + t }
@@ -49,7 +51,15 @@ export const strip = (cells) => `<dl class="facts">${cells.filter(Boolean).map((
 export const rows = (head, body, cls = '') => `<div class="scroll ${cls}" tabindex="0"><table><thead><tr>${head.map((h) => `<th${h.n ? ' class="n"' : ''} scope="col">${h.label ?? h}</th>`).join('')}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c, i) => `<td${head[i].n ? ' class="n"' : ''}>${c ?? ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
 /** What the numbers of this season leave out. It can be long, so only its title shows at first. */
 export const notes = (d) => (d.s.notes?.length ? `<details><summary>What these numbers leave out in ${d.year}</summary><ul class="strategy">${d.s.notes.map((n) => `<li>${escape(n)}</li>`).join('')}</ul></details>` : '')
-export const level = (l) => `<span class="level ${l}">${{ high: 'High', medium: 'Medium', low: 'Low', none: 'None' }[l]}</span>`
+
+/** The one row of choices under the questions. The season always comes first. */
+export function choices(d, html) { const el = document.getElementById('choices'), used = el.contains(document.activeElement) ? document.activeElement.id : null; el.innerHTML = select('year', 'Season', [...d.years].reverse().map((y) => ({ value: y, label: y })), d.year) + html; if (used) el.querySelector(`#${used}`)?.focus({ preventScroll: true }); return el }
+/** A few buttons that show one part at a time. */
+export const parts = (items, current) => `<div class="parts-nav" role="group" aria-label="Show">${items.map(([k, label]) => `<button type="button" data-part="${k}" aria-pressed="${k === current}">${label}</button>`).join('')}</div>`
+export const GRADES = [[0.85, 'Excellent'], [0.65, 'Good'], [0.35, 'Average'], [0.15, 'Below average'], [-1, 'Weak']]
+export const grade = (share) => GRADES.find(([from]) => share >= from)[1]
+/** Name, word and bar. share is 0 to 1. */
+export const meter = (name, share, word, more) => `<div class="meter"><span>${name}</span><b>${word}</b><i style="--v:${Math.round(100 * Math.max(0.02, Math.min(1, share)))}%"></i>${more ? `<small>${more}</small>` : ''}</div>`
 
 const drawn = new Set()
 /** Draws a chart now and again whenever its box changes width. */

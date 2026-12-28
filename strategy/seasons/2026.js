@@ -90,7 +90,7 @@ export default {
   // what a rating is made of (teams.csv), for the question why a robot is good
   parts: [
     { key: 'auto_fuel_epa', label: 'Auto fuel', unit: 'points' }, { key: 'auto_tower_epa', label: 'Auto climb', unit: 'points' },
-    { key: 'transition_fuel_epa', label: 'Fuel in the first 10 seconds of teleop', unit: 'points' }, { key: 'first_shift_fuel_epa', label: 'Fuel in the first shift with the hub on', unit: 'points' }, { key: 'second_shift_fuel_epa', label: 'Fuel in the second shift with the hub on', unit: 'points' },
+    { key: 'transition_fuel_epa', label: 'Fuel at the start of teleop', unit: 'points' }, { key: 'first_shift_fuel_epa', label: 'Fuel in its first shift', unit: 'points' }, { key: 'second_shift_fuel_epa', label: 'Fuel in its second shift', unit: 'points' },
     { key: 'endgame_fuel_epa', label: 'Fuel in the last 30 seconds', unit: 'points' }, { key: 'endgame_tower_epa', label: 'Endgame climb', unit: 'points' },
   ],
   pits: [
